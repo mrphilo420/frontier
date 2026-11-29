@@ -25,14 +25,14 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/OEIS/100475.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/100475.lean#L134
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/100475.lean#L134
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: answered
-  summary: "No: no positive starting value (1 included) ever enters a loop under this prime-indexed, digit-reversing recurrence. The number of decimal digits never decreases along an orbit, bounding cycle elements by prime counts; a finite check of starts below 1230 together with prime-counting bounds for larger digit counts excludes every cycle."
+  summary: "Answered: no positive starting value (1 included) ever enters a loop. A finite check of starts below 1230 plus prime-counting bounds for larger digit counts excludes every cycle. A Lean proof is linked."
   note: |-
     The answer is no: no positive start, $1$ included, ever enters a loop, so the statement is the
     negation of the question. The number of decimal digits never decreases along an orbit (as $p_y > y$
@@ -43,8 +43,8 @@ upstream_resolution:
   references: []
   formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-11-000001
   detected:
-    commit: f606af160664c5a10952e9a957b100a1cd45bbeb
-    date: 2026-11-28
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.OEIS.«100475»
   decl: OeisA100475.conjecture
@@ -65,7 +65,7 @@ lean:
             let k := aStartAt x n
             if k = 0 then 0
             else reverseDigits (Nat.nth Nat.Prime (k - 1))
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/100475.lean#L85
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/100475.lean#L85
     - name: OeisA100475.IsUltimatelyPeriodic
       kind: def
       text: |-
@@ -73,5 +73,5 @@ lean:
         $N, P \in \mathbb{N}$, with $P>0$, such that for all $n \ge N$, $f(n+P) = f(n)$. -/
         def IsUltimatelyPeriodic (f : ℕ → ℕ) : Prop :=
           ∃ N P, P > 0 ∧ ∀ n, n ≥ N → f (n + P) = f n
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/100475.lean#L93
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/100475.lean#L93
 added: 2026-10-18

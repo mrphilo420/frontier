@@ -10,22 +10,49 @@ statement: |-
   If $\{p,q\}\neq \{2,3\}$ then what can be said about the density of non-representable
   numbers? Are there infinitely many coprime non-representable numbers, that is, an infinite
   family of pairwise coprime non-representable integers?
+
+  We state the second question. The answer is yes. Yu and Chen [YuCh22] proved it for all pairs
+  except $(p, q) = (5, 2)$, $(9, 2)$ and $(5, 3)$. For these three pairs, take $c = 3$, $5$ and $2$
+  respectively. Then $p^a + c q^M$ is non-representable for all $a, M \geq 1$ with $p^a < q^M$ and
+  $c q^M < (p - 1) p^a$, and infinitely many of these numbers are pairwise coprime [Ap26].
+  [Ap26] is a Lean formalisation from 2026 without a published paper.
 ams:
   - 5
   - 11
 tags:
   - erdos-problems
 references:
-  - label: Erdős Problem 1110
+  - label: erdosproblems.com/1110
     url: https://www.erdosproblems.com/1110
+  - label: github.com/Apiros3/erdos1110
+    url: https://github.com/Apiros3/erdos1110/tree/6d66854a3d940490c25a802b9aed54fe896ec8ec
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/ErdosProblems/1110.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/1110.lean#L50
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1110.lean#L61
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: answered
+  summary: "Answered: yes — Yu and Chen (J. Number Theory 238 (2022), 763–778) proved it for all pairs except (p,q) = (5,2), (9,2) and (5,3); those three are covered by an explicit construction from a 2026 Lean formalisation (no published paper)."
+  note: |-
+    We state the second question. The answer is yes. Yu and Chen [YuCh22] proved it for all pairs
+    except $(p, q) = (5, 2)$, $(9, 2)$ and $(5, 3)$. For these three pairs, take $c = 3$, $5$ and $2$
+    respectively. Then $p^a + c q^M$ is non-representable for all $a, M \geq 1$ with $p^a < q^M$ and
+    $c q^M < (p - 1) p^a$, and infinitely many of these numbers are pairwise coprime [Ap26].
+    [Ap26] is a Lean formalisation from 2026 without a published paper.
+  references: []
+  citations:
+    - key: YuCh22
+      text: Yu, Wang-Xing and Chen, Yong-Gao, *On a conjecture of Erdős and Lewin*. J. Number Theory 238 (2022), 763--778
+    - key: Ap26
+      text: Apiros3, *Erdős Problem 1110* (2026). Lean formalisation, github.com/Apiros3/erdos1110
+      url: https://github.com/Apiros3/erdos1110/tree/6d66854a3d940490c25a802b9aed54fe896ec8ec
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.ErdosProblems.«1110»
   decl: Erdos1110.erdos_1110
@@ -50,5 +77,5 @@ lean:
             (s : Set ℕ) ⊆ Erdos246.Gamma p q ∧
             IsAntichain (· ∣ ·) (s : Set ℕ) ∧
             s.sum id = n
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/1110.lean#L31
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1110.lean#L36
 added: 2026-10-18

@@ -21,9 +21,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L172
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L172
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -42,5 +42,5 @@ lean:
         /-- `L` is **complete** for the class `C` under polynomial-time many-one reductions. -/
         def IsCompleteFor (C : DecisionComplexityClass) (L : DecisionProblem) : Prop :=
           L ∈ C ∧ ∀ L' ∈ C, ManyOneReducible L' L
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L55
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L55
 added: 2026-11-17

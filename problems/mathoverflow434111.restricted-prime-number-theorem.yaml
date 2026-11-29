@@ -26,9 +26,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Mathoverflow/434111.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Mathoverflow/434111.lean#L60
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Mathoverflow/434111.lean#L60
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -49,5 +49,5 @@ lean:
         which instead ranges over $S_2,S_4,\dots,S_{2n}$). -/
         noncomputable def piRestricted (n : ℕ) : ℕ :=
           ((Finset.Icc 1 n).filter (fun k => Nat.Prime (S k))).card
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Mathoverflow/434111.lean#L42
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Mathoverflow/434111.lean#L42
 added: 2026-10-18

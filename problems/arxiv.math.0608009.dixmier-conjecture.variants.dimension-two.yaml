@@ -32,9 +32,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean#L107
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean#L107
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -57,5 +57,5 @@ lean:
         endomorphism is an automorphism iff it is bijective. -/
         def DixmierConjectureFor (n : ℕ) : Prop :=
           ∀ φ : WeylAlgebra K (Fin n) →ₐ[K] WeylAlgebra K (Fin n), Function.Bijective φ
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean#L76
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean#L76
 added: 2026-11-17

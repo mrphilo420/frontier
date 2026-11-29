@@ -1,9 +1,13 @@
 schema: 1
 id: green40.green-40.f-two-eq-one
-title: Ben Green's Open Problem 40 (f_two_eq_one)
+title: Ben Green's Open Problem 40
 field: mathematics
 tier: proof
-statement: It is not known whether f(2) = 1 [Gr24]
+statement: |-
+  Is $f(2) = 1$? [Gr24]
+
+  The answer is yes: Kohlmeyer and Kruer [KK26] constructed asymptotically optimal binary linear
+  covering codes of radius $2$, proving $f(2) = 1$.
 ams:
   - 5
   - 94
@@ -15,11 +19,31 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/GreensOpenProblems/40.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/GreensOpenProblems/40.lean#L86
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/40.lean#L93
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: answered
+  summary: "Answered: yes — Kohlmeyer and Kruer (preprint, September 2026) construct asymptotically optimal binary linear covering codes of radius 2, proving f(2)=1. A Lean proof is linked."
+  note: |-
+    Is $f(2) = 1$? [Gr24]
+
+    The answer is yes: Kohlmeyer and Kruer [KK26] constructed asymptotically optimal binary linear
+    covering codes of radius $2$, proving $f(2) = 1$.
+  references: []
+  citations:
+    - key: Gr24
+      text: Ben Green's Open Problem 40
+      url: https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.40
+    - key: KK26
+      text: Kohlmeyer, Jensen and Kruer, Liam. "Asymptotically optimal binary linear covering codes of radius two." Preprint, September 2026. Available at
+      url: https://liamkruer.com/assets/work/conjectures/problems/green-40/paper/proof.pdf
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000029
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.GreensOpenProblems.«40»
   decl: Green40.green_40.f_two_eq_one
@@ -40,5 +64,5 @@ lean:
         -/
         noncomputable def f (r : ℕ) : ℝ≥0∞ :=
           liminf (fun n ↦ minDensity n r) atTop
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/GreensOpenProblems/40.lean#L54
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/40.lean#L57
 added: 2026-10-18

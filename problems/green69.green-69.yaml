@@ -30,9 +30,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/GreensOpenProblems/69.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/GreensOpenProblems/69.lean#L87
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/69.lean#L87
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -55,7 +55,7 @@ lean:
         -/
         def AtMostOnLine (k : ℕ) (A : Finset (ℝ × ℝ)) : Prop :=
           ∀ S ⊆ A, Collinear ℝ (S : Set (ℝ × ℝ)) → #S ≤ k
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/GreensOpenProblems/69.lean#L37
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/69.lean#L37
     - name: Green69.numPairsWithThird
       kind: def
       text: |-
@@ -65,7 +65,7 @@ lean:
         -/
         noncomputable def numPairsWithThird (A : Finset (ℝ × ℝ)) : ℕ :=
           #{p ∈ A ×ˢ A | p.1 ≠ p.2 ∧ ∃ z ∈ A, z ≠ p.1 ∧ z ≠ p.2 ∧ z ∈ line[ℝ, p.1, p.2]}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/GreensOpenProblems/69.lean#L45
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/69.lean#L45
     - name: Green69.OnCubic
       kind: def
       text: |-
@@ -81,5 +81,5 @@ lean:
         def OnCubic (S : Finset (ℝ × ℝ)) : Prop :=
           ∃ F : MvPolynomial (Fin 2) ℝ, F ≠ 0 ∧ F.totalDegree ≤ 3 ∧
             ∀ a ∈ S, MvPolynomial.eval ![a.1, a.2] F = 0
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/GreensOpenProblems/69.lean#L52
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/69.lean#L52
 added: 2026-11-17

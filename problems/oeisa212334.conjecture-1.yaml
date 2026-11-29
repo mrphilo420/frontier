@@ -6,6 +6,11 @@ tier: proof
 statement: |-
   "It appears that for primes $p \ge 5$, $a(p) \equiv 1 \pmod{p^5}$."
   - _Peter Bala_, Dec 12 2021
+
+  Proved by Tanner Clary, with AI assistance, by separating the $k = 0$ term and applying the
+  square-difference identity
+  $(k!)^4 \binom{n}{k}\binom{n-1}{k}\binom{n+k-1}{k}^2 = n^3 (n - k) \prod_{j=1}^{k-1} (n^2 - j^2)^2$
+  for $1 \le k < n$, together with harmonic-sum cancellations in $\mathbb{Z}/p^5\mathbb{Z}$.
 ams:
   - 11
 tags:
@@ -16,11 +21,24 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/OEIS/212334.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/212334.lean#L66
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/212334.lean#L72
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: proved
+  summary: Proved by Tanner Clary, with AI assistance, via a square-difference identity and harmonic-sum cancellations in ℤ/p⁵ℤ. A Lean proof is linked.
+  note: |-
+    Proved by Tanner Clary, with AI assistance, by separating the $k = 0$ term and applying the
+    square-difference identity
+    $(k!)^4 \binom{n}{k}\binom{n-1}{k}\binom{n+k-1}{k}^2 = n^3 (n - k) \prod_{j=1}^{k-1} (n^2 - j^2)^2$
+    for $1 \le k < n$, together with harmonic-sum cancellations in $\mathbb{Z}/p^5\mathbb{Z}$.
+  references: []
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000050
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.OEIS.«212334»
   decl: OeisA212334.conjecture_1
@@ -41,5 +59,5 @@ lean:
           if n = 0 then 1
           else
             ∑ k ∈ Finset.range n, n.choose k * (n - 1).choose k * (n + k - 1).choose k ^ 2
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/212334.lean#L37
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/212334.lean#L37
 added: 2026-11-17

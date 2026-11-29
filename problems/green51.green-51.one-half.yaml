@@ -1,11 +1,14 @@
 schema: 1
 id: green51.green-51.one-half
-title: Green's Open Problem 51 (one_half)
+title: Green's Open Problem 51
 field: mathematics
 tier: proof
 statement: |-
   Suppose that $A \subset \mathbb{F}_2^n$ has density $\alpha > 1/2 - C/\sqrt{n}$.
   Does $A + A$ contain a subspace of co-dimension $O_C(1)$? [Sa11, Question 5.1]
+
+  The answer is yes: Kohlmeyer and Kruer [KK26] proved that $A + A$ contains a subspace of
+  co-dimension at most $1 + 256 e C^2$.
 ams:
   - 5
   - 11
@@ -17,11 +20,26 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/GreensOpenProblems/51.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/GreensOpenProblems/51.lean#L77
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/51.lean#L84
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: answered
+  summary: "Answered: yes — Kohlmeyer and Kruer (preprint, September 2026) prove A+A contains a subspace of co-dimension at most 1+256eC². A Lean proof is linked."
+  note: |-
+    The answer is yes: Kohlmeyer and Kruer [KK26] proved that $A + A$ contains a subspace of
+    co-dimension at most $1 + 256 e C^2$.
+  references: []
+  citations:
+    - key: KK26
+      text: "Kohlmeyer, Jensen and Kruer, Liam. \"Green's Open Problem 51 at Density One Half: Bounded Codimension in Binary Sumsets.\" Preprint, September 2026. Available at"
+      url: https://liamkruer.com/assets/work/conjectures/problems/green-51/paper/proof.pdf
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000030
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.GreensOpenProblems.«51»
   decl: Green51.green_51.one_half
@@ -43,5 +61,5 @@ lean:
         /-- The largest dimension of a coset guaranteed to be contained in $2A$ for $A \subseteq \mathbb{F}_2^n$ with density $\alpha$. -/
         noncomputable def guaranteedMaxCosetDim (n : ℕ) (α : ℝ) : ℕ :=
           sInf { maxCosetDim (ZMod 2) (𝔽₂ n) ↑(A + A) | (A : Finset (𝔽₂ n)) (_h : A.dens ≥ α) }
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/GreensOpenProblems/51.lean#L42
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/51.lean#L45
 added: 2026-10-18

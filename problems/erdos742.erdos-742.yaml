@@ -10,8 +10,9 @@ statement: |-
   diameter. Is it true that $G$ has at most $\lfloor n^2 / 4 \rfloor$ edges? Equality is conjectured
   to hold for the complete balanced bipartite graph $K_{\lceil n/2 \rceil, \lfloor n/2 \rfloor}$.
 
-  The conjecture is resolved up to a finite check: Fan [Fa87] verified it for $n \leq 24$ and
-  $n = 26$, and Füredi [Fü92] proved it for all sufficiently large $n$.
+  The answer is yes: Das and Fox [DaFo26] proved the Murty-Simon conjecture for all $n$
+  (previously Fan [Fa87] verified $n \leq 24$ and $n = 26$, and Füredi [Fü92] proved it for
+  sufficiently large $n$).
 ams:
   - 5
 tags:
@@ -19,14 +20,40 @@ tags:
 references:
   - label: erdosproblems.com/742
     url: https://www.erdosproblems.com/742
+  - label: arXiv:2610.39032
+    url: https://arxiv.org/abs/2610.39032
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/ErdosProblems/742.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/742.lean#L58
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/742.lean#L62
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: proved
+  summary: "Proved (the Murty–Simon conjecture): Das and Fox (arXiv:2610.39032, 2026) prove every diameter-2-critical graph on n vertices has at most ⌊n²/4⌋ edges, for all n. A Lean proof is linked."
+  note: |-
+    **Murty-Simon Conjecture**
+
+    Let $G$ be a graph on $n$ vertices with diameter $2$ such that deleting any edge increases the
+    diameter. Is it true that $G$ has at most $\lfloor n^2 / 4 \rfloor$ edges? Equality is conjectured
+    to hold for the complete balanced bipartite graph $K_{\lceil n/2 \rceil, \lfloor n/2 \rfloor}$.
+
+    The answer is yes: Das and Fox [DaFo26] proved the Murty-Simon conjecture for all $n$
+    (previously Fan [Fa87] verified $n \leq 24$ and $n = 26$, and Füredi [Fü92] proved it for
+    sufficiently large $n$).
+  references: []
+  citations:
+    - key: DaFo26
+      text: Das, Sanjana and Fox, Jacob, A proof of the Murty-Simon conjecture on diameter-$2$-critical graphs. arXiv:2610.39032 (2026)
+      url: https://arxiv.org/abs/2610.39032
+    - key: Fa87
+      text: Fan, Genghua, On diameter 2-critical graphs. Discrete Math. 67 (1987), 235-240
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000011
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.ErdosProblems.«742»
   decl: Erdos742.erdos_742
@@ -47,5 +74,5 @@ lean:
         increases the diameter beyond $2$. -/
         def IsDiameter2Critical (G : SimpleGraph V) : Prop :=
           G.diam = 2 ∧ ∀ e ∈ G.edgeSet, (G.deleteEdges {e}).diam ≠ 2
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/742.lean#L42
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/742.lean#L44
 added: 2026-10-18

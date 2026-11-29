@@ -16,9 +16,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Wikipedia/Selfridge.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Selfridge.lean#L136
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/Selfridge.lean#L136
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -37,5 +37,5 @@ lean:
         Known terms: 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 4, 5
         -/
         def fermatFactors (n : ℕ) : ℕ := n.fermatNumber.primeFactors.card
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Selfridge.lean#L124
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/Selfridge.lean#L124
 added: 2026-10-18

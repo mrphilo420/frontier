@@ -19,9 +19,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Wikipedia/SquareRootSum.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/SquareRootSum.lean#L65
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/SquareRootSum.lean#L65
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -46,5 +46,5 @@ lean:
         *Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Square-root_sum_problem) -/
         noncomputable def squareRootSum (l : List ℕ) (t : ℕ) : Bool :=
           decide ((l.map fun n => √(n : ℝ)).sum ≤ t)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/SquareRootSum.lean#L50
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/SquareRootSum.lean#L50
 added: 2026-10-18

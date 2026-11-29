@@ -19,9 +19,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean#L111
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean#L111
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -48,5 +48,5 @@ lean:
             (interior (A : Set (Fin n → ℝ))).Nonempty →
             Bornology.IsBounded B → MeasurableSet B →
               isSpectral (productSet (A : Set (Fin n → ℝ)) B) → isSpectral B
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean#L63
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean#L63
 added: 2026-10-18

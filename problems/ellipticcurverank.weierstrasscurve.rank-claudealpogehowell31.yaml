@@ -20,9 +20,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Wikipedia/EllipticCurveRank.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L329
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L329
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -47,5 +47,5 @@ lean:
           a₃ := 1
           a₄ := -1284727764113567728281797636015784768866707681415849262157224232063
           a₆ := 560368321454261339256859338901915312332769858684945406858043869199456710681989058863306170127006181
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L293
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L293
 added: 2026-10-18

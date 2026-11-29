@@ -3,7 +3,11 @@ id: erdos14.erdos-14.parts.ii
 title: Erdős Problem 14 (ii)
 field: mathematics
 tier: proof
-statement: Is it possible that $|\{1,\ldots,N\} \setminus B| = o(N^\frac{1}{2})$?
+statement: |-
+  Is it possible that $|\{1,\ldots,N\} \setminus B| = o(N^\frac{1}{2})$?
+
+  The answer is no: Kruer and Kohlmeyer [KK26] proved $|\{1,\ldots,N\} \setminus B| \gg N^{1/2}$
+  for every $A \subseteq \mathbb{N}$.
 ams:
   - 11
 tags:
@@ -11,20 +15,37 @@ tags:
 references:
   - label: erdosproblems.com/14
     url: https://www.erdosproblems.com/14
+  - label: PDF
+    url: https://liamkruer.com/assets/work/conjectures/problems/erdos-14/paper/proof.pdf
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/ErdosProblems/14.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/14.lean#L61
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/14.lean#L74
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: answered
+  summary: "Answered: no — the same uniform bound of Kruer and Kohlmeyer (preprint, September 2026) settles this part too. A Lean proof is linked."
+  note: |-
+    The answer is no: Kruer and Kohlmeyer [KK26] proved $|\{1,\ldots,N\} \setminus B| \gg N^{1/2}$
+    for every $A \subseteq \mathbb{N}$.
+  references: []
+  citations:
+    - key: KK26
+      text: Liam Kruer and Jensen Kohlmeyer, *A uniform square-root lower bound for non-unique sums and a resolution of Erdős problem 14*, preprint, September 2026 (PDF)
+      url: https://liamkruer.com/assets/work/conjectures/problems/erdos-14/paper/proof.pdf
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000033
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.ErdosProblems.«14»
   decl: Erdos14.erdos_14.parts.ii
   statement: |-
     theorem erdos_14.parts.ii :
-        ∃ (A : Set ℕ), IsLittleO atTop (nonUniqueSumCount A) squareRoot
+        ¬ ∃ (A : Set ℕ), IsLittleO atTop (nonUniqueSumCount A) squareRoot
   context:
     - open Erdos14
     - open Erdos14.erdos_14
@@ -41,11 +62,11 @@ lean:
         -/
         noncomputable def nonUniqueSumCount (A : Set ℕ) (N : ℕ) : ℝ :=
           ((Set.Icc 1 N) \ (allUniqueSums A)).ncard
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/14.lean#L34
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/14.lean#L38
     - name: Erdos14.squareRoot
       kind: def
       text: |-
         noncomputable def squareRoot (N : ℕ) : ℝ :=
           Real.sqrt N
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/14.lean#L45
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/14.lean#L49
 added: 2026-10-18

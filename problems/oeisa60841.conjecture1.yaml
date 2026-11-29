@@ -19,20 +19,20 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/OEIS/60841.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/60841.lean#L77
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/60841.lean#L77
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: proved
-  summary: Confirms Robert G. Wilson v's 2015 conjecture that 1/det(M) (for M[i,j]=1/lcm(i,j)) is an integer only for n in {1,...,34,36,38}. formal-conjectures links a formal proof; its docstring gives no further explanation.
+  summary: Confirms Robert G. Wilson v's 2015 conjecture that 1/det(M) (M[i,j]=1/lcm(i,j)) is an integer only for n ∈ {1,…,34,36,38}. formal-conjectures links a formal proof; its docstring gives no further attribution.
   note: formal-conjectures marks this `category research solved` and links a formal proof; its docstring adds nothing more.
   references: []
   formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-10-000008
   detected:
-    commit: f606af160664c5a10952e9a957b100a1cd45bbeb
-    date: 2026-11-28
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.OEIS.«60841»
   decl: OeisA60841.conjecture1
@@ -49,12 +49,12 @@ lean:
         $1/\operatorname{lcm}(i+1, j+1)$ over $\mathbb{Q}$. -/
         def lcmMatrix (n : ℕ) : Matrix (Fin n) (Fin n) ℚ :=
           Matrix.of fun i j : Fin n ↦ 1 / ((Nat.lcm (i.val + 1) (j.val + 1) : ℚ))
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/60841.lean#L37
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/60841.lean#L37
     - name: OeisA60841.integerDetN
       kind: def
       text: |-
         /-- The exceptional values of $n$ where $1/\det(M)$ is conjectured to be an integer. -/
         def integerDetN : Set ℕ :=
           Set.Icc 1 34 ∪ {36, 38}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/60841.lean#L67
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/60841.lean#L67
 added: 2026-10-18

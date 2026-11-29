@@ -26,9 +26,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean#L63
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean#L63
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -58,7 +58,7 @@ lean:
         /-- The joint law of the uniform preference profile and the independent admissibility mask. -/
         noncomputable def marketLaw (n : ℕ) (p : unitInterval) : Measure (Profile n × Admissibility n) :=
           (uniformProfile n).toMeasure.prod (Admissibility.law n p)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean#L36
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean#L36
     - name: Arxiv.«2406.10319».hyperbolaEvent
       kind: def
       text: |-
@@ -74,5 +74,5 @@ lean:
               (∀ M, IsPartialStable ω.1 ω.2 M → |q M * r M - 1| ≤ ε) ∧
               ∀ t ∈ Set.Icc (2 / 3 : ℝ) (3 / 2), ∃ M, IsPartialStable ω.1 ω.2 M ∧
                 max |q M - t| |r M - t⁻¹| ≤ ε}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean#L40
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean#L40
 added: 2026-11-17

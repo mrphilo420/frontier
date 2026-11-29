@@ -19,9 +19,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/ErdosProblems/768.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/768.lean#L78
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/768.lean#L78
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -41,12 +41,12 @@ lean:
         /-- The normalized density $\lvert A \cap [1,N]\rvert/N$. -/
         noncomputable def erdos768Density (N : ℕ) : ℝ :=
           (erdos768Count N : ℝ) / (N : ℝ)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/768.lean#L64
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/768.lean#L64
     - name: Erdos768.erdos768Scale
       kind: def
       text: |-
         /-- The scale $\sqrt{\log N}\log\log N$ appearing in the conjecture. -/
         noncomputable def erdos768Scale (N : ℕ) : ℝ :=
           Real.sqrt (Real.log (N : ℝ)) * Real.log (Real.log (N : ℝ))
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/768.lean#L68
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/768.lean#L68
 added: 2026-11-28

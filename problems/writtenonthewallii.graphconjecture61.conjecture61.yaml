@@ -22,20 +22,20 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/WrittenOnTheWallII/GraphConjecture61.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/WrittenOnTheWallII/GraphConjecture61.lean#L47
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/WrittenOnTheWallII/GraphConjecture61.lean#L47
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: proved
-  summary: "Confirms WOWII Conjecture 61: for a simple connected graph G, the largest induced forest size is at least residue(G)+⌈diam(G)/3⌉. formal-conjectures links a formal proof; its docstring gives no further explanation or attribution."
+  summary: Confirms WOWII Conjecture 61 (largest induced forest size ≥ residue(G)+⌈diam(G)/3⌉). formal-conjectures links a formal proof (Palomar registry) with no further attribution.
   note: formal-conjectures marks this `category research solved` and links a formal proof; its docstring adds nothing more.
   references: []
   formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000035
   detected:
-    commit: f606af160664c5a10952e9a957b100a1cd45bbeb
-    date: 2026-11-28
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.WrittenOnTheWallII.GraphConjecture61
   decl: WrittenOnTheWallII.GraphConjecture61.conjecture61

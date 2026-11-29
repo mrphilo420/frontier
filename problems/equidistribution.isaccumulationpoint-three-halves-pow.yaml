@@ -17,9 +17,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L114
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L114
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -43,9 +43,9 @@ lean:
         -/
         def IsAccumulationPoint (x : ℝ) (s : ℕ → ℝ) : Prop :=
           x ∈ closure (Set.range s \ {x})
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L43
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L43
     - name: Equidistribution.isAccumulationPoint_three_halves_pow.answer
       kind: def
       text: "def isAccumulationPoint_three_halves_pow.answer : ℝ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L108
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L108
 added: 2026-10-18

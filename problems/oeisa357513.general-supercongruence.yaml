@@ -4,8 +4,12 @@ title: Numerator of a sum involving binomial coefficients
 field: mathematics
 tier: proof
 statement: |-
-  We conjecture that $u(p-1) == 0 (mod p^4)$ for all primes $p$,
+  We conjecture that $u(p-1) \equiv 0 \pmod{p^4}$ for all primes $p$,
   with a finite number of exceptions that depend on $m$.
+
+  Ondrej Kutal proved this in 2026. He showed that the exceptional primes are exactly the primes $p$
+  with $(p - 1) \mid (2m + 4)$ and $p \nmid (2m + 7)$. The linked formal proof uses the exceptions
+  $p < 2m + 6$.
 ams:
   - 11
 tags:
@@ -16,11 +20,26 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/OEIS/357513.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/357513.lean#L100
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/357513.lean#L107
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: proved
+  summary: "Proved by Ondrej Kutal (2026): the exceptional primes are exactly those with (p−1)∣(2m+4) and p∤(2m+7). A Lean proof is linked (using exceptions p<2m+6)."
+  note: |-
+    We conjecture that $u(p-1) \equiv 0 \pmod{p^4}$ for all primes $p$,
+    with a finite number of exceptions that depend on $m$.
+
+    Ondrej Kutal proved this in 2026. He showed that the exceptional primes are exactly the primes $p$
+    with $(p - 1) \mid (2m + 4)$ and $p \nmid (2m + 7)$. The linked formal proof uses the exceptions
+    $p < 2m + 6$.
+  references: []
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-21-000016
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.OEIS.«357513»
   decl: OeisA357513.general_supercongruence
@@ -43,5 +62,5 @@ lean:
         noncomputable def u (m : ℕ) (n : ℕ) : ℕ :=
           ∑ k ∈ (Finset.Icc 1 n),
             ((n.choose k : ℚ) ^ 2 * ((n + k).choose k : ℚ) ^ 2) / k ^ (2 * m + 1) |>.num.natAbs
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/357513.lean#L85
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/357513.lean#L87
 added: 2026-10-18

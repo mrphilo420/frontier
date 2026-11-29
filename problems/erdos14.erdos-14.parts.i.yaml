@@ -7,6 +7,9 @@ statement: |-
   Let $A ⊆ \mathbb{N}$. Let $B ⊆ \mathbb{N}$ be the set of integers which are representable
   in exactly one way as the sum of two elements from $A$. Is it true that for all
   $\epsilon > 0$ and large $N$, $|\{1,\ldots,N\} \setminus B| \gg_\epsilon N^{1/2 - \epsilon}$?
+
+  The answer is yes: Kruer and Kohlmeyer [KK26] proved the stronger uniform lower bound
+  $|\{1,\ldots,N\} \setminus B| \gg N^{1/2}$ for every $A \subseteq \mathbb{N}$.
 ams:
   - 11
 tags:
@@ -14,14 +17,31 @@ tags:
 references:
   - label: erdosproblems.com/14
     url: https://www.erdosproblems.com/14
+  - label: PDF
+    url: https://liamkruer.com/assets/work/conjectures/problems/erdos-14/paper/proof.pdf
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/ErdosProblems/14.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/14.lean#L54
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/14.lean#L62
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: answered
+  summary: "Answered: yes — Kruer and Kohlmeyer (preprint, September 2026) prove the stronger uniform bound |{1,…,N} \\ B| ≫ N^{1/2} for every A ⊆ ℕ. A Lean proof is linked."
+  note: |-
+    The answer is yes: Kruer and Kohlmeyer [KK26] proved the stronger uniform lower bound
+    $|\{1,\ldots,N\} \setminus B| \gg N^{1/2}$ for every $A \subseteq \mathbb{N}$.
+  references: []
+  citations:
+    - key: KK26
+      text: Liam Kruer and Jensen Kohlmeyer, *A uniform square-root lower bound for non-unique sums and a resolution of Erdős problem 14*, preprint, September 2026 (PDF)
+      url: https://liamkruer.com/assets/work/conjectures/problems/erdos-14/paper/proof.pdf
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000033
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.ErdosProblems.«14»
   decl: Erdos14.erdos_14.parts.i
@@ -44,11 +64,11 @@ lean:
         -/
         noncomputable def nonUniqueSumCount (A : Set ℕ) (N : ℕ) : ℝ :=
           ((Set.Icc 1 N) \ (allUniqueSums A)).ncard
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/14.lean#L34
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/14.lean#L38
     - name: Erdos14.almostSquareRoot
       kind: def
       text: |-
         noncomputable def almostSquareRoot (ε : ℝ) (N : ℕ) : ℝ :=
           N ^ (1/2 - ε)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/14.lean#L42
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/14.lean#L46
 added: 2026-10-18

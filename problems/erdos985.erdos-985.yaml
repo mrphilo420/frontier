@@ -24,14 +24,14 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/ErdosProblems/985.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/985.lean#L44
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/985.lean#L44
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: proved
-  summary: Yes. Assuming the Generalized Riemann Hypothesis, McGown–Treviño–Trudgian (Funct. Approx. Comment. Math. 55 (2016), arXiv:1508.05182) show the least prime primitive root mod p is below √p−2 for every prime p>2791, with p≤2791 checked by finite computation; the note treats GRH as settled per Alpöge's 2026 note.
+  summary: "Proved, conditional on GRH (now treated as proved per Alpöge's 2026 note): McGown, Treviño and Trudgian (arXiv:1508.05182) show the least prime primitive root mod p is below √p−2 for every prime p>2791, with p≤2791 checked by finite computation."
   note: |-
     The answer is yes. Assuming the Generalized Riemann Hypothesis for Dirichlet $L$-functions, the
     least prime primitive root modulo $p$ is less than $\sqrt{p} - 2$ for every prime $p > 2791$
@@ -46,8 +46,8 @@ upstream_resolution:
       text: Alpöge, L., Note on the Riemann Hypothesis (2026)
       url: https://alpo.ge/remark.pdf
   detected:
-    commit: f606af160664c5a10952e9a957b100a1cd45bbeb
-    date: 2026-11-28
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.ErdosProblems.«985»
   decl: Erdos985.erdos_985

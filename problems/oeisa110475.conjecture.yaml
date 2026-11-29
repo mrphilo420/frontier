@@ -16,9 +16,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/OEIS/110475.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/110475.lean#L94
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/110475.lean#L94
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -44,12 +44,12 @@ lean:
           let numAsterisks := numDistinctPrimes - 1
           let numCarets := (s.filter fun p => f p > 1).card
           numAsterisks + numCarets
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/110475.lean#L37
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/110475.lean#L37
     - name: OeisA110475.exceptionalSet
       kind: def
       text: |-
         /-- The set of exceptional integers. -/
         def exceptionalSet : Finset ℕ :=
           {1, 2, 3, 4, 5, 6, 7, 9, 11}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/110475.lean#L85
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/110475.lean#L85
 added: 2026-10-18

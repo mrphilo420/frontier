@@ -1,6 +1,6 @@
 schema: 1
 id: flintcooksonhills.cookson-hills-series-converges
-title: Convergence of the Flint Hills and Cookson Hills series (cookson_hills_series_converges)
+title: Convergence of the Flint Hills and Cookson Hills series
 field: mathematics
 tier: proof
 statement: The Cookson Hills series summing $sec(n)^2 / n^3$ from $n=1$ to $\infty$ converges.
@@ -13,16 +13,18 @@ references:
     url: https://en.wikipedia.org/wiki/Series_(mathematics)#Examples_of_numerical_series
   - label: "MathWorld: Flint Hills Series"
     url: https://mathworld.wolfram.com/FlintHillsSeries.html
-  - label: Alekseyev, On the Flint Hills series
-    url: https://doi.org/10.48550/arXiv.1104.5100
+  - label: arXiv:1104.5100
+    url: https://arxiv.org/abs/1104.5100
+  - label: arXiv:2208.13356
+    url: https://arxiv.org/abs/2208.13356
   - label: "MathWorld: Cookson Hills Series"
     url: https://mathworld.wolfram.com/CooksonHillsSeries.html
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Wikipedia/FlintCooksonHills.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/FlintCooksonHills.lean#L48
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/FlintCooksonHills.lean#L65
   licence: Apache-2.0
 upstream_status: open
 lean:

@@ -4,9 +4,11 @@ title: Pierce–Birkhoff conjecture
 field: mathematics
 tier: proof
 statement: |-
-  The Pierce-Birkhoff conjecture states that for every real piecewise-polynomial function
+  The Pierce-Birkhoff conjecture asserted that for every real piecewise-polynomial function
   `f : ℝⁿ → ℝ`, there exists a finite set of polynomials `gᵢⱼ ∈ ℝ[x₁, ..., xₙ]` such that
-  `f = supᵢ infⱼ(gᵢⱼ)`.
+  `f = supᵢ infⱼ(gᵢⱼ)`. This is false: Lai, Lim, and Ren [LLR26] constructed a 30-dimensional
+  piecewise-quadratic counterexample on `ℝ³⁰ ≃ S²(ℝ⁵) × S²(ℝ⁵)`, formalized directly against
+  `IsPiecewiseMvPolynomial` and the finite max-of-min normal form below.
 ams:
   - 13
 tags:
@@ -14,22 +16,43 @@ tags:
 references:
   - label: Wikipedia
     url: https://en.wikipedia.org/wiki/Pierce%E2%80%93Birkhoff_conjecture
+  - label: arXiv:2609.10420
+    url: https://arxiv.org/abs/2609.10420
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Wikipedia/PierceBirkhoff.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/PierceBirkhoff.lean#L90
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/PierceBirkhoff.lean#L96
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: disproved
+  summary: "Disproved: Lai, Lim and Ren (arXiv:2609.10420, 2026) construct a 30-dimensional piecewise-quadratic counterexample on ℝ³⁰ ≃ S²(ℝ⁵) × S²(ℝ⁵). A Lean proof is linked."
+  note: |-
+    The Pierce-Birkhoff conjecture asserted that for every real piecewise-polynomial function
+    `f : ℝⁿ → ℝ`, there exists a finite set of polynomials `gᵢⱼ ∈ ℝ[x₁, ..., xₙ]` such that
+    `f = supᵢ infⱼ(gᵢⱼ)`. This is false: Lai, Lim, and Ren [LLR26] constructed a 30-dimensional
+    piecewise-quadratic counterexample on `ℝ³⁰ ≃ S²(ℝ⁵) × S²(ℝ⁵)`, formalized directly against
+    `IsPiecewiseMvPolynomial` and the finite max-of-min normal form below.
+  references: []
+  citations:
+    - key: LLR26
+      text: Zehua Lai, Lek-Heng Lim, and Junyu Ren, *Pierce-Birkhoff conjecture is false*, arXiv:2609.10420 (2026)
+      url: https://arxiv.org/abs/2609.10420
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000027
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.Wikipedia.PierceBirkhoff
   decl: PierceBirkhoff.pierce_birkhoff_conjecture
   statement: |-
-    theorem pierce_birkhoff_conjecture {n : ℕ} (f : (Fin n → ℝ) → ℝ)
-        (hf : IsPiecewiseMvPolynomial f) :
-        ∃ (ι κ : Type) (g : ι → κ → MvPolynomial (Fin n) ℝ), Finite ι ∧ Finite κ ∧
-          ∀ x, f x = ⨆ i, ⨅ j, MvPolynomial.eval x (g i j)
+    theorem pierce_birkhoff_conjecture :
+        ¬ ∀ {n : ℕ} (f : (Fin n → ℝ) → ℝ),
+          IsPiecewiseMvPolynomial f →
+          ∃ (ι κ : Type) (g : ι → κ → MvPolynomial (Fin n) ℝ), Finite ι ∧ Finite κ ∧
+            ∀ x, f x = ⨆ i, ⨅ j, MvPolynomial.eval x (g i j)
   context:
     - open PierceBirkhoff
     - open scoped Polynomial
@@ -50,5 +73,5 @@ lean:
             (∀ i, IsSemiAlgebraic (P i)) ∧
             (⋃ i, P i) = Set.univ ∧
             ∀ᵉ (i : ι) (x ∈ P i), f x = MvPolynomial.eval x (g i)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/PierceBirkhoff.lean#L56
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/PierceBirkhoff.lean#L59
 added: 2026-10-18

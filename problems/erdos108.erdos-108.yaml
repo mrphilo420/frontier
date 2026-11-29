@@ -18,19 +18,19 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/ErdosProblems/108.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/108.lean#L41
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/108.lean#L41
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
-  outcome: disproved
-  summary: "No: for r ≥ 5 there is no finite f(k,r) bounding every high-chromatic graph into containing a high-girth, high-chromatic subgraph, per the Erdős Problems database entry (erdosproblems.com/108). No prover or publication is cited beyond that entry."
+  outcome: answered
+  summary: "Answered: no — once r ≥ 5, not every graph with chromatic number ≥ f(k,r) contains a subgraph of girth ≥ r and chromatic number ≥ k, per the Erdős Problems database entry (erdosproblems.com/108). No prover or publication is cited beyond that entry."
   note: The answer is no for $r \geq 5$. See the reference above.
   references: []
   detected:
-    commit: f606af160664c5a10952e9a957b100a1cd45bbeb
-    date: 2026-11-28
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.ErdosProblems.«108»
   decl: Erdos108.erdos_108

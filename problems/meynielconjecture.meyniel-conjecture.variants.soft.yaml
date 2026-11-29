@@ -7,8 +7,7 @@ statement: |-
   **The soft Meyniel conjecture.**
 
   There are constants `ε, C > 0` such that every connected graph on `n` vertices has cop number
-  at most `C n^(1 - ε)`. Even this weakening of Meyniel's conjecture is open; no bound of the
-  form `O(n^(1 - ε))` is known. See [BB12].
+  at most `C n^(1 - ε)`. Geneson's formalization proves the stronger bound `n^(2/3 + o(1))`.
 ams:
   - 5
   - 91
@@ -21,11 +20,24 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Wikipedia/MeynielConjecture.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MeynielConjecture.lean#L126
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/MeynielConjecture.lean#L126
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: proved
+  summary: "Proved: the soft Meyniel conjecture (cop number ≤ Cn^{1-ε}) follows from Geneson's formalised stronger bound n^{2/3+o(1)}. A Lean proof is linked."
+  note: |-
+    **The soft Meyniel conjecture.**
+
+    There are constants `ε, C > 0` such that every connected graph on `n` vertices has cop number
+    at most `C n^(1 - ε)`. Geneson's formalization proves the stronger bound `n^(2/3 + o(1))`.
+  references: []
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000031&version=1
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.Wikipedia.MeynielConjecture
   decl: MeynielConjecture.meyniel_conjecture.variants.soft
@@ -47,5 +59,5 @@ lean:
         robber on `G`. -/
         noncomputable def copNumber (G : SimpleGraph V) : ℕ :=
           sInf {k | CopsWin G k}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MeynielConjecture.lean#L64
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/MeynielConjecture.lean#L64
 added: 2026-11-17

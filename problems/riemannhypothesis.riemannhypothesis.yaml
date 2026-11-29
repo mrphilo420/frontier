@@ -31,20 +31,20 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: f606af160664c5a10952e9a957b100a1cd45bbeb
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Millennium/RiemannHypothesis.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Millennium/RiemannHypothesis.lean#L59
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Millennium/RiemannHypothesis.lean#L59
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: proved
-  summary: formal-conjectures links a Lean proof at github.com/leanprover-community/riemann-hypothesis (the same proof underlying `grh.generalized-riemann-hypothesis`), tracing to Alpöge's 2026 note ("Note on the Riemann Hypothesis", alpo.ge/remark.pdf). A Lean proof is linked.
+  summary: "Proved: formal-conjectures links a Lean proof at github.com/leanprover-community/riemann-hypothesis, citing L. Alpöge's 2026 note (alpo.ge/remark.pdf). A Lean proof is linked."
   note: formal-conjectures marks this `category research solved` and links a formal proof; its docstring adds nothing more.
   references: []
   formal_proof: https://github.com/leanprover-community/riemann-hypothesis
   detected:
-    commit: f606af160664c5a10952e9a957b100a1cd45bbeb
-    date: 2026-11-28
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.Millennium.RiemannHypothesis
   decl: RiemannHypothesis.riemannHypothesis
