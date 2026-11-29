@@ -23,9 +23,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/ErdosProblems/725.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/725.lean#L74
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/725.lean#L74
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -45,9 +45,9 @@ lean:
         labelled and the rows are ordered. It is $0$ for $k>n\geq 1$ and $1$ for $k=0$. -/
         noncomputable def L (k n : ℕ) : ℕ :=
           Nat.card {M : Fin k → Fin n → Fin n // IsLatinRectangle M}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/725.lean#L45
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/725.lean#L45
     - name: Erdos725.erdos_725.answer
       kind: def
       text: "def erdos_725.answer : ℕ → ℕ → ℝ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/725.lean#L65
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/725.lean#L65
 added: 2026-11-17

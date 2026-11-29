@@ -22,9 +22,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/GreensOpenProblems/74.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/GreensOpenProblems/74.lean#L73
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/74.lean#L73
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -46,9 +46,9 @@ lean:
         -/
         noncomputable def maxNoFiveCoplanar (d N : ℕ) : ℕ :=
           sSup {m | ∃ A ⊆ Fintype.piFinset (fun _ : Fin d ↦ Finset.Icc 1 N), #A = m ∧ NoFiveCoplanar A}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/GreensOpenProblems/74.lean#L46
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/74.lean#L46
     - name: Green74.green_74.answer
       kind: def
       text: "def green_74.answer : ℕ → ℕ → ℕ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/GreensOpenProblems/74.lean#L62
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/74.lean#L62
 added: 2026-11-17

@@ -22,9 +22,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Wikipedia/RepunitPrime.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/RepunitPrime.lean#L73
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/RepunitPrime.lean#L73
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -42,5 +42,5 @@ lean:
         /-- The decimal repunit of length $n$, defined as $1 + 10 + \cdots + 10^{n-1}$. -/
         def repunit10 (n : ℕ) : ℕ :=
           ∑ i ∈ Finset.range n, 10 ^ i
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/RepunitPrime.lean#L37
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/RepunitPrime.lean#L37
 added: 2026-10-18

@@ -10,14 +10,16 @@ ams:
 tags:
   - wikipedia
 references:
-  - label: Wikipedia
+  - label: "Wikipedia: Particular values of the Riemann zeta function"
     url: https://en.wikipedia.org/wiki/Particular_values_of_the_Riemann_zeta_function
+  - label: "Wikipedia: Apéry's constant"
+    url: https://en.wikipedia.org/wiki/Ap%C3%A9ry%27s_constant
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Wikipedia/RiemannZetaValues.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/RiemannZetaValues.lean#L63
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/RiemannZetaValues.lean#L65
   licence: Apache-2.0
 upstream_status: open
 lean:

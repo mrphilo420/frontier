@@ -15,11 +15,17 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Paper/RiemannHypothesisEquivalents.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L181
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L181
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  note: formal-conjectures marks this `category research solved`; its docstring adds nothing more.
+  references: []
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.Paper.RiemannHypothesisEquivalents
   decl: RiemannHypothesis.weil_positivity_criterion_rhs
@@ -40,14 +46,14 @@ lean:
         noncomputable def weilArchimedean (f : ℝ → ℝ) : ℝ :=
           ((4 * π).log + eulerMascheroniConstant) * f 0 +
             ∫ x in Set.Ioi 0, (f x + f (-x) - 2 * exp (-x / 2) * f 0) * exp (x / 2) / (exp x - exp (-x))
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L148
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L148
     - name: RiemannHypothesis.weilNonArchimedean
       kind: def
       text: |-
         /-- The additive non-Archimedean factor appearing in the Weil criterion. -/
         noncomputable def weilNonArchimedean (p : ℕ) (f : ℝ → ℝ) : ℝ :=
             log p * ∑' m : ℕ, exp (-(m + 1) * log p / 2) * (f ((m + 1) * log p) + f (-(m + 1) * log p))
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L153
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L153
     - name: RiemannHypothesis.IsTestFunction
       kind: def
       text: |-
@@ -55,5 +61,5 @@ lean:
         where $\hat{g}$ is the Mellin transform, corresponds to the vanishing of the Fourier transform
         at $\pm 1/2$. -/
         def IsTestFunction (g : ℝ → ℝ) : Prop := ∫ x, g x * exp (x / 2) = 0 ∧ ∫ x, g x * exp (-x / 2) = 0
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L157
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L157
 added: 2026-10-18

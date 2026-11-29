@@ -6,6 +6,8 @@ tier: proof
 statement: |-
   For every r ≥ 4 and k ≥ 2 is there some finite f(k,r) such that every graph of chromatic number ≥ f(k,r)
   contains a subgraph of girth ≥ r and chromatic number ≥ k?
+
+  The answer is no for $r \geq 5$. See the reference above.
 ams:
   - 5
 tags:
@@ -16,17 +18,23 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/ErdosProblems/108.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/108.lean#L39
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/108.lean#L41
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  note: The answer is no for $r \geq 5$. See the reference above.
+  references: []
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.ErdosProblems.«108»
   decl: Erdos108.erdos_108
   statement: |-
     theorem erdos_108 :
-        ∀ r ≥ 4, ∀ k ≥ (2 : ℕ), ∃ (f : ℕ),
+        ¬ ∀ r ≥ 4, ∀ k ≥ (2 : ℕ), ∃ (f : ℕ),
         ∀ (V : Type u) (G : SimpleGraph V) (_ : Nonempty V)
           (hchro : f ≤ SimpleGraph.chromaticNumber G),
         ∃ (H : G.Subgraph), (SimpleGraph.girth H.coe ≥ r) ∧

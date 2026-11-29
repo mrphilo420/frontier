@@ -8,7 +8,8 @@ statement: |-
   unconditionally? That is, is there $\delta > 0$ such that
   $$Q(x) = \frac{\zeta(3/2)}{\zeta(3)} x^{1/2} + \frac{\zeta(2/3)}{\zeta(2)} x^{1/3} +
   O(x^{1/6 - \delta})?$$
-  Improvements are known under the Riemann Hypothesis.
+  The answer is yes. Liu proved the exponent $121/860 + \varepsilon$ assuming the Riemann
+  Hypothesis [SA26, §1], and the Riemann Hypothesis is proved [Al26].
 ams:
   - 11
 tags:
@@ -16,14 +17,37 @@ tags:
 references:
   - label: Wikipedia
     url: https://en.wikipedia.org/wiki/Powerful_number
+  - label: arXiv:2609.02327
+    url: https://arxiv.org/abs/2609.02327
+  - label: Note on the Riemann Hypothesis
+    url: https://alpo.ge/remark.pdf
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L83
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L88
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  note: |-
+    Can the exponent $1/6$ in the error term of the Bateman–Grosswald asymptotic be improved
+    unconditionally? That is, is there $\delta > 0$ such that
+    $$Q(x) = \frac{\zeta(3/2)}{\zeta(3)} x^{1/2} + \frac{\zeta(2/3)}{\zeta(2)} x^{1/3} +
+    O(x^{1/6 - \delta})?$$
+    The answer is yes. Liu proved the exponent $121/860 + \varepsilon$ assuming the Riemann
+    Hypothesis [SA26, §1], and the Riemann Hypothesis is proved [Al26].
+  references: []
+  citations:
+    - key: SA26
+      text: Sankaranarayanan, A. and Akhilesh, P., *On the counting function of square-full numbers*, arXiv:2609.02327 (2026)
+      url: https://arxiv.org/abs/2609.02327
+    - key: Al26
+      text: Alpöge, L., Note on the Riemann Hypothesis (2026)
+      url: https://alpo.ge/remark.pdf
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.Wikipedia.PowerfulNumbersDensity
   decl: PowerfulNumbersDensity.error_term_improvement
@@ -41,18 +65,18 @@ lean:
       text: |-
         /-- $Q(x)$ is the number of powerful integers $n$ with $1 \le n \le x$. -/
         noncomputable abbrev Q (x : ℝ) : ℕ := {n : ℕ | 0 < n ∧ n.Powerful ∧ (n : ℝ) ≤ x}.ncard
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L44
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L48
     - name: PowerfulNumbersDensity.A
       kind: abbrev
       text: |-
         /-- The leading constant $\zeta(3/2)/\zeta(3) = 2.173\ldots$ -/
         noncomputable abbrev A : ℝ := (riemannZeta (3 / 2)).re / (riemannZeta 3).re
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L47
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L51
     - name: PowerfulNumbersDensity.B
       kind: abbrev
       text: |-
         /-- The second-order constant $\zeta(2/3)/\zeta(2)$, where $\zeta(2/3)$ is given by analytic
         continuation. -/
         noncomputable abbrev B : ℝ := (riemannZeta (2 / 3)).re / (riemannZeta 2).re
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L50
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L54
 added: 2026-10-18

@@ -3,7 +3,11 @@ id: erdos97.erdos-97
 title: Erdős Problem 97
 field: mathematics
 tier: proof
-statement: Does every convex polygon have a vertex with no other 4 vertices equidistant from it?
+statement: |-
+  Does every convex polygon have a vertex with no other 4 vertices equidistant from it?
+
+  The answer is no. For all large $n$ there is a convex polygon with $n$ vertices such that every
+  vertex has $\gg \log\log n$ vertices at distance $1$. See the reference above.
 ams:
   - 52
 tags:
@@ -14,17 +18,25 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/ErdosProblems/97.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/97.lean#L79
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/97.lean#L82
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  note: |-
+    The answer is no. For all large $n$ there is a convex polygon with $n$ vertices such that every
+    vertex has $\gg \log\log n$ vertices at distance $1$. See the reference above.
+  references: []
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.ErdosProblems.«97»
   decl: Erdos97.erdos_97
   statement: |-
     theorem erdos_97 :
-        ∀ A : Finset ℝ², A.Nonempty → ConvexIndep A → ¬HasNEquidistantProperty 4 A
+        ¬ ∀ A : Finset ℝ², A.Nonempty → ConvexIndep A → ¬HasNEquidistantProperty 4 A
   context:
     - open Erdos97
     - open EuclideanGeometry
@@ -39,5 +51,5 @@ lean:
         -/
         def HasNEquidistantProperty (n : ℕ) (A : Finset ℝ²) : Prop :=
           HasNEquidistantPointsOn n A A
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/97.lean#L47
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/97.lean#L47
 added: 2026-10-18

@@ -1,0 +1,74 @@
+schema: 1
+id: erdos792.erdos-792
+title: Erdős Problem 792
+field: mathematics
+tier: proof
+statement: |-
+  Let $f(n)$ be maximal such that in any $A\subset \mathbb{Z}$ with $\lvert A\rvert=n$ there exists
+  some sum-free subset $B\subseteq A$ with $\lvert B\rvert \geq f(n)$, so that there are no
+  solutions to
+  $$a+b=c$$
+  with $a,b,c\in B$, allowing $a=b$. Estimate $f(n)$.
+
+  Since $f(n) = n/3 + o(n)$ is known, we interpret "estimate" as
+  determining the order of magnitude of the excess $f(n) - n/3$.
+ams:
+  - 5
+  - 11
+tags:
+  - erdos-problems
+references:
+  - label: erdosproblems.com/792
+    url: https://www.erdosproblems.com/792
+  - label: Ben Green's Open Problem 1
+    url: https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#section.1
+  - label: PDF
+    url: https://web.math.princeton.edu/~nalon/PDFS/Publications2/Sum-free%20subsets.pdf
+  - label: arXiv:2502.08624
+    url: https://arxiv.org/abs/2502.08624
+  - label: DOI
+    url: https://doi.org/10.1007/BF02774027
+  - label: PDF
+    url: https://www.renyi.hu/~p_erdos/1965-02.pdf
+  - label: PDF
+    url: https://www.renyi.hu/~p_erdos/1973-21.pdf
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  path: FormalConjectures/ErdosProblems/792.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/792.lean#L114
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.ErdosProblems.«792»
+  decl: Erdos792.erdos_792
+  statement: |-
+    theorem erdos_792 :
+        (fun n : ℕ => (f n : ℝ) - n / 3) =Θ[atTop] erdos_792.answer
+  context:
+    - open Erdos792
+    - open Filter Asymptotics
+  definitions:
+    - name: Erdos792.f
+      kind: def
+      text: |-
+        /--
+        The largest size we can guarantee for a sum-free subset of any set of `n` integers.
+
+        Zero is allowed, as in the problem's wording. This gives `f 1 = 0`.
+        The same number can be used twice in a sum, so `a + a = c` is forbidden too.
+        -/
+        noncomputable def f (n : ℕ) : ℕ :=
+          sSup {m : ℕ |
+            ∀ A : Finset ℤ, A.card = n →
+              ∃ B : Finset ℤ,
+                B ⊆ A ∧ IsSumFree (B : Set ℤ) ∧ m ≤ B.card}
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/792.lean#L51
+    - name: Erdos792.erdos_792.answer
+      kind: def
+      text: |-
+        def erdos_792.answer : ℕ → ℝ := by
+          sorry
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/792.lean#L100
+added: 2026-11-29

@@ -26,9 +26,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Wikipedia/HardyLittlewood.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/HardyLittlewood.lean#L94
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/HardyLittlewood.lean#L94
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -46,18 +46,18 @@ lean:
       kind: def
       text: |-
         /--
-        The first Hardy–Littlewood conjecture for the tuple $(m_0, m_1, \dots, m_k)$: if $m_0 = 0$ and
-        the $m_i$ are pairwise distinct, then
+        The first Hardy–Littlewood conjecture for the tuple $(m_0, m_1, \dots, m_k)$: if $m_0 = 0$,
+        the $m_i$ ($i \neq 0$) are positive even integers, and the $m_i$ are pairwise distinct, then
         $$
           \pi_P(n)\sim C_P\int_2^n\frac{dt}{\log^{k+1}t}.
         $$
         -/
         def FirstHardyLittlewoodConjectureFor {k : ℕ} (m : Fin k.succ → ℕ) : Prop :=
-          m 0 = 0 → Function.Injective m →
+          m 0 = 0 → (∀ i ≠ 0, Even (m i)) → Function.Injective m →
             let C : ℝ :=
               2 ^ k * ∏' (q : { q : ℕ // q.Prime ∧ 3 ≤ q}),
                 (1 - (Nat.numResidues q m : ℝ) / q) / (1 - 1 / q) ^ k.succ
             let π_P : ℕ → ℝ := fun n => (Nat.primeTupleCounting m n : ℝ)
             π_P ~[atTop] fun n => C * ∫ t in (2)..n, 1 / t.log ^ k.succ
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/HardyLittlewood.lean#L64
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/HardyLittlewood.lean#L64
 added: 2026-10-18

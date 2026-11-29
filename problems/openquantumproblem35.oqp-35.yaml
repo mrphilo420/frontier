@@ -20,9 +20,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/OpenQuantumProblems/35.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/OpenQuantumProblems/35.lean#L937
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OpenQuantumProblems/35.lean#L937
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -41,9 +41,9 @@ lean:
         /-- Existence of an $\mathrm{AME}(n,d)$ state. -/
         def ExistsAME (n d : ℕ) : Prop :=
           ∃ ψ : StateVector n d, IsAME (n := n) (d := d) ψ
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/OpenQuantumProblems/35.lean#L247
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OpenQuantumProblems/35.lean#L247
     - name: OpenQuantumProblem35.oqp_35.answer
       kind: def
       text: "def oqp_35.answer : Set (ℕ × ℕ) := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/OpenQuantumProblems/35.lean#L933
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OpenQuantumProblems/35.lean#L933
 added: 2026-10-18

@@ -14,9 +14,9 @@ references: []
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Paper/Homogenous.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Paper/Homogenous.lean#L102
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/Homogenous.lean#L102
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -40,7 +40,7 @@ lean:
         -/
         class HomogeneousSpace (X : Type*) [TopologicalSpace X] : Prop where
           exists_equiv : ∀ x y : X, ∃ f : X ≃ₜ X, f x = y
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Paper/Homogenous.lean#L42
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/Homogenous.lean#L42
     - name: Homogeneous.CountablyMonolithicSpace
       kind: class
       text: |-
@@ -48,5 +48,5 @@ lean:
         the closure of every countable subspace is metrizable. -/
         class CountablyMonolithicSpace (X : Type*) [TopologicalSpace X] : Prop where
           metrizable_of_closure_of_countable : ∀ ⦃s : Set X⦄, s.Countable → MetrizableSpace (closure s)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Paper/Homogenous.lean#L78
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/Homogenous.lean#L78
 added: 2026-10-18

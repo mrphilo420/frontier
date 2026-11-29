@@ -3,7 +3,13 @@ id: erdos985.erdos-985
 title: Erdős Problem 985
 field: mathematics
 tier: proof
-statement: Is it true that, for every prime $p$, there is a prime $q \leq p$ which is a primitive root modulo $p$?
+statement: |-
+  Is it true that, for every prime $p$, there is a prime $q \leq p$ which is a primitive root modulo $p$?
+
+  The answer is yes. Assuming the Generalized Riemann Hypothesis for Dirichlet $L$-functions, the
+  least prime primitive root modulo $p$ is less than $\sqrt{p} - 2$ for every prime $p > 2791$
+  [MTT16, Theorem 1]. A finite computation covers the odd primes $p \leq 2791$. The Generalized
+  Riemann Hypothesis is proved [Al26].
 ams:
   - 11
 tags:
@@ -11,14 +17,35 @@ tags:
 references:
   - label: erdosproblems.com/985
     url: https://www.erdosproblems.com/985
+  - label: arXiv:1508.05182
+    url: https://arxiv.org/abs/1508.05182
+  - label: Note on the Riemann Hypothesis
+    url: https://alpo.ge/remark.pdf
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/ErdosProblems/985.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/985.lean#L34
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/985.lean#L44
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  note: |-
+    The answer is yes. Assuming the Generalized Riemann Hypothesis for Dirichlet $L$-functions, the
+    least prime primitive root modulo $p$ is less than $\sqrt{p} - 2$ for every prime $p > 2791$
+    [MTT16, Theorem 1]. A finite computation covers the odd primes $p \leq 2791$. The Generalized
+    Riemann Hypothesis is proved [Al26].
+  references: []
+  citations:
+    - key: MTT16
+      text: McGown, K., Treviño, E. and Trudgian, T., *Resolving Grosswald's conjecture on GRH*. Funct. Approx. Comment. Math. 55 (2016), 215–225. arXiv:1508.05182
+      url: https://arxiv.org/abs/1508.05182
+    - key: Al26
+      text: Alpöge, L., Note on the Riemann Hypothesis (2026)
+      url: https://alpo.ge/remark.pdf
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.ErdosProblems.«985»
   decl: Erdos985.erdos_985

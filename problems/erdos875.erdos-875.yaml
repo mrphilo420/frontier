@@ -34,9 +34,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/ErdosProblems/875.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/875.lean#L93
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/875.lean#L93
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -59,7 +59,7 @@ lean:
         $a=0+a\in S_1\cap S_2$. -/
         def IsAdmissible (A : Set ℕ) : Prop :=
           (Set.Ici (1 : ℕ)).PairwiseDisjoint (rSums A)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/875.lean#L48
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/875.lean#L48
     - name: Erdos875.gap
       kind: def
       text: |-
@@ -68,9 +68,9 @@ lean:
         `n = 0` is junk and is never used, since the statements below only concern large `n`. -/
         noncomputable def gap (A : Set ℕ) (n : ℕ) : ℕ :=
           Nat.nth (· ∈ A) n - Nat.nth (· ∈ A) (n - 1)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/875.lean#L60
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/875.lean#L60
     - name: Erdos875.erdos_875.answer
       kind: def
       text: "def erdos_875.answer : Set ℝ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/875.lean#L77
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/875.lean#L77
 added: 2026-11-17

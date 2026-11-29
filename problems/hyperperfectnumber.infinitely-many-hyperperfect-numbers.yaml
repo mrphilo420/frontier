@@ -1,0 +1,50 @@
+schema: 1
+id: hyperperfectnumber.infinitely-many-hyperperfect-numbers
+title: Hyperperfect numbers (infinitely_many_hyperperfect_numbers)
+field: mathematics
+tier: proof
+statement: |-
+  Infinitely many non-perfect hyperperfect integers ($k \ge 2$, listed in
+  [OEIS A007592](https://oeis.org/A007592)) exist. This follows from
+  `minoli_bear_hyperperfect_conjecture` (Guy 2004, §B2, pp. 74–75), because
+  $n - 1 = k(\sigma_1(n) - n - 1)$ uniquely fixes $k$ for any $n > 1$ (for $k = 1$, cf.
+  `PerfectNumbers.infinitely_many_perfect`).
+ams:
+  - 11
+tags:
+  - wikipedia
+references:
+  - label: "Wikipedia: Hyperperfect number"
+    url: https://en.wikipedia.org/wiki/Hyperperfect_number
+  - label: OEIS A007592
+    url: https://oeis.org/A007592
+  - label: OEIS A007593
+    url: https://oeis.org/A007593
+  - label: J. S. McCranie (2000)
+    url: https://cs.uwaterloo.ca/journals/JIS/VOL3/mccranie.html
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  path: FormalConjectures/Wikipedia/HyperperfectNumber.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/HyperperfectNumber.lean#L126
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.Wikipedia.HyperperfectNumber
+  decl: HyperperfectNumber.infinitely_many_hyperperfect_numbers
+  statement: |-
+    theorem infinitely_many_hyperperfect_numbers :
+        {n : ℕ | ∃ k ≥ 2, IsHyperperfect k n}.Infinite
+  context:
+    - open HyperperfectNumber
+  definitions:
+    - name: HyperperfectNumber.IsHyperperfect
+      kind: def
+      text: |-
+        /-- Predicate asserting that $n > 1$ is $k$-hyperperfect ($k \ge 1$):
+        $n = 1 + k \cdot (s(n) - 1)$ where $s(n)$ sums the proper divisors of $n$. -/
+        def IsHyperperfect (k n : ℕ) : Prop :=
+          0 < k ∧ 1 < n ∧ n = 1 + k * ((∑ d ∈ n.properDivisors, d) - 1)
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/HyperperfectNumber.lean#L50
+added: 2026-11-29

@@ -13,14 +13,18 @@ references:
     url: https://en.wikipedia.org/wiki/Mersenne_conjectures
   - label: "Wikipedia: Catalan's Mersenne conjecture"
     url: https://en.wikipedia.org/wiki/Catalan%27s_Mersenne_conjecture
+  - label: "Wikipedia: List of unsolved problems in mathematics"
+    url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics#Prime_numbers
+  - label: "Wikipedia: Wieferich prime"
+    url: https://en.wikipedia.org/wiki/Wieferich_prime
   - label: "MathWorld: Catalan-Mersenne Number"
     url: https://mathworld.wolfram.com/Catalan-MersenneNumber.html
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Wikipedia/Mersenne.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/Mersenne.lean#L135
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/Mersenne.lean#L139
   licence: Apache-2.0
 upstream_status: open
 lean:

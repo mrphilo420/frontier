@@ -1,11 +1,16 @@
 schema: 1
 id: oeisa86766.conjecture2
-title: Smallest $r$ such that (concatenation of $n$, $r$ times) $\cdot 10 + 1$ is prime (conjecture2)
+title: Smallest $r$ such that (concatenation of $n$, $r$ times) $\cdot 10 + 1$ is prime
 field: mathematics
 tier: proof
 statement: |-
   Conjecture: If $n$ is not of the form $10^m$ then $a(n)$ is nonzero.
   - _Farideh Firoozbakht_, Jan 07 2015
+
+  This is false: e.g. for $n = 104040$ (and also $n = 750760$), which is not a power of $10$,
+  every candidate $p_r = 10 n \sum_{i=0}^{r-1} 10^{6i} + 1$ satisfies
+  $999999 \cdot p_r = (1020 \cdot 10^{3r} - 201)(1020 \cdot 10^{3r} + 201)$ and is therefore
+  composite for all $r \geq 1$, so $a(104040) = 0$.
 ams:
   - 11
 tags:
@@ -16,15 +21,28 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/OEIS/86766.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/OEIS/86766.lean#L163
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/86766.lean#L169
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  note: |-
+    This is false: e.g. for $n = 104040$ (and also $n = 750760$), which is not a power of $10$,
+    every candidate $p_r = 10 n \sum_{i=0}^{r-1} 10^{6i} + 1$ satisfies
+    $999999 \cdot p_r = (1020 \cdot 10^{3r} - 201)(1020 \cdot 10^{3r} + 201)$ and is therefore
+    composite for all $r \geq 1$, so $a(104040) = 0$.
+  references: []
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000028
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.OEIS.«86766»
   decl: OeisA86766.conjecture2
-  statement: "theorem conjecture2 (n : ℕ) (hn : 0 < n) (h : ∀ m : ℕ, n ≠ 10 ^ m) : a n ≠ 0"
+  statement: |-
+    theorem conjecture2 :
+        ¬ ∀ (n : ℕ), 0 < n → (∀ m : ℕ, n ≠ 10 ^ m) → a n ≠ 0
   context:
     - open OeisA86766
   definitions:
@@ -41,5 +59,5 @@ lean:
             let repCatVal (r : ℕ) : ℕ := n * ∑ i ∈ Finset.range r, M ^ i
             let primeCandidate (r : ℕ) : ℕ := repCatVal r * 10 + 1
             sInf {r : ℕ | 0 < r ∧ (primeCandidate r).Prime}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/OEIS/86766.lean#L36
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/86766.lean#L36
 added: 2026-10-18

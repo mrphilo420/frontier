@@ -1,0 +1,66 @@
+schema: 1
+id: montgomerypaircorrelationconjecture.montgomery-pair-correlation-conjecture.variants.general-interval
+title: "Montgomery's GUE pair correlation conjecture for zeta zeros (variant: general_interval)"
+field: mathematics
+tier: proof
+statement: |-
+  General-interval form of Montgomery's Pair Correlation Conjecture: given `RiemannHypothesis`,
+  for any fixed $\alpha \le \beta$, the normalized pair count converges to
+  $\int_\alpha^\beta \left(1 - \operatorname{sinc}(\pi u)^2\right) du + \mathbf{1}_{0 \in [\alpha,
+  \beta]}$ as $T \to \infty$.
+ams:
+  - 11
+  - 30
+tags:
+  - wikipedia
+  - variant
+references:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Montgomery%27s_pair_correlation_conjecture
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  path: FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L128
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.Wikipedia.MontgomeryPairCorrelationConjecture
+  decl: MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval
+  statement: |-
+    theorem montgomery_pair_correlation_conjecture.variants.general_interval
+        (hRH : RiemannHypothesis) (α β : ℝ) (hαβ : α ≤ β) :
+        Filter.Tendsto
+          (fun T : ℝ => (zetaPairCorrelationCount T α β : ℝ) / ((T / (2 * Real.pi)) * Real.log T))
+          Filter.atTop
+          (nhds ((∫ u in α..β, guePairKernel u) + if (0 : ℝ) ∈ Set.Icc α β then 1 else 0))
+  context:
+    - open MontgomeryPairCorrelationConjecture
+    - open MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture
+    - open MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants
+    - open scoped Classical
+  definitions:
+    - name: MontgomeryPairCorrelationConjecture.zetaPairCorrelationCount
+      kind: def
+      text: |-
+        /-- Multiplicity-weighted count of ordered ordinate pairs $(\gamma_1, \gamma_2) \in (0, T]^2$ of
+        critical-line zeros of $\zeta(s)$ satisfying
+        $\frac{2\pi\alpha}{\log T} \le \gamma_1 - \gamma_2 \le \frac{2\pi\beta}{\log T}$. -/
+        noncomputable def zetaPairCorrelationCount (T α β : ℝ) : ℕ :=
+          ∑ᶠ γ₂ ∈ Set.Ioc 0 T,
+            zetaCriticalZeroMultiplicity γ₂ *
+              Complex.zeroCountOn riemannZeta
+                {s : ℂ | s.re = 1 / 2 ∧ s.im ∈ Set.Ioc 0 T ∧
+                  2 * Real.pi * α / Real.log T ≤ s.im - γ₂ ∧
+                  s.im - γ₂ ≤ 2 * Real.pi * β / Real.log T}
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L51
+    - name: MontgomeryPairCorrelationConjecture.guePairKernel
+      kind: def
+      text: |-
+        /-- Dyson–Montgomery GUE two-point correlation kernel $1 - \operatorname{sinc}(\pi u)^2$,
+        continuously extended by `0` at $u = 0$. -/
+        noncomputable def guePairKernel (u : ℝ) : ℝ :=
+          1 - Real.sinc (Real.pi * u) ^ 2
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L62
+added: 2026-11-29
