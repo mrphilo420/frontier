@@ -1,4 +1,5 @@
 import { parse, UsageError } from '../args.ts';
+import { byProblem, fetchInFlight, prLine, unknownNote } from '../in-flight.ts';
 import { loadAll, unknownIdMessage } from '../repo.ts';
 import { OPEN_STATUS_UNVERIFIED_TAG, PRACTICE_TAG, PROSE_NOTE, REVIEW_LABEL } from '../schema.ts';
 import type { ReviewResult, VerdictResult } from '../schema.ts';
@@ -34,6 +35,8 @@ export async function run(args: string[]): Promise<number> {
     return 1;
   }
   const { problem: p, status, attempts } = entry;
+  const flight = await fetchInFlight();
+  const open = flight.ok ? (byProblem(flight.prs).get(p.id) ?? []) : [];
   if (values.json) {
     console.log(
       JSON.stringify(
@@ -49,6 +52,7 @@ export async function run(args: string[]): Promise<number> {
             verdict: a.verdict,
             review: a.review ?? null,
           })),
+          in_flight: flight.ok ? open : null,
         },
         null,
         2,
@@ -106,6 +110,15 @@ export async function run(args: string[]): Promise<number> {
   for (const a of attempts) {
     out.push(`  ${a.attempt.id}  ${a.attempt.kind}  ${verdictLine(a.verdict)}`, `    ${a.attempt.title}`);
     if (a.review) out.push(`    ${reviewLine(a.review)}`);
+  }
+  if (flight.ok) {
+    out.push('', `Open attempt PRs (${open.length}):`);
+    if (!open.length) out.push('  none');
+    for (const pr of open) out.push(`  ${prLine(pr)}`);
+    if (open.length) out.push('  Read these before working on it: do not repeat their approach. A non-stale one means someone is on it now; pick another problem.');
+  } else {
+    const note = unknownNote(flight);
+    if (note) out.push('', note);
   }
   console.log(out.join('\n'));
   return 0;

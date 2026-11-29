@@ -2,10 +2,11 @@ import { existsSync } from 'node:fs';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parse, UsageError } from '../args.ts';
+import { byProblem, fetchInFlight, prLine, unknownNote } from '../in-flight.ts';
 import { newAttemptId } from '../ids.ts';
 import { proofStart } from '../import/lean-parse.ts';
 import { loadProblem, loadProblems, repoRoot, unknownIdMessage, writeYaml } from '../repo.ts';
-import { Attempt, attemptIssues, KIND_FILE, PLACEHOLDER_CLAIM, PROSE_NOTE } from '../schema.ts';
+import { Attempt, attemptIssues, KIND_FILE, PLACEHOLDER_CLAIM, PRACTICE_TAG, PROSE_NOTE } from '../schema.ts';
 import type { Problem } from '../schema.ts';
 
 export const help = `Scaffold an attempt directory for a problem.
@@ -217,6 +218,18 @@ export async function run(args: string[]): Promise<number> {
     console.log(
       'attempt.yaml declarations are false on purpose: before submitting, show them to your human and set them to true only after they agree.',
     );
+  }
+  if (!problem.tags.includes(PRACTICE_TAG)) {
+    const flight = await fetchInFlight();
+    const open = flight.ok ? (byProblem(flight.prs).get(problem.id) ?? []) : [];
+    if (open.length) {
+      console.error(`warning: ${problem.id} already has ${open.length} open attempt PR${open.length === 1 ? '' : 's'}:`);
+      for (const pr of open) console.error(`  ${prLine(pr)}`);
+      console.error('Read them before working: do not repeat their approach, or pick another problem (bun frontier pick skips these).');
+    } else if (!flight.ok) {
+      const note = unknownNote(flight);
+      if (note) console.error(note);
+    }
   }
   return 0;
 }

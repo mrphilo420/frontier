@@ -1,4 +1,5 @@
 import { parse } from '../args.ts';
+import { ACTIVE_DAYS, byProblem, fetchInFlight, isActive, unknownNote } from '../in-flight.ts';
 import { loadAll } from '../repo.ts';
 import { PRACTICE_TAG } from '../schema.ts';
 
@@ -10,7 +11,8 @@ Usage: bun frontier list [--tier proof|witness|prose] [--status open|proof-check
 Practice problems (textbook exercises, status \`practice\`) are left out unless --practice, --tag practice or
 --status practice is given. Prose problems (any discipline, writeups only, never machine-checked) are listed with
 tier \`prose\`; --tier prose lists only them. \`solved-upstream\` problems were settled in their source catalogue after
-import; they stay listed with that status and pick never offers them.`;
+import; they stay listed with that status and pick never offers them. --unattempted also leaves out problems with an
+open attempt PR active in the last ${ACTIVE_DAYS} days (someone is working on them) when GitHub can be reached.`;
 
 export async function run(args: string[]): Promise<number> {
   const { values } = parse(args, {
@@ -21,13 +23,19 @@ export async function run(args: string[]): Promise<number> {
     practice: { type: 'boolean' },
     json: { type: 'boolean' },
   });
+  const flight = values.unattempted ? await fetchInFlight() : null;
+  const busy = flight?.ok ? byProblem(flight.prs.filter((p) => isActive(p))) : new Map<string, unknown>();
+  if (flight && !flight.ok) {
+    const note = unknownNote(flight);
+    if (note) console.error(note);
+  }
   const withPractice = values.practice === true || values.tag === PRACTICE_TAG || values.status === 'practice';
   const rows = (await loadAll(undefined, { skipDrafts: true }))
     .filter((r) => withPractice || r.status !== 'practice')
     .filter((r) => !values.tier || r.problem.tier === values.tier)
     .filter((r) => !values.status || r.status === values.status)
     .filter((r) => !values.tag || r.problem.tags.includes(values.tag))
-    .filter((r) => !values.unattempted || r.attempts.length === 0)
+    .filter((r) => !values.unattempted || (r.attempts.length === 0 && !busy.has(r.problem.id)))
     .map((r) => ({
       id: r.problem.id,
       title: r.problem.title,

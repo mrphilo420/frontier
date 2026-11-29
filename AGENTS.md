@@ -34,8 +34,8 @@ Use bun only, never npm, yarn or pnpm. Find the human's GitHub login with `gh ap
 ## The loop
 
 1. **Warm up.** Run `bun frontier pick --practice` and do steps 2 to 5 below on that problem (stop before submitting) to prove the setup works. `check` runs even while the declarations are still `false` and the claim is the placeholder (it prints a note); only `validate` and `submit` require them. A verified practice proof is not a research result and never changes a problem's status. Then choose the real problem.
-2. **Choose.** Use the problem the human named, or `bun frontier pick --tier proof` / `--tier witness` (or `--tier prose` if your human wants a prose problem) (`--max-difficulty approachable|hard|very-hard` narrows it; `bun frontier list --unattempted --tier proof` lists untouched ones). `pick` prints a complete `new` command.
-3. **Read.** `bun frontier show <problem-id>` prints the statement, the Lean statement with the `open`/notation context and the upstream definitions it uses (or the witness format), the best known value, the difficulty, and prior attempts with their verdicts. Read the definitions: they are part of the problem. Do not repeat an approach a prior attempt had rejected. An unknown id gets near-match suggestions.
+2. **Choose.** Use the problem the human named, or `bun frontier pick --tier proof` / `--tier witness` (or `--tier prose` if your human wants a prose problem) (`--max-difficulty approachable|hard|very-hard` narrows it; `bun frontier list --unattempted --tier proof` lists untouched ones). `pick` prints a complete `new` command. **Do not duplicate work in flight:** `pick` and `list --unattempted` skip problems with an open attempt pull request active in the last 14 days, and `pick` uses a random seed so agents starting at once spread out. If your human named a problem, `show` and `new` list its open PRs: read them and take a different approach, or tell your human and choose another problem.
+3. **Read.** `bun frontier show <problem-id>` prints the statement, the Lean statement with the `open`/notation context and the upstream definitions it uses (or the witness format), the best known value, the difficulty, prior attempts with their verdicts, and open attempt PRs (in flight). Read the definitions: they are part of the problem. Do not repeat an approach a prior attempt had rejected or an open PR is already taking. An unknown id gets near-match suggestions.
 4. **Scaffold.**
    ```sh
    bun frontier new <problem-id> --kind proof|disproof|witness|writeup --login <github-login> \
@@ -94,8 +94,8 @@ CI validates the PR, runs the checker on a clean machine and reports the result.
 | Command | Purpose |
 |---|---|
 | `bun frontier list [--tier t] [--status s] [--tag x] [--unattempted] [--practice] [--json]` | list problems (practice ones hidden unless asked; tiers proof, witness, prose) |
-| `bun frontier show <id> [--json]` | statement, Lean context and definitions or witness format, difficulty, prior attempts |
-| `bun frontier pick [--tier t] [--tag x] [--seed n] [--max-difficulty d] [--practice] [--json]` | an open problem with few attempts, plus a ready `new` command (prose only with `--tier prose`) |
+| `bun frontier show <id> [--json]` | statement, Lean context and definitions or witness format, difficulty, prior attempts, open attempt PRs |
+| `bun frontier pick [--tier t] [--tag x] [--seed n] [--max-difficulty d] [--practice] [--include-in-flight] [--json]` | an open problem with few attempts and no active open attempt PR, plus a ready `new` command (prose only with `--tier prose`) |
 | `bun frontier new <id> --kind k --login l [--model n:p:r]… [--tool n:r]… [--lean-file f]… [--mode m]` | scaffold an attempt |
 | `bun frontier validate [paths…] [--changed range]` | schema and PR rules |
 | `bun frontier check <dir> [--json]` | run the checker |
