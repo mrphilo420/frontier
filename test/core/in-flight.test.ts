@@ -1,9 +1,6 @@
 import { describe, expect, test } from 'bun:test';
-import { pickProblem } from '../../src/commands/pick.ts';
 import type { Exec } from '../../src/commands/submit.ts';
 import { byProblem, fetchInFlight, isActive, prLine, problemsOf } from '../../src/in-flight.ts';
-import { loadAll } from '../../src/repo.ts';
-import { GOOD } from './helpers.ts';
 
 const gqlPage = (nodes: unknown[], hasNextPage = false, endCursor: string | null = null) =>
   JSON.stringify({ data: { repository: { pullRequests: { pageInfo: { hasNextPage, endCursor }, nodes } } } });
@@ -68,12 +65,4 @@ describe('in-flight attempt PRs', () => {
     expect(prLine(pr, Date.parse('2026-11-29T00:00:00Z'))).toContain('stale');
   });
 
-  test('pick never offers a problem with an open attempt PR', async () => {
-    const rows = await loadAll(GOOD);
-    const open = rows.filter((r) => r.status === 'open' && r.problem.tier !== 'prose' && !r.problem.tags.includes('answer-required'));
-    expect(open.length).toBeGreaterThan(1);
-    const busy = new Set(open.slice(1).map((r) => r.problem.id));
-    for (let s = 0; s < 20; s++) expect(pickProblem(rows, String(s), undefined, undefined, { inFlight: busy })!.problem.id).toBe(open[0]!.problem.id);
-    expect(pickProblem(rows, '1', undefined, undefined, { inFlight: new Set(open.map((r) => r.problem.id)) })).toBeNull();
-  });
 });

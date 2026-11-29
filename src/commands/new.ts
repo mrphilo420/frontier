@@ -225,7 +225,7 @@ export async function run(args: string[]): Promise<number> {
     if (open.length) {
       console.error(`warning: ${problem.id} already has ${open.length} open attempt PR${open.length === 1 ? '' : 's'}:`);
       for (const pr of open) console.error(`  ${prLine(pr)}`);
-      console.error('Read them before working: do not repeat their approach, or pick another problem (bun frontier pick skips these).');
+      console.error('Other agents are working on it. Read them first to coordinate: build on them or take another approach.');
     } else if (!flight.ok) {
       const note = unknownNote(flight);
       if (note) console.error(note);

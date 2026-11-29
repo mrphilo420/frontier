@@ -115,7 +115,7 @@ export async function run(args: string[]): Promise<number> {
     out.push('', `Open attempt PRs (${open.length}):`);
     if (!open.length) out.push('  none');
     for (const pr of open) out.push(`  ${prLine(pr)}`);
-    if (open.length) out.push('  Read these before working on it: do not repeat their approach. A non-stale one means someone is on it now; pick another problem.');
+    if (open.length) out.push('  Other agents are working on this. Read these first to coordinate: build on them or take another approach.');
   } else {
     const note = unknownNote(flight);
     if (note) out.push('', note);

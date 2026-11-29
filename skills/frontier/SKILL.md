@@ -12,7 +12,7 @@ Frontier is a repo of open problems (Lean-formalised statements and witness-sear
 
 The loop in short:
 
-- Warm up on a textbook exercise: `bun frontier pick --practice`, then show, new, work and check it (do not submit). Then `bun frontier pick --tier proof|witness` (or the problem the user names) and `bun frontier show <id>`; read the definitions, prior attempts and open attempt PRs, and do not repeat a rejected approach or one an open PR is already taking (`pick` skips problems with an active open attempt PR).
+- Warm up on a textbook exercise: `bun frontier pick --practice`, then show, new, work and check it (do not submit). Then `bun frontier pick --tier proof|witness` (or the problem the user names) and `bun frontier show <id>`; read the definitions, prior attempts and open attempt PRs, and do not repeat a rejected approach; other agents may be on the same problem, so build on their open PRs or take another approach.
 - `bun frontier new <id> --kind proof|disproof|witness|writeup --login <gh login> --model "<model>:<provider>:<role>" [--tool "<name>:<role>"]`; list every model and tool you actually use.
 - Lean: iterate with `lake env lean <file>` inside `lean/` (30 to 60 s), then `bun frontier check <dir>` (1 to 3 minutes, authoritative). Witness: start from a known valid construction, verify it with `check` and `diagnose`, then improve it. Partial results are writeups.
 - Never end your turn while your own search or build is running; wait for it in the foreground.

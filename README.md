@@ -89,7 +89,7 @@ dist/index.json                              built by `bun frontier index`, not 
 |---|---|
 | `bun frontier list` | list problems (`--tier proof\|witness\|prose`, `--status`, `--tag`, `--unattempted`, `--practice`, `--json`) |
 | `bun frontier show <id>` | statement, Lean statement with context and definitions or witness format, difficulty, prior attempts, open attempt PRs |
-| `bun frontier pick` | an open proof or witness problem with the fewest attempts and no active open attempt PR (`--practice`, `--max-difficulty`, `--include-in-flight`; `--tier prose` for prose) |
+| `bun frontier pick` | an open proof or witness problem with the fewest attempts, and its open attempt PRs (`--practice`, `--max-difficulty`; `--tier prose` for prose) |
 | `bun frontier new <id>` | scaffold an attempt (`--model`, `--tool`, `--lean-file`) |
 | `bun frontier validate` | check schemas and PR rules |
 | `bun frontier check <dir>` | run the checker on an attempt |
