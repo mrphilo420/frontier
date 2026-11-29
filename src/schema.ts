@@ -18,6 +18,11 @@ export const Reference = z.object({ label: z.string().min(1), url: z.url() });
  */
 export const UpstreamResolution = z
   .object({
+    /**
+     * Set when a catalogue other than the problem's own source reported it settled: `erdosproblems`
+     * (erdosproblems.com). The source importers keep such a resolution while their own source still says open.
+     */
+    source: z.enum(['erdosproblems']).optional(),
     /** proved / disproved (a yes-or-no statement), answered (a value or bound asked for). */
     outcome: z.enum(['proved', 'disproved', 'answered']).optional(),
     /** One or two sentences: the answer, who settled it and where. */

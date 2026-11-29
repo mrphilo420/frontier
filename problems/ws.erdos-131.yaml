@@ -29,7 +29,17 @@ source:
   path: problems/2f/prb_2f41dd49e2ad48d2be5bdbda0c8cc0eb/statement.tex
   url: https://github.com/We-Solve/research/tree/fb764d7b76cf6ed56746bef9385a866847dc5c05/problems/2f/prb_2f41dd49e2ad48d2be5bdbda0c8cc0eb
   licence: CC-BY-4.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  source: erdosproblems
+  outcome: disproved
+  note: erdosproblems.com lists Erdős Problem 131 as disproved (updated 2026-10-16).
+  references:
+    - label: erdosproblems.com/131
+      url: https://www.erdosproblems.com/131
+  detected:
+    commit: 3d9fd1caec27bb400ff4a92a513a29965bd99695
+    date: 2026-11-29
 external_ids:
   - we-solve:prb_2f41dd49e2ad48d2be5bdbda0c8cc0eb
   - erdosproblems:131

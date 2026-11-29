@@ -20,6 +20,7 @@ import {
   wordSet,
   writeSourceProblems,
 } from './prose.ts';
+import { fromErdosProblems } from './erdosproblems.ts';
 import type { Step } from './prose.ts';
 import { archiveClass, rowPage } from './unsolvedmath.ts';
 import type { UnsolvedMathData, UnsolvedMathRow } from './unsolvedmath.ts';
@@ -413,10 +414,12 @@ export async function importWeSolve(opts: WeSolveOptions): Promise<WeSolveSummar
     const ids = [own[0]!, ...[...rest].sort()];
     const had = prior.get(l.record.problem_id);
     const why = settled.get(l.record.problem_id);
+    // Marked settled from erdosproblems.com while we-solve still has it open: keep the mark.
+    const erdos = !why && fromErdosProblems(had?.upstream_resolution) ? had!.upstream_resolution : undefined;
     const resolution = why
       ? had?.upstream_resolution ?? settledResolution(l, why, umRow(l), commit, opts.date)
-      : undefined;
-    return toProblem(l, commit, opts.date, why ? 'solved' : status.get(l.record.problem_id)!, ids, umRow(l), {
+      : erdos;
+    return toProblem(l, commit, opts.date, why || erdos ? 'solved' : status.get(l.record.problem_id)!, ids, umRow(l), {
       id: had?.id,
       catalogueTag: had?.tags[1],
       resolution,

@@ -4,6 +4,7 @@ import { dirname, join, relative } from 'node:path';
 import { parse as parseYaml } from 'yaml';
 import { problemIdFromLeanName } from '../ids.ts';
 import { writeYaml } from '../repo.ts';
+import { fromErdosProblems } from './erdosproblems.ts';
 import { PRACTICE_TAG, Problem, problemIssues, UpstreamResolution } from '../schema.ts';
 import type { LeanDefinition } from '../schema.ts';
 import { parseLeanFile, referencedDefs, referencesSorryDef, usedNotation } from './lean-parse.ts';
@@ -285,6 +286,9 @@ export async function importFormalConjectures(opts: ImportOptions): Promise<Impo
     const defs: LeanDefinition[] = definitions.map((d) => ({
       name: d.fullName, kind: d.kind, text: capText(d.text), url: `${blob}#L${d.line}`,
     }));
+    // Marked settled from erdosproblems.com while formal-conjectures still has it open: keep the mark.
+    const prevResolution = existing.get(id)?.resolution;
+    const erdos = !practice && !solved && fromErdosProblems(prevResolution) ? prevResolution : undefined;
     const problem = Problem.parse({
       schema: 1,
       id,
@@ -303,8 +307,8 @@ export async function importFormalConjectures(opts: ImportOptions): Promise<Impo
         url: `${blob}#L${decl.line}`,
         licence: SOURCE_LICENCE,
       },
-      upstream_status: practice ? 'textbook' : solved ? 'solved' : 'open',
-      ...(solved ? { upstream_resolution: resolutionFor(decl, existing.get(id), commit, date) } : {}),
+      upstream_status: practice ? 'textbook' : solved || erdos ? 'solved' : 'open',
+      ...(solved ? { upstream_resolution: resolutionFor(decl, existing.get(id), commit, date) } : erdos ? { upstream_resolution: erdos } : {}),
       ...(practice ? { difficulty: { level: 'practice', note: practice.note } } : {}),
       lean: {
         module: moduleName(path),

@@ -20,7 +20,17 @@ source:
   path: FormalConjectures/ErdosProblems/81.lean
   url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/81.lean#L41
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  source: erdosproblems
+  outcome: proved
+  note: erdosproblems.com lists Erdős Problem 81 as proved (updated 2026-10-15), after formal-conjectures last changed this statement (2026-10-14); formal-conjectures does not mark it settled yet.
+  references:
+    - label: erdosproblems.com/81
+      url: https://www.erdosproblems.com/81
+  detected:
+    commit: 3d9fd1caec27bb400ff4a92a513a29965bd99695
+    date: 2026-11-29
 lean:
   module: FormalConjectures.ErdosProblems.«81»
   decl: Erdos81.erdos_81

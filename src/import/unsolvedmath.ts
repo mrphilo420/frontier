@@ -17,6 +17,7 @@ import {
   wordSet,
   writeSourceProblems,
 } from './prose.ts';
+import { fromErdosProblems } from './erdosproblems.ts';
 import type { Step } from './prose.ts';
 import { PARTIALLY_SOLVED_TAG, Problem, UpstreamResolution } from '../schema.ts';
 
@@ -197,7 +198,9 @@ export async function importUnsolvedMath(opts: UnsolvedMathOptions): Promise<Uns
 
   const problems = rows.map((r) => {
     const had = held.get(`um.${r.id}`);
-    const resolution = r.status === 'solved' ? had?.upstream_resolution ?? solvedResolution(r, data.revision, opts.date) : undefined;
+    // A row erdosproblems.com marked settled while UnsolvedMath still has it open keeps the mark.
+    const erdos = r.status !== 'solved' && fromErdosProblems(had?.upstream_resolution) ? had!.upstream_resolution : undefined;
+    const resolution = r.status === 'solved' ? had?.upstream_resolution ?? solvedResolution(r, data.revision, opts.date) : erdos;
     return toProblem(r, data.revision, opts.date, resolution);
   });
   const { removed } = await writeSourceProblems(
@@ -232,8 +235,8 @@ export function solvedResolution(r: UnsolvedMathRow, revision: string, date: str
 }
 
 export function toProblem(r: UnsolvedMathRow, revision: string, date: string, resolution?: UpstreamResolution): Problem {
-  const partial = r.status === 'partially_solved';
-  const solved = r.status === 'solved' && resolution !== undefined;
+  const solved = resolution !== undefined && (r.status === 'solved' || resolution.source === 'erdosproblems');
+  const partial = r.status === 'partially_solved' && !solved;
   const tags = ['unsolvedmath'];
   if (r.set) tags.push(kebab(r.set.name));
   if (partial) tags.push(PARTIALLY_SOLVED_TAG);

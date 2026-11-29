@@ -42,7 +42,16 @@ source:
   path: problems/3a/prb_3ae73acd57294ba59a0adcc1f427a78e/statement.tex
   url: https://github.com/We-Solve/research/tree/fb764d7b76cf6ed56746bef9385a866847dc5c05/problems/3a/prb_3ae73acd57294ba59a0adcc1f427a78e
   licence: CC-BY-4.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  source: erdosproblems
+  note: erdosproblems.com lists Erdős Problem 293 as solved (updated 2026-10-16).
+  references:
+    - label: erdosproblems.com/293
+      url: https://www.erdosproblems.com/293
+  detected:
+    commit: 3d9fd1caec27bb400ff4a92a513a29965bd99695
+    date: 2026-11-29
 external_ids:
   - we-solve:prb_3ae73acd57294ba59a0adcc1f427a78e
   - erdosproblems:293

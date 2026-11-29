@@ -39,7 +39,17 @@ source:
   path: problems/27/prb_278e2d7abf5e40fbb8a1df15d953dad8/statement.tex
   url: https://github.com/We-Solve/research/tree/fb764d7b76cf6ed56746bef9385a866847dc5c05/problems/27/prb_278e2d7abf5e40fbb8a1df15d953dad8
   licence: CC-BY-4.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  source: erdosproblems
+  outcome: proved
+  note: erdosproblems.com lists Erdős Problem 304 as proved (updated 2026-10-16).
+  references:
+    - label: erdosproblems.com/304
+      url: https://www.erdosproblems.com/304
+  detected:
+    commit: 3d9fd1caec27bb400ff4a92a513a29965bd99695
+    date: 2026-11-29
 external_ids:
   - we-solve:prb_278e2d7abf5e40fbb8a1df15d953dad8
   - erdosproblems:304
