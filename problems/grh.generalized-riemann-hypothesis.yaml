@@ -7,6 +7,10 @@ statement: |-
   The **Generalized Riemann Hypothesis** asserts that all the non-trivial zeros of the
   Dirichlet $L$-function $L(\chi, s)$ of a primitive Dirichlet character $\chi$ have real part
   $\frac{1}{2}$.
+
+  The linked proof states this for the zeros with $0 < \operatorname{Re}(s) < 1$. Our statement
+  follows by combining it with the
+  [bridge theorem](https://github.com/leanprover-community/riemann-hypothesis/blob/d27f71347abceb76cd37dc8a5fccbe556ec2be90/comparator/FormalConjecturesBridge.lean#L152).
 ams:
   - 11
 tags:
@@ -14,20 +18,36 @@ tags:
 references:
   - label: The Clay Institute
     url: https://www.claymath.org/wp-content/uploads/2022/05/riemann.pdf
+  - label: Note on the Riemann Hypothesis
+    url: https://alpo.ge/remark.pdf
   - label: "Wikipedia: Riemann hypothesis"
     url: https://en.wikipedia.org/wiki/Riemann_hypothesis
   - label: "Wikipedia: Generalized Riemann hypothesis"
     url: https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis
   - label: "Wikipedia: Dedekind zeta function"
     url: https://en.wikipedia.org/wiki/Dedekind_zeta_function
+  - label: bridge theorem
+    url: https://github.com/leanprover-community/riemann-hypothesis/blob/d27f71347abceb76cd37dc8a5fccbe556ec2be90/comparator/FormalConjecturesBridge.lean#L152
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Millennium/RiemannHypothesis.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Millennium/RiemannHypothesis.lean#L83
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Millennium/RiemannHypothesis.lean#L87
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  note: |-
+    The linked proof states this for the zeros with $0 < \operatorname{Re}(s) < 1$. Our statement
+    follows by combining it with the
+    [bridge theorem](https://github.com/leanprover-community/riemann-hypothesis/blob/d27f71347abceb76cd37dc8a5fccbe556ec2be90/comparator/FormalConjecturesBridge.lean#L152).
+  references:
+    - label: bridge theorem
+      url: https://github.com/leanprover-community/riemann-hypothesis/blob/d27f71347abceb76cd37dc8a5fccbe556ec2be90/comparator/FormalConjecturesBridge.lean#L152
+  formal_proof: https://github.com/leanprover-community/riemann-hypothesis/blob/d27f71347abceb76cd37dc8a5fccbe556ec2be90/src/Main.lean#L54
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.Millennium.RiemannHypothesis
   decl: GRH.generalized_riemann_hypothesis
@@ -52,5 +72,5 @@ lean:
           if q = 1 then {-2 * (n + 1) | (n : ℕ) } else
             if χ.Odd then { -2 * n - 1 | (n : ℕ) } else
               { - 2 * n | (n : ℕ) }
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Millennium/RiemannHypothesis.lean#L68
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Millennium/RiemannHypothesis.lean#L66
 added: 2026-10-18

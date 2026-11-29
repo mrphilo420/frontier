@@ -16,9 +16,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/ErdosProblems/99.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/99.lean#L48
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/99.lean#L48
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -42,12 +42,12 @@ lean:
         def HasMinDist1 (A : Finset ℝ²) : Prop :=
           (∀ᵉ (p ∈ A) (q ∈ A), p ≠ q → dist p q ≥ 1) ∧
           (∃ᵉ (p ∈ A) (q ∈ A), dist p q = 1)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/99.lean#L35
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/99.lean#L35
     - name: Erdos99.FormsEquilateralTriangle
       kind: def
       text: |-
         /-- Three points form an equilateral triangle of side length 1. -/
         def FormsEquilateralTriangle (p q r : ℝ²) : Prop :=
           dist p q = 1 ∧ dist q r = 1 ∧ dist p r = 1
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/99.lean#L41
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/99.lean#L41
 added: 2026-10-18

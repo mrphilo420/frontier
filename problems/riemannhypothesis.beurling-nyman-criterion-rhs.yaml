@@ -15,11 +15,17 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Paper/RiemannHypothesisEquivalents.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L143
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L143
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  note: formal-conjectures marks this `category research solved`; its docstring adds nothing more.
+  references: []
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.Paper.RiemannHypothesisEquivalents
   decl: RiemannHypothesis.beurling_nyman_criterion_rhs
@@ -40,5 +46,5 @@ lean:
         noncomputable def fractScalarInvSumL2 (n : ℕ) (c θ : Fin n → ℝ) :
             Lp ℝ 2 (volume.restrict (Set.Ioc (0 : ℝ) 1)) :=
           ∑ ν, c ν • (fractScalarInv_memLp2 (θ ν)).toLp _
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L125
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L125
 added: 2026-10-18

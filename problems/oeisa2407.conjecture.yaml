@@ -14,9 +14,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/OEIS/2407.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/OEIS/2407.lean#L67
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/2407.lean#L67
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -33,5 +33,5 @@ lean:
         positive cubes. The addition equality avoids truncated subtraction in `ℕ`. -/
         def A (p : ℕ) : Prop :=
           p.Prime ∧ ∃ k > 0, p + k ^ 3 = (k + 1) ^ 3
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/OEIS/2407.lean#L34
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/2407.lean#L34
 added: 2026-10-18

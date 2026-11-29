@@ -27,9 +27,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L244
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L232
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -46,7 +46,7 @@ lean:
     - open ArtinPrimitiveRootsConjecture
     - open ArtinPrimitiveRootsConjecture.artin_primitive_roots
     - open ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants
-    - open GRH
+    - open ERH
     - open scoped Topology Nat
   definitions:
     - name: ArtinPrimitiveRootsConjecture.S
@@ -55,7 +55,7 @@ lean:
         /-- Let $S(a)$ be the set of primes such that $a$ is a primitive root modulo $p$. -/
         abbrev S (a : ℤ) : Set ℕ :=
           {p : ℕ | p.Prime ∧ orderOf (a : ZMod p) = (p-1 : ℕ)}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L81
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L69
     - name: ArtinPrimitiveRootsConjecture.ArtinConstant
       kind: def
       text: |-
@@ -65,18 +65,18 @@ lean:
         -/
         noncomputable def ArtinConstant : ℝ :=
           ∏' p : Nat.Primes, (1 - 1 / (p * (p - 1)) : ℝ)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L85
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L73
     - name: ArtinPrimitiveRootsConjecture.powCorrectionFactor
       kind: def
       text: |-
         noncomputable def powCorrectionFactor (m : ℕ) : ℝ :=
           ∏ p ∈ m.primeFactors, p * (p - 2 : ℝ) / (p ^ 2 - p - 1)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L98
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L86
     - name: ArtinPrimitiveRootsConjecture.entanglementFactor
       kind: def
       text: |-
         noncomputable def entanglementFactor (b : ℕ) (m : ℕ) : ℝ :=
           (1 - (∏ p ∈ (b.squarefreePart.gcd m).primeFactors, 1 / (2 - p : ℝ)) *
             (∏ p ∈ b.squarefreePart.primeFactors \ m.primeFactors, 1 / (1 + p - p ^ 2 : ℝ)))
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L110
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L98
 added: 2026-10-18

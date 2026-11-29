@@ -6,6 +6,9 @@ tier: proof
 statement: |-
   Erdős also conjectured that there is a $k$ for which every convex polygon has a vertex
   with no other $k$ vertices equidistant from it.
+
+  This is false by the same result. For every $k$ there is a convex polygon in which every vertex
+  has at least $k$ vertices at distance $1$.
 ams:
   - 52
 tags:
@@ -17,17 +20,25 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/ErdosProblems/97.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/97.lean#L112
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/97.lean#L118
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  note: |-
+    This is false by the same result. For every $k$ there is a convex polygon in which every vertex
+    has at least $k$ vertices at distance $1$.
+  references: []
+  detected:
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    date: 2026-11-29
 lean:
   module: FormalConjectures.ErdosProblems.«97»
   decl: Erdos97.erdos_97.variants.k_equidistant
   statement: |-
     theorem erdos_97.variants.k_equidistant :
-        ∃ k : ℕ, ∀ A : Finset ℝ², A.Nonempty → ConvexIndep A → ¬HasNEquidistantProperty k A
+        ¬ ∃ k : ℕ, ∀ A : Finset ℝ², A.Nonempty → ConvexIndep A → ¬HasNEquidistantProperty k A
   context:
     - open Erdos97
     - open Erdos97.erdos_97
@@ -44,5 +55,5 @@ lean:
         -/
         def HasNEquidistantProperty (n : ℕ) (A : Finset ℝ²) : Prop :=
           HasNEquidistantPointsOn n A A
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/97.lean#L47
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/97.lean#L47
 added: 2026-10-18

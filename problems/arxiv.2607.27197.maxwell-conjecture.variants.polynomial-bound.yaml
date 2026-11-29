@@ -32,9 +32,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L264
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L264
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -62,7 +62,7 @@ lean:
         noncomputable def potential {n : ℕ} (q : Fin n → ℝ) (a : Fin n → EuclideanSpace ℝ (Fin 3)) :
             EuclideanSpace ℝ (Fin 3) → ℝ :=
           fun x => ∑ j, q j / dist x (a j)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L50
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L50
     - name: Arxiv.«2607.27197».HasNondegenerateHessianAt
       kind: def
       text: |-
@@ -71,7 +71,7 @@ lean:
         def HasNondegenerateHessianAt (V : EuclideanSpace ℝ (Fin 3) → ℝ)
             (x : EuclideanSpace ℝ (Fin 3)) : Prop :=
           ∀ v ≠ 0, ∃ w, iteratedFDeriv ℝ 2 V x ![v, w] ≠ 0
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L57
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L57
     - name: Arxiv.«2607.27197».equilibria
       kind: def
       text: |-
@@ -81,5 +81,5 @@ lean:
         def equilibria {n : ℕ} (q : Fin n → ℝ) (a : Fin n → EuclideanSpace ℝ (Fin 3)) :
             Set (EuclideanSpace ℝ (Fin 3)) :=
           {x | x ∉ Set.range a ∧ ∇ (potential q a) x = 0}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L63
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L63
 added: 2026-11-17

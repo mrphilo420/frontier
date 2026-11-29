@@ -24,9 +24,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L151
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L151
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -49,12 +49,12 @@ lean:
           p : Polynomial ℕ
           polyTime : IsPolyTime R
           total : ∀ x, ∃ y : List Bool, y.length ≤ p.eval x.length ∧ R (x, y)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L83
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L83
     - name: PudlakFiniteDomain.TFNPProblem.IsComplete
       kind: def
       text: |-
         /-- `T` is a **complete** total NP search problem. -/
         def TFNPProblem.IsComplete (T : TFNPProblem) : Prop :=
           ∀ S : TFNPProblem, S.Reduces T
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L101
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L101
 added: 2026-11-17

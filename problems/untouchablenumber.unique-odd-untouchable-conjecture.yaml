@@ -1,0 +1,35 @@
+schema: 1
+id: untouchablenumber.unique-odd-untouchable-conjecture
+title: Untouchable Numbers
+field: mathematics
+tier: proof
+statement: |-
+  **Unique Odd Untouchable Conjecture:** Among odd integers, $5$ is the unique untouchable
+  value.
+ams:
+  - 11
+tags:
+  - wikipedia
+references:
+  - label: "Wikipedia: Untouchable number"
+    url: https://en.wikipedia.org/wiki/Untouchable_number
+  - label: OEIS A005114
+    url: https://oeis.org/A005114
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  path: FormalConjectures/Wikipedia/UntouchableNumber.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/UntouchableNumber.lean#L110
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.Wikipedia.UntouchableNumber
+  decl: UntouchableNumber.unique_odd_untouchable_conjecture
+  statement: |-
+    theorem unique_odd_untouchable_conjecture {m : ℕ} (hodd : Odd m) :
+        m.IsUntouchable ↔ m = 5
+  context:
+    - open UntouchableNumber
+  definitions: []
+added: 2026-11-29

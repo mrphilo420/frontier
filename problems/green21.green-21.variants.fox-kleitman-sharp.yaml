@@ -22,9 +22,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 6751c0f043985ac6647db28a45a63afdf21acffe
+  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
   path: FormalConjectures/GreensOpenProblems/21.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/GreensOpenProblems/21.lean#L101
+  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/21.lean#L101
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -54,7 +54,7 @@ lean:
         -/
         def RadoCondition {k : ℕ} (a : Fin k → ℤ) : Prop :=
           ∃ I : Finset (Fin k), I.Nonempty ∧ ∑ i ∈ I, a i = 0
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/GreensOpenProblems/21.lean#L38
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/21.lean#L38
     - name: Green21.minColours
       kind: def
       text: |-
@@ -73,9 +73,9 @@ lean:
         noncomputable def minColours {k : ℕ} (a : Fin k → ℤ) : ℕ :=
           sInf {r | ∃ col : ℕ → Fin r, ∀ x : Fin k → ℕ, (∀ i, 0 < x i) →
             (∀ i j, col (x i) = col (x j)) → ∑ i, a i * x i ≠ 0}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/GreensOpenProblems/21.lean#L50
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/21.lean#L50
     - name: Green21.green_21.variants.fox_kleitman_sharp.answer
       kind: def
       text: "def green_21.variants.fox_kleitman_sharp.answer : ℕ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/GreensOpenProblems/21.lean#L91
+      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/21.lean#L91
 added: 2026-10-18
