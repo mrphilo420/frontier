@@ -38,4 +38,4 @@ lean:
         def harmonicNumDivisibleSet (p : ℕ) : Set ℕ :=
           {n : ℕ | 1 ≤ n ∧ (p : ℤ) ∣ (harmonic n).num}
       url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean#L44
-added: 2026-11-29
+added: 2026-11-28

@@ -30,6 +30,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: "Proved, conditional on GRH (now treated as proved per Alpöge's 2026 note): McGown, Treviño and Trudgian (arXiv:1508.05182) show the least prime primitive root mod p is below √p−2 for every prime p>2791, with p≤2791 checked by finite computation."
   note: |-
     The answer is yes. Assuming the Generalized Riemann Hypothesis for Dirichlet $L$-functions, the
     least prime primitive root modulo $p$ is less than $\sqrt{p} - 2$ for every prime $p > 2791$

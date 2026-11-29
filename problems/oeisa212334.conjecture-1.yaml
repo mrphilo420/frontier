@@ -27,6 +27,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: Proved by Tanner Clary, with AI assistance, via a square-difference identity and harmonic-sum cancellations in ℤ/p⁵ℤ. A Lean proof is linked.
   note: |-
     Proved by Tanner Clary, with AI assistance, by separating the $k = 0$ term and applying the
     square-difference identity

@@ -37,6 +37,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: "Proved: formal-conjectures links a Lean proof at github.com/leanprover-community/riemann-hypothesis, citing L. Alpöge's 2026 note (alpo.ge/remark.pdf). A Lean proof is linked."
   note: formal-conjectures marks this `category research solved` and links a formal proof; its docstring adds nothing more.
   references: []
   formal_proof: https://github.com/leanprover-community/riemann-hypothesis

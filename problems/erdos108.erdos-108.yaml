@@ -24,6 +24,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: answered
+  summary: "Answered: no — once r ≥ 5, not every graph with chromatic number ≥ f(k,r) contains a subgraph of girth ≥ r and chromatic number ≥ k, per the Erdős Problems database entry (erdosproblems.com/108). No prover or publication is cited beyond that entry."
   note: The answer is no for $r \geq 5$. See the reference above.
   references: []
   detected:

@@ -24,6 +24,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: answered
+  summary: "Answered: no — for all large n there is a convex polygon with n vertices in which every vertex has ≫ log log n vertices at distance 1."
   note: |-
     The answer is no. For all large $n$ there is a convex polygon with $n$ vertices such that every
     vertex has $\gg \log\log n$ vertices at distance $1$. See the reference above.

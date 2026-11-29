@@ -25,6 +25,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: answered
+  summary: "Answered: yes — Kohlmeyer and Kruer (preprint, September 2026) construct asymptotically optimal binary linear covering codes of radius 2, proving f(2)=1. A Lean proof is linked."
   note: |-
     Is $f(2) = 1$? [Gr24]
 

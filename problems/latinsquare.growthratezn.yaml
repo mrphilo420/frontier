@@ -28,6 +28,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: "Proved: the same Eberhard–Manners–Mrazović asymptotic plus Stirling's formula confirms Conjecture 6.9 of Wanless's 2011 survey — the limit exists and equals −1."
   note: |-
     Conjecture 6.9 in [Wa2011]:
     $$

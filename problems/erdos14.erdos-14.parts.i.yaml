@@ -28,6 +28,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: answered
+  summary: "Answered: yes — Kruer and Kohlmeyer (preprint, September 2026) prove the stronger uniform bound |{1,…,N} \\ B| ≫ N^{1/2} for every A ⊆ ℕ. A Lean proof is linked."
   note: |-
     The answer is yes: Kruer and Kohlmeyer [KK26] proved the stronger uniform lower bound
     $|\{1,\ldots,N\} \setminus B| \gg N^{1/2}$ for every $A \subseteq \mathbb{N}$.

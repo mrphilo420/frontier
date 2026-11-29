@@ -39,4 +39,4 @@ lean:
     - open PrimorialPrime.infinitely_many_primorial_primes
     - open PrimorialPrime.infinitely_many_primorial_primes.variants
   definitions: []
-added: 2026-11-29
+added: 2026-11-28

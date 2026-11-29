@@ -69,4 +69,4 @@ lean:
           (∏' k : ℕ, (1 - (p : ℝ) ^ (-((k + u + 1 : ℕ) : ℤ)))) /
             (((Nat.card G) ^ u * Nat.card (G ≃* G) : ℕ) : ℝ)
       url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L68
-added: 2026-11-29
+added: 2026-11-28

@@ -34,6 +34,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: "Proved: OpenAI (2026) proves the irrationality measure μ(π)=2, below the threshold 5/2 that Meiburg (arXiv:2208.13356) showed suffices for convergence (via Alekseyev's arXiv:1104.5100, Corollary 4, for the converse direction); convergence is proved directly in Lean."
   note: |-
     Alekseyev [Ale11, Corollary 4] showed that convergence implies that the irrationality measure
     $\mu(\pi)$ is at most $5/2$; conversely, Meiburg [Mei22] showed that the series converges if

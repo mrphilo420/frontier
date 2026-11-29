@@ -37,6 +37,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: "Proved: follows from formal-conjectures' own eqSystem6_no_solution_d3, since a D≥3-colour solution restricts to a 3-colour solution."
   note: |-
     This follows from `eqSystem6_no_solution_d3`: a solution with $D \geq 3$ colours restricts to a
     solution with $3$ colours.

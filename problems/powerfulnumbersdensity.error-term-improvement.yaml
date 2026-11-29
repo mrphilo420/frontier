@@ -30,6 +30,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: "Proved, conditional on RH (now treated as proved per Alpöge's 2026 note): Sankaranarayanan and Akhilesh (arXiv:2609.02327) prove the Bateman–Grosswald error-term exponent 121/860+ε."
   note: |-
     Can the exponent $1/6$ in the error term of the Bateman–Grosswald asymptotic be improved
     unconditionally? That is, is there $\delta > 0$ such that

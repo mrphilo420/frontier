@@ -26,6 +26,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: "Proved: the soft Meyniel conjecture (cop number ≤ Cn^{1-ε}) follows from Geneson's formalised stronger bound n^{2/3+o(1)}. A Lean proof is linked."
   note: |-
     **The soft Meyniel conjecture.**
 

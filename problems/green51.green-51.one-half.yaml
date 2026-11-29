@@ -26,6 +26,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: answered
+  summary: "Answered: yes — Kohlmeyer and Kruer (preprint, September 2026) prove A+A contains a subspace of co-dimension at most 1+256eC². A Lean proof is linked."
   note: |-
     The answer is yes: Kohlmeyer and Kruer [KK26] proved that $A + A$ contains a subspace of
     co-dimension at most $1 + 256 e C^2$.

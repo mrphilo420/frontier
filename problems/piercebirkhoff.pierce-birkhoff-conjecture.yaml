@@ -27,6 +27,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: disproved
+  summary: "Disproved: Lai, Lim and Ren (arXiv:2609.10420, 2026) construct a 30-dimensional piecewise-quadratic counterexample on ℝ³⁰ ≃ S²(ℝ⁵) × S²(ℝ⁵). A Lean proof is linked."
   note: |-
     The Pierce-Birkhoff conjecture asserted that for every real piecewise-polynomial function
     `f : ℝⁿ → ℝ`, there exists a finite set of polynomials `gᵢⱼ ∈ ℝ[x₁, ..., xₙ]` such that

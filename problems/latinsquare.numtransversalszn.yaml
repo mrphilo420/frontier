@@ -29,6 +29,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: "Proved: Eberhard, Manners and Mrazović's asymptotic z_n = (e^{-1/2}+o(1)) n!²/n^{n-1} for odd n (J. Eur. Math. Soc. 21 (2019), Theorem 1.2) confirms Vardi's conjecture."
   note: |-
     This is true. By [EMM19, Theorem 1.2], $z_n = (e^{-1/2} + o(1)) \, n!^2 / n^{n-1}$ for odd $n$
     (the paper's $s_n$ equals $n! \, z_n$), which proves Vardi's conjecture [EMM19, Conjecture 1.1]:

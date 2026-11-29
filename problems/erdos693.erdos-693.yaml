@@ -52,4 +52,4 @@ lean:
         def MaxGapAtMost (A : Finset ℕ) (B : ℝ) : Prop :=
           ∀ x y, ConsecutiveIn A x y → (y - x : ℝ) ≤ B
       url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/693.lean#L49
-added: 2026-11-29
+added: 2026-11-28

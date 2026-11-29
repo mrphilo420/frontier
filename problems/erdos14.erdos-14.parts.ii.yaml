@@ -26,6 +26,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: answered
+  summary: "Answered: no — the same uniform bound of Kruer and Kohlmeyer (preprint, September 2026) settles this part too. A Lean proof is linked."
   note: |-
     The answer is no: Kruer and Kohlmeyer [KK26] proved $|\{1,\ldots,N\} \setminus B| \gg N^{1/2}$
     for every $A \subseteq \mathbb{N}$.

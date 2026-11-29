@@ -26,6 +26,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: "Proved by Ondrej Kutal (2026): the exceptional primes are exactly those with (p−1)∣(2m+4) and p∤(2m+7). A Lean proof is linked (using exceptions p<2m+6)."
   note: |-
     We conjecture that $u(p-1) \equiv 0 \pmod{p^4}$ for all primes $p$,
     with a finite number of exceptions that depend on $m$.

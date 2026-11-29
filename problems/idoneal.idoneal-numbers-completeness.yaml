@@ -34,6 +34,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: "Proved, conditional on GRH (now treated as proved): Weinberger (1973) plus Kani (2011, Corollary 23) give completeness of the idoneal-number list from GRH, with Mosunov–Jacobson's unconditional tabulation to 2^40 (arXiv:1502.07953) covering the needed range."
   note: |-
     This follows from the Generalized Riemann Hypothesis for Dirichlet $L$-functions, which is proved
     [Al26]. Under this hypothesis, Weinberger [We73, Theorem 1] proved that the class group of

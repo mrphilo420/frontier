@@ -27,6 +27,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: disproved
+  summary: "Disproved: Geneson (arXiv:2609.25107, Theorem 9) refutes Graham's conjecture, exhibiting a Salem number α (root of x^18−x^12−x^11−x^10−x^9−x^8−x^7−x^6+1, 6/5<α<13/10) for which arbitrarily large t make ⌊tα^n⌋ always even, so no odd integer is a sum of terms."
   note: |-
     Graham suggested that the sequence is complete for all $t>0$ and all
     $1 < \alpha < \frac{1+\sqrt{5}}{2}$. Geneson [Ge26, Theorem 9] disproved this: for the Salem number

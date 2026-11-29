@@ -31,6 +31,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: "Proved (the Murty–Simon conjecture): Das and Fox (arXiv:2610.39032, 2026) prove every diameter-2-critical graph on n vertices has at most ⌊n²/4⌋ edges, for all n. A Lean proof is linked."
   note: |-
     **Murty-Simon Conjecture**
 

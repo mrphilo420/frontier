@@ -40,4 +40,4 @@ lean:
     - open ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias
     - open ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants
   definitions: []
-added: 2026-11-29
+added: 2026-11-28

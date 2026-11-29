@@ -22,6 +22,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: formal-conjectures links a formal proof that Romik's ambidextrous sofa is optimal; the docstring itself only restates Romik's own proposal of this sofa as the solution (Experimental Mathematics 27.3 (2018), §1.2/§5), which Wikipedia also records as the conjectured optimum — no independent proof argument is given in the note.
   note: |-
     Romik's ambidextrous sofa is optimal. Romik derived it from local-optimality considerations and
     proposed it as the solution [Ro18, §1.2, §5]; [Wikipedia] records it as the conjectured optimum.

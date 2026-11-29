@@ -40,4 +40,4 @@ lean:
           {m : ℝ | ∃ P : MvPolynomial (Fin n) ℤ,
             P ≠ 0 ∧ m = logMahlerMeasure (MvPolynomial.map (Int.castRingHom ℂ) P)}
       url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean#L63
-added: 2026-11-29
+added: 2026-11-28

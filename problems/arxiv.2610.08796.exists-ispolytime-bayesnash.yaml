@@ -87,4 +87,4 @@ lean:
           (∀ θ t s, 0 < attackProb θ t → attackUtility θ s ≤ attackUtility θ t) ∧
           (∀ t s, 0 < coverage t → coverage s < 1 → coverageGain s ≤ coverageGain t)
       url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/2610.08796/BayesianSecurityGames.lean#L85
-added: 2026-11-29
+added: 2026-11-28

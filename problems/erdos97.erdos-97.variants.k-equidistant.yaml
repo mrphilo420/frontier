@@ -26,6 +26,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: answered
+  summary: "Answered: false — by the same result, for every k there is a convex polygon in which every vertex has at least k vertices at distance 1."
   note: |-
     This is false by the same result. For every $k$ there is a convex polygon in which every vertex
     has at least $k$ vertices at distance $1$.

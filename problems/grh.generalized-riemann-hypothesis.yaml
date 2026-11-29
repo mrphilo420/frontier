@@ -37,6 +37,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: "Proved: a Lean proof covers zeros with 0<Re(s)<1, extended to full GRH via a bridge theorem linked in the note; both trace to L. Alpöge's 2026 note. A Lean proof is linked."
   note: |-
     The linked proof states this for the zeros with $0 < \operatorname{Re}(s) < 1$. Our statement
     follows by combining it with the

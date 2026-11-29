@@ -27,6 +27,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: disproved
+  summary: "Disproved: n=104040 (and also n=750760), which is not a power of 10, is a counterexample — every candidate p_r factors so as to be composite for all r≥1, giving a(104040)=0. A Lean proof is linked."
   note: |-
     This is false: e.g. for $n = 104040$ (and also $n = 750760$), which is not a power of $10$,
     every candidate $p_r = 10 n \sum_{i=0}^{r-1} 10^{6i} + 1$ satisfies

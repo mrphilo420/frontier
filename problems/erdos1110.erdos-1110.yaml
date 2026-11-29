@@ -35,6 +35,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: answered
+  summary: "Answered: yes — Yu and Chen (J. Number Theory 238 (2022), 763–778) proved it for all pairs except (p,q) = (5,2), (9,2) and (5,3); those three are covered by an explicit construction from a 2026 Lean formalisation (no published paper)."
   note: |-
     We state the second question. The answer is yes. Yu and Chen [YuCh22] proved it for all pairs
     except $(p, q) = (5, 2)$, $(9, 2)$ and $(5, 3)$. For these three pairs, take $c = 3$, $5$ and $2$

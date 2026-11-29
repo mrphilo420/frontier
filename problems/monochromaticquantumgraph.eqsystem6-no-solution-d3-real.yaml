@@ -36,6 +36,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: "Proved: follows from formal-conjectures' own eqSystem6_no_solution_d3, since a real solution is in particular a complex solution."
   note: "This follows from `eqSystem6_no_solution_d3`: a real solution is a complex solution."
   references: []
   detected:

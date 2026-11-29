@@ -37,4 +37,4 @@ lean:
     - open SkewesNumber.skewes_number
     - open SkewesNumber.skewes_number.variants
   definitions: []
-added: 2026-11-29
+added: 2026-11-28

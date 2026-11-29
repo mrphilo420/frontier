@@ -26,6 +26,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: proved
+  summary: Proved by Tanner Clary, with AI assistance, by cancelling powers of p over ℤ and telescoping p-divisible indices across p-adic valuation slices. A Lean proof is linked.
   note: |-
     Proved by Tanner Clary, with AI assistance, by cancelling powers of $p$ over $\mathbb{Z}$ for
     indices $p \nmid k$ and telescoping $p$-divisible indices across $p$-adic valuation slices.

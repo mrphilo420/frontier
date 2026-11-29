@@ -31,6 +31,8 @@ source:
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
+  outcome: answered
+  summary: "Answered: no positive starting value (1 included) ever enters a loop. A finite check of starts below 1230 plus prime-counting bounds for larger digit counts excludes every cycle. A Lean proof is linked."
   note: |-
     The answer is no: no positive start, $1$ included, ever enters a loop, so the statement is the
     negation of the question. The number of decimal digits never decreases along an orbit (as $p_y > y$
