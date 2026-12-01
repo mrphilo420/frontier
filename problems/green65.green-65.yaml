@@ -19,9 +19,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/GreensOpenProblems/65.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/65.lean#L76
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/GreensOpenProblems/65.lean#L76
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -41,7 +41,7 @@ lean:
         /-- An integer is a nonzero square if it is the square of a nonzero natural number. -/
         def IsNonzeroSquare (d : ℤ) : Prop :=
           ∃ n : ℕ, n ≠ 0 ∧ d = (n : ℤ) ^ 2
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/65.lean#L35
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/GreensOpenProblems/65.lean#L35
     - name: Green65.LargeDifferencePattern
       kind: def
       text: |-
@@ -57,5 +57,5 @@ lean:
             A ⊆ Finset.Icc 1 (N : ℤ) →
               (N : ℝ) ^ (1 - c) ≤ (A.card : ℝ) →
                 ∃ d ∈ A - A, P d
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/65.lean#L43
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/GreensOpenProblems/65.lean#L43
 added: 2026-11-17

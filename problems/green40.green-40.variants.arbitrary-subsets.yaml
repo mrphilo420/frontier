@@ -16,9 +16,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/GreensOpenProblems/40.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/40.lean#L120
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/GreensOpenProblems/40.lean#L120
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -37,5 +37,5 @@ lean:
       text: |-
         noncomputable def f_tilde (r : ℕ) : ℝ≥0∞ :=
           liminf (fun n ↦ minDensityFinset n r) atTop
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/40.lean#L115
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/GreensOpenProblems/40.lean#L115
 added: 2026-10-18

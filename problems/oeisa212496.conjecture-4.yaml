@@ -6,6 +6,9 @@ tier: proof
 statement: |-
   "Sun also conjectured that $b(n) = \sum_{k=1}^n (-1)^{k-\Omega(k)}/k < 0$ for all $n=1,2,3,\dots$"
   - _Zhi-Wei Sun_, May 19 2012
+
+  This is false: $b(n)\sqrt{n} > 0.019349$ for infinitely many $n$ [MoTr21, Theorem 1.3]. No explicit
+  such $n$ is known.
 ams:
   - 11
 tags:
@@ -13,18 +16,34 @@ tags:
 references:
   - label: A212496
     url: https://oeis.org/A212496
+  - label: arXiv:2007.14537
+    url: https://arxiv.org/abs/2007.14537
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/OEIS/212496.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/212496.lean#L95
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/212496.lean#L105
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: disproved
+  summary: "Disproved: b(n)√n > 0.019349 for infinitely many n (Mossinghoff–Trudgian 2021, arXiv:2007.14537, Theorem 1.3); no explicit such n is known."
+  note: |-
+    This is false: $b(n)\sqrt{n} > 0.019349$ for infinitely many $n$ [MoTr21, Theorem 1.3]. No explicit
+    such $n$ is known.
+  references: []
+  citations:
+    - key: MoTr21
+      text: Mossinghoff, M. J. and Trudgian, T. S., *Oscillations in weighted arithmetic sums*. Int. J. Number Theory 17 (2021), 1697-1716. arXiv:2007.14537
+      url: https://arxiv.org/abs/2007.14537
+  detected:
+    commit: 2ece089890530525e884784c41edb16a08e065e4
+    date: 2026-12-01
 lean:
   module: FormalConjectures.OEIS.«212496»
   decl: OeisA212496.conjecture_4
-  statement: "theorem conjecture_4 (n : ℕ) (hn : 0 < n) : b n < 0"
+  statement: "theorem conjecture_4 : ¬ ∀ n : ℕ, 0 < n → b n < 0"
   context:
     - open OeisA212496
     - open scoped ArithmeticFunction.Omega
@@ -35,5 +54,5 @@ lean:
         /-- Auxiliary sequence $b(n) = \sum_{k=1}^n \frac{(-1)^{k - \Omega(k)}}{k}$. -/
         def b (n : ℕ) : ℚ :=
           ∑ k ∈ Finset.Icc 1 n, (if (k + Ω k) % 2 = 0 then (1 : ℚ) else -1) / (k : ℚ)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/212496.lean#L60
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/212496.lean#L62
 added: 2026-11-17

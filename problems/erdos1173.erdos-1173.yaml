@@ -18,9 +18,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/ErdosProblems/1173.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1173.lean#L55
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1173.lean#L55
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -47,7 +47,7 @@ lean:
           (∀ α : (ω_ (ω + 1)).ToType, α ∉ f α) ∧
           (∀ α : (ω_ (ω + 1)).ToType, #(f α) ≤ ℵ_ ω) ∧
           (∀ α β : (ω_ (ω + 1)).ToType, α ≠ β → #(f α ∩ f β : Set (ω_ (ω + 1)).ToType) < ℵ_ ω)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1173.lean#L34
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1173.lean#L34
     - name: Erdos1173.IsFreeSet
       kind: def
       text: |-
@@ -56,5 +56,5 @@ lean:
         def IsFreeSet (f : (ω_ (ω + 1)).ToType → Set (ω_ (ω + 1)).ToType)
             (Y : Set (ω_ (ω + 1)).ToType) : Prop :=
           ∀ α ∈ Y, ∀ β ∈ Y, α ≠ β → β ∉ f α
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1173.lean#L42
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1173.lean#L42
 added: 2026-11-17

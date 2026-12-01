@@ -4,14 +4,10 @@ title: Written on the Wall II - Conjecture 72
 field: mathematics
 tier: proof
 statement: |-
-  WOWII [Conjecture 72](http://cms.dt.uh.edu/faculty/delavinae/research/wowII/)
-
-  For a simple connected graph `G`,
-  $\operatorname{tree}(G) ≥ ⌈\operatorname{ecc}_{\mathrm{avg}}(G) + \max_v \lambda(v)/3⌉$
-  where `tree(G)` is the number of vertices in a largest induced tree,
-  `ecc_avg(G)` is the average eccentricity of `G`, and
-  `max_v l(v) = max_v indepNeighborsCard G v` is the maximum over all vertices of
-  the independence number of the neighbourhood.
+  The universal WOWII72 assertion is false. Only the maximum local independence
+  number is divided by three; the different reading dividing the whole sum is not used.
+  See Gebendorfer, An unbounded deficit in Written on the Wall II Conjecture72 (2026),
+  https://github.com/google-deepmind/formal-conjectures/issues/7662.
 ams:
   - 5
 tags:
@@ -22,22 +18,41 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/WrittenOnTheWallII/GraphConjecture72.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/WrittenOnTheWallII/GraphConjecture72.lean#L53
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/WrittenOnTheWallII/GraphConjecture72.lean#L54
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: disproved
+  summary: "Disproved: the universal WOWII Conjecture 72 is false — only the maximum local independence number is divided by three, not the whole sum (Gebendorfer, 2026); a Lean proof is linked."
+  note: |-
+    The universal WOWII72 assertion is false. Only the maximum local independence
+    number is divided by three; the different reading dividing the whole sum is not used.
+    See Gebendorfer, An unbounded deficit in Written on the Wall II Conjecture72 (2026),
+    https://github.com/google-deepmind/formal-conjectures/issues/7662.
+  references: []
+  formal_proof: https://github.com/RhudeJJJJ/formal-conjectures/blob/83fe1c1cd889d6b0635d8ca56e87072db2644bda/Proofs/WOWII72/Full.lean#L55
+  detected:
+    commit: 2ece089890530525e884784c41edb16a08e065e4
+    date: 2026-12-01
 lean:
   module: FormalConjectures.WrittenOnTheWallII.GraphConjecture72
   decl: WrittenOnTheWallII.GraphConjecture72.conjecture72
-  statement: |-
-    theorem conjecture72 (G : SimpleGraph α) (h : G.Connected) :
-        let maxL := (Finset.univ.image (fun v => indepNeighborsCard G v)).max' (by simp)
-        ⌈averageEccentricity G + (maxL : ℝ) / 3⌉ ≤ (largestInducedTreeSize G : ℝ)
+  statement: "theorem conjecture72 : ¬ conjecture72Statement"
   context:
     - open WrittenOnTheWallII
     - open WrittenOnTheWallII.GraphConjecture72
     - open SimpleGraph
-    - "variable {α : Type*} [Fintype α] [DecidableEq α] [Nontrivial α]"
-  definitions: []
+  definitions:
+    - name: WrittenOnTheWallII.GraphConjecture72.conjecture72Statement
+      kind: def
+      text: |-
+        /-- The original source assertion, for all finite graph orders at least two.
+        The parameter n+2 represents every nontrivial finite vertex type up to isomorphism. -/
+        def conjecture72Statement : Prop :=
+          ∀ (n : ℕ) (G : SimpleGraph (Fin (n + 2))), G.Connected →
+            let maxL := (Finset.univ.image (fun v => indepNeighborsCard G v)).max' (by simp)
+            ⌈averageEccentricity G + (maxL : ℝ) / 3⌉ ≤ (largestInducedTreeSize G : ℝ)
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/WrittenOnTheWallII/GraphConjecture72.lean#L40
 added: 2026-11-17

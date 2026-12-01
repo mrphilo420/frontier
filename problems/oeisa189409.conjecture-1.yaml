@@ -1,11 +1,19 @@
 schema: 1
 id: oeisa189409.conjecture-1
-title: Primorial squared plus one (conjecture_1)
+title: Primorial squared plus one
 field: mathematics
 tier: proof
 statement: |-
   It is unknown whether or not numbers in this sequence are always squarefree.
   - _John M. Campbell_, Apr 21 2011
+
+  The answer is no: $a(9) = 223092870^2 + 1 = 49770428644836901 = 29^2 \cdot 53 \cdot 1116604864937$.
+  Indeed $223092870 \equiv 800 \pmod{841}$ and $800^2 + 1 = 640001 = 841 \cdot 761$.
+  For $n \le 1000$ and primes $q < 2 \cdot 10^7$ this is the only case of $q^2 \mid a(n)$.
+  This was first shown in the OEIS Open project, see T. Adamczewski, OEIS Open: How many
+  conjectures can language models turn into theorems?,
+  [arXiv:2608.11941](https://arxiv.org/abs/2608.11941). A kernel-checked Lean proof of exactly
+  this statement is at [oeis-a189409](https://github.com/DevSingh05/oeis-a189409).
 ams:
   - 11
 tags:
@@ -13,18 +21,41 @@ tags:
 references:
   - label: A189409
     url: https://oeis.org/A189409
+  - label: arXiv:2608.11941
+    url: https://arxiv.org/abs/2608.11941
+  - label: oeis-a189409
+    url: https://github.com/DevSingh05/oeis-a189409
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/OEIS/189409.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/189409.lean#L58
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/189409.lean#L66
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: answered
+  summary: "Answered: no — a(9) = 223092870² + 1 = 29² · 53 · 1116604864937; first shown by the OEIS Open project (Adamczewski, arXiv:2608.11941), with a kernel-checked Lean proof at the linked GitHub repo."
+  note: |-
+    The answer is no: $a(9) = 223092870^2 + 1 = 49770428644836901 = 29^2 \cdot 53 \cdot 1116604864937$.
+    Indeed $223092870 \equiv 800 \pmod{841}$ and $800^2 + 1 = 640001 = 841 \cdot 761$.
+    For $n \le 1000$ and primes $q < 2 \cdot 10^7$ this is the only case of $q^2 \mid a(n)$.
+    This was first shown in the OEIS Open project, see T. Adamczewski, OEIS Open: How many
+    conjectures can language models turn into theorems?,
+    [arXiv:2608.11941](https://arxiv.org/abs/2608.11941). A kernel-checked Lean proof of exactly
+    this statement is at [oeis-a189409](https://github.com/DevSingh05/oeis-a189409).
+  references:
+    - label: arXiv:2608.11941
+      url: https://arxiv.org/abs/2608.11941
+    - label: oeis-a189409
+      url: https://github.com/DevSingh05/oeis-a189409
+  detected:
+    commit: 2ece089890530525e884784c41edb16a08e065e4
+    date: 2026-12-01
 lean:
   module: FormalConjectures.OEIS.«189409»
   decl: OeisA189409.conjecture_1
-  statement: "theorem conjecture_1 : ∀ n : ℕ, Squarefree (a n)"
+  statement: "theorem conjecture_1 : ¬ ∀ n : ℕ, Squarefree (a n)"
   context:
     - open OeisA189409
   definitions:
@@ -34,5 +65,5 @@ lean:
         /-- The sequence $a(n) = (p_n\#)^2 + 1$. -/
         noncomputable def a (n : ℕ) : ℕ :=
           (Nat.kthPrimorial n) ^ 2 + 1
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/189409.lean#L34
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/189409.lean#L34
 added: 2026-11-17

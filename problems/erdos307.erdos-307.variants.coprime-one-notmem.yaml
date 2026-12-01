@@ -3,7 +3,10 @@ id: erdos307.erdos-307.variants.coprime-one-notmem
 title: "Erdős Problem 307 (variant: coprime_one_notMem)"
 field: mathematics
 tier: proof
-statement: There are no examples known of the weakened coprime version if we insist that $1\not\in P\cup Q$.
+statement: |-
+  Does the weakened coprime version have an example with $1\not\in P\cup Q$? None was known.
+  Solved in 2026: there is an example with $|Q| = 5$ and $|P| = 968$. It was found and formalised by
+  AI agents (Claude) in a project run by D. Phillips; see the linked Palomar entry.
 ams:
   - 5
   - 11
@@ -16,11 +19,23 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/ErdosProblems/307.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/307.lean#L73
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/307.lean#L76
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: answered
+  summary: "Answered: yes, with an example of |Q| = 5 and |P| = 968, found and formalised by AI agents (Claude) in a project run by D. Phillips; a Lean proof is linked."
+  note: |-
+    Does the weakened coprime version have an example with $1\not\in P\cup Q$? None was known.
+    Solved in 2026: there is an example with $|Q| = 5$ and $|P| = 968$. It was found and formalised by
+    AI agents (Claude) in a project run by D. Phillips; see the linked Palomar entry.
+  references: []
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000045
+  detected:
+    commit: 2ece089890530525e884784c41edb16a08e065e4
+    date: 2026-12-01
 lean:
   module: FormalConjectures.ErdosProblems.«307»
   decl: Erdos307.erdos_307.variants.coprime_one_notMem

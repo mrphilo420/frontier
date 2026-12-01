@@ -16,9 +16,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean#L130
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean#L130
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -42,7 +42,7 @@ lean:
         -/
         noncomputable def k (S : List ℤ) : ℕ :=
           sSup {k : ℕ | ∃ X Y : List ℤ, Y ≠ [] ∧ S = X ++ (List.replicate k Y).flatten}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean#L32
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean#L32
     - name: Arxiv.«0912.2382».S
       kind: def
       text: |-
@@ -55,5 +55,5 @@ lean:
           match n with
           | 0 => S₀
           | n + 1 => (S S₀ n) ++ [Int.ofNat (k (S S₀ n))]
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean#L86
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean#L86
 added: 2026-10-18

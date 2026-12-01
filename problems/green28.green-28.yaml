@@ -25,9 +25,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/GreensOpenProblems/28.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/28.lean#L52
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/GreensOpenProblems/28.lean#L52
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -47,7 +47,7 @@ lean:
         /-- True if a PMF on $\mathbb{Z}$ is uniformly distributed on its support. -/
         def IsUniformOnSupport (X : PMF ℤ) : Prop :=
           ∃ (s : Finset ℤ) (hs : s.Nonempty), X = PMF.uniformOfFinset s hs
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/28.lean#L33
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/GreensOpenProblems/28.lean#L33
     - name: Green28.indepSum
       kind: def
       text: |-
@@ -59,5 +59,5 @@ lean:
           let x ← X
           let y ← Y
           PMF.pure (x + y)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/GreensOpenProblems/28.lean#L37
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/GreensOpenProblems/28.lean#L37
 added: 2026-10-18

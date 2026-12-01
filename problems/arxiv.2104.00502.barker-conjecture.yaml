@@ -3,7 +3,9 @@ id: arxiv.2104.00502.barker-conjecture
 title: Barker sequences
 field: mathematics
 tier: proof
-statement: Every Barker sequence has length at most $13$.
+statement: |-
+  Every Barker sequence has length at most $13$. This follows from the odd case [TS61, SW15] and the
+  even case [OAI26]; see `barker_conjecture_of_odd_of_even`.
 ams:
   - 5
   - 11
@@ -17,14 +19,32 @@ references:
     url: https://en.wikipedia.org/wiki/Barker_code
   - label: OEIS A091704
     url: https://oeis.org/A091704
+  - label: arXiv:1501.06035
+    url: https://arxiv.org/abs/1501.06035
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean#L50
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean#L63
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: proved
+  summary: "Proved: Barker sequences have length ≤ 13, via the odd case (Turyn–Storer 1961; Schmidt–Williams 2015) and the even case (an OpenAI 2026 preprint)."
+  note: |-
+    This follows from the odd case [TS61, SW15] and the
+    even case [OAI26]; see `barker_conjecture_of_odd_of_even`.
+  references: []
+  citations:
+    - key: TS61
+      text: R. Turyn and J. Storer, *On binary sequences*, Proc. Amer. Math. Soc. 12 (1961), 394–399
+    - key: OAI26
+      text: OpenAI, *The circulant Hadamard conjecture*. OpenAI Math Release preprint (2026)
+      url: https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-circulant-Hadamard-conjecture-September-23-2026/paper.pdf
+  detected:
+    commit: 2ece089890530525e884784c41edb16a08e065e4
+    date: 2026-12-01
 lean:
   module: FormalConjectures.Arxiv.«2104.00502».BarkerSequence
   decl: Arxiv.«2104.00502».barker_conjecture
@@ -42,5 +62,5 @@ lean:
         def IsBarkerSequence (a : List ℤ) : Prop :=
           (∀ x ∈ a, x = 1 ∨ x = -1) ∧
             ∀ k : ℕ, 0 < k → k < a.length → |aperiodicAutocorrelation a k| ≤ 1
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean#L41
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean#L51
 added: 2026-10-18

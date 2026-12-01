@@ -31,9 +31,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/ErdosProblems/1070.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1070.lean#L75
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1070.lean#L75
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -60,9 +60,9 @@ lean:
         noncomputable def f (n : ℕ) : ℕ :=
           sSup {m : ℕ | ∀ X : Finset ℝ², X.card = n →
             m ≤ (UnitDistancePlaneGraph (X : Set ℝ²)).indepNum}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1070.lean#L45
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1070.lean#L45
     - name: Erdos1070.erdos_1070.parts.i.answer
       kind: def
       text: "def erdos_1070.parts.i.answer : ℝ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1070.lean#L63
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1070.lean#L63
 added: 2026-11-17

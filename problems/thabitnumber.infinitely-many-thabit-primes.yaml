@@ -26,9 +26,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/Wikipedia/ThabitNumber.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/ThabitNumber.lean#L91
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/ThabitNumber.lean#L91
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -44,5 +44,5 @@ lean:
         /-- The $n$-th **Thabit number** of the first kind, $K_n = 3 \cdot 2^n - 1$
         ([OEIS A055010](https://oeis.org/A055010)). -/
         def thabitNumber (n : ℕ) : ℕ := 3 * 2 ^ n - 1
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/ThabitNumber.lean#L45
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/ThabitNumber.lean#L45
 added: 2026-11-17

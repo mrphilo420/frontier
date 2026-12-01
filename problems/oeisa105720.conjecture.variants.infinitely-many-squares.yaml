@@ -1,0 +1,50 @@
+schema: 1
+id: oeisa105720.conjecture.variants.infinitely-many-squares
+title: "Triangular matchstick numbers in the class of prime numbers (variant: infinitely_many_squares)"
+field: mathematics
+tier: proof
+statement: |-
+  Are there infinitely many $n$ such that $a(n)$ is a square?
+  Heuristically $a(n) \approx 1.5 n^2 \log n$, so the expected number of squares up to $N$ grows like
+  $\sqrt{\log N}$.
+ams:
+  - 11
+tags:
+  - oeis
+  - variant
+references:
+  - label: A105720
+    url: https://oeis.org/A105720
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 2ece089890530525e884784c41edb16a08e065e4
+  path: FormalConjectures/OEIS/105720.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/105720.lean#L124
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.OEIS.«105720»
+  decl: OeisA105720.conjecture.variants.infinitely_many_squares
+  statement: |-
+    theorem conjecture.variants.infinitely_many_squares :
+        Set.Infinite {n : ℕ | IsSquare (a n)}
+  context:
+    - open OeisA105720
+    - open OeisA105720.conjecture
+    - open OeisA105720.conjecture.variants
+    - open Nat Finset
+  definitions:
+    - name: OeisA105720.a
+      kind: def
+      text: |-
+        /--
+        The primary defining sequence `a`.
+        $a(n)$ is the sum of primes from the $n$-th prime to the $2n$-th prime, with $p_1=2$.
+        For $n=0$, we define $a(0) = 0$.
+        -/
+        noncomputable def a (n : ℕ) : ℕ :=
+          if n = 0 then 0
+          else ∑ i ∈ Ico (n - 1) (2 * n), Nat.nth Nat.Prime i
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/105720.lean#L35
+added: 2026-12-01

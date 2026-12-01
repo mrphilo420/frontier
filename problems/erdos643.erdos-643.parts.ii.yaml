@@ -1,13 +1,15 @@
 schema: 1
 id: erdos643.erdos-643.parts.ii
-title: Erdős Problem 643 (ii)
+title: Erdős Problem 643
 field: mathematics
 tier: proof
 statement: |-
   Is it true that $f(n;t)=(1+o(1))\binom{n}{t-1}$ for $t\geq 3$?
 
-  For $t\geq4$, Huang, Ma, and Yang [HMY26] prove the exact extremal formula below.
-  The case $t=3$ remains open.
+  Liu [YL26, Theorem 1] gives an affirmative answer for every fixed $t\geq 3$
+  and formalizes it in Lean. For rank three, Liu [YL26, Theorem 1] and Zhang [Zh26, Theorem 1.4]
+  give the upper bound $\binom{n}{2}$ for the size of an avoiding family.
+  For $t\geq 4$, see the exact extremal formula below.
 ams:
   - 5
 tags:
@@ -17,14 +19,42 @@ references:
     url: https://www.erdosproblems.com/643
   - label: arXiv:2609.37744
     url: https://arxiv.org/abs/2609.37744
+  - label: Manuscript
+    url: https://github.com/icekylinx/jsp-000523-proof/blob/264a53c8375af72b34a14d808593b07a9830287e/paper/proof.pdf
+  - label: Lean formalization
+    url: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-23-000012&version=1
+  - label: arXiv:2610.34038
+    url: https://arxiv.org/abs/2610.34038
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/ErdosProblems/643.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/643.lean#L68
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/643.lean#L77
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: answered
+  summary: "Answered: yes for every fixed t ≥ 3 (Liu 2026, Theorem 1, with a Lean formalisation); for rank three, Liu and Zhang (2026) give the upper bound C(n,2) for the avoiding family size. A Lean proof is linked."
+  note: |-
+    Is it true that $f(n;t)=(1+o(1))\binom{n}{t-1}$ for $t\geq 3$?
+
+    Liu [YL26, Theorem 1] gives an affirmative answer for every fixed $t\geq 3$
+    and formalizes it in Lean. For rank three, Liu [YL26, Theorem 1] and Zhang [Zh26, Theorem 1.4]
+    give the upper bound $\binom{n}{2}$ for the size of an avoiding family.
+    For $t\geq 4$, see the exact extremal formula below.
+  references: []
+  citations:
+    - key: YL26
+      text: Liu, Yilin, *Extremal Uniform Hypergraphs with Distinct Unions of Disjoint Edges* (2026), Theorem 1. Manuscript and Lean formalization
+      url: https://github.com/icekylinx/jsp-000523-proof/blob/264a53c8375af72b34a14d808593b07a9830287e/paper/proof.pdf
+    - key: Zh26
+      text: Zhang, Leilei, *Extremal 3-uniform hypergraphs without generalized 4-cycles*. arXiv:2610.34038 (2026), Theorem 1.4
+      url: https://arxiv.org/abs/2610.34038
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-23-000012&version=1
+  detected:
+    commit: 2ece089890530525e884784c41edb16a08e065e4
+    date: 2026-12-01
 lean:
   module: FormalConjectures.ErdosProblems.«643»
   decl: Erdos643.erdos_643.parts.ii
@@ -46,5 +76,5 @@ lean:
         It is one more than the maximum size of an avoiding family. -/
         noncomputable def forcingThreshold (n t : ℕ) : ℕ :=
           Hypergraph.extremalNumber n t (fun H ↦ ¬ H.HasRepeatedDisjointUnion) + 1
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/643.lean#L39
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/643.lean#L45
 added: 2026-10-18

@@ -1,0 +1,54 @@
+schema: 1
+id: arxiv.2602.02349.minimum-surface-box-unique
+title: Uniqueness of minimum-surface integral boxes
+field: mathematics
+tier: proof
+statement: |-
+  Is the sorted tuple of edge lengths of a minimum-surface integral box unique for every
+  positive volume and every dimension at least two? Rotgé and Tenenbaum write:
+  "We leave this question open for the time being" after discussing uniqueness of $(P_{n,k})$.
+ams:
+  - 11
+  - 52
+tags:
+  - arxiv
+references:
+  - label: On integral boxes of minimal surface
+    url: https://arxiv.org/abs/2602.02349
+  - label: OEIS A075777
+    url: https://oeis.org/A075777
+  - label: OEIS A400004
+    url: https://oeis.org/A400004
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 2ece089890530525e884784c41edb16a08e065e4
+  path: FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean#L140
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.Arxiv.«2602.02349».IntegralBoxUniqueness
+  decl: Arxiv.«2602.02349».minimum_surface_box_unique
+  statement: |-
+    theorem minimum_surface_box_unique :
+        ∀ n : ℕ, 1 ≤ n → ∀ k : ℕ, 2 ≤ k → ∃! d : SideTuple n k, IsMinimizer d
+  context:
+    - open Arxiv
+    - open Arxiv.«2602.02349»
+  definitions:
+    - name: Arxiv.«2602.02349».SideTuple
+      kind: abbrev
+      text: |-
+        /-- A finite domain containing every positive integer edge tuple of volume $n$. -/
+        abbrev SideTuple (n k : ℕ) := Fin k → Fin (n + 1)
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean#L45
+    - name: Arxiv.«2602.02349».IsMinimizer
+      kind: def
+      text: |-
+        /-- An admissible tuple minimizes the surface among every admissible tuple of the same volume. -/
+        def IsMinimizer {n k : ℕ} (d : SideTuple n k) : Prop :=
+          IsAdmissible d ∧
+            ∀ e : SideTuple n k, IsAdmissible e → halfSurfaceArea d ≤ halfSurfaceArea e
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean#L60
+added: 2026-12-01

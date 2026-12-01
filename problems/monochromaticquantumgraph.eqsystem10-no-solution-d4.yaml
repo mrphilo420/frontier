@@ -6,6 +6,8 @@ tier: proof
 statement: |-
   For $N = 10$ and $D = 4$, does there exist no solution to the monochromatic quantum graph
   equation system over $\mathbb{C}$?
+
+  This is a special case of `eqSystem_no_solution_ge6_ge3`.
 ams:
   - 5
   - 14
@@ -25,14 +27,24 @@ references:
     url: https://github.com/KitaKen1/monochromatic-quantum-graph-sharp-bound-lean/tree/6c5340384479dbb36129b2e0084449be2458cce2
   - label: A solver-free Lean 4 proof that the monochromatic quantum graph equation system has no solution for $N = 10$ and $D = 8$ over integral domains
     url: https://github.com/KitaKen1/monochromatic-quantum-graph-n10-d8-lean/tree/a9309005c7a27a2615f8e7eebef7a1db017809ab
+  - label: A Lean 4 proof that the monochromatic quantum graph equation system has no solution over $\mathbb{C}$ for every even $N \geq 6$ and every $D \geq 3$
+    url: https://github.com/rrajasek95/krenn-conjecture/tree/56f495ae11cf4729e6173477cb25afff7342c8cf
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/Paper/MonochromaticQuantumGraph.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L529
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L550
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: proved
+  summary: Proved as a special case of `eqSystem_no_solution_ge6_ge3`.
+  note: This is a special case of `eqSystem_no_solution_ge6_ge3`.
+  references: []
+  detected:
+    commit: 2ece089890530525e884784c41edb16a08e065e4
+    date: 2026-12-01
 lean:
   module: FormalConjectures.Paper.MonochromaticQuantumGraph
   decl: MonochromaticQuantumGraph.eqSystem10_no_solution_d4
@@ -49,7 +61,7 @@ lean:
       text: |-
         /-- Weights on edges. -/
         abbrev WeightsN (N D : Nat) (α : Type) := EdgeN N D → α
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L106
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L110
     - name: MonochromaticQuantumGraph.EqSystemN
       kind: def
       text: |-
@@ -61,5 +73,5 @@ lean:
           ∀ ι : V N → Fin D,
             pmSumN N D W ι =
               (if allEqual ι then (1 : α) else (0 : α))
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L198
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L202
 added: 2026-10-18

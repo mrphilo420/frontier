@@ -16,12 +16,16 @@ statement: |-
   Schelp [BEFRS80] and appears in [Er78, p. 33]. We read "estimate" as the order of magnitude
   `=Θ`. Burr, Erdős, Faudree, Rousseau and Schelp [BEFRS80, Theorem 2] proved
   $n^{3/2}(\log n)^{1/2}\ll f(n)\ll n^{5/3}(\log n)^{2/3}$ (`erdos_1182.variants.f_lower`,
-  `erdos_1182.variants.f_upper`).
+  `erdos_1182.variants.f_upper`), and a theorem of Sudakov [Su07, Theorem 1.1] gives
+  $f(n)\ll n^{3/2}\log n$.
+
+  The order of magnitude is $n^{3/2}(\log n)^{1/2}$. The upper bound
+  $f(n)\ll n^{3/2}(\log n)^{1/2}$ is proved in the linked formalization. We know of no refereed
+  proof of it.
 ams:
   - 5
 tags:
   - erdos-problems
-  - answer-required
 references:
   - label: erdosproblems.com/1182
     url: https://www.erdosproblems.com/1182
@@ -32,11 +36,47 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/ErdosProblems/1182.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1182.lean#L108
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1182.lean#L117
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: answered
+  summary: "Answered: f(n) = Θ(n^{3/2}(log n)^{1/2}); the upper bound f(n) ≪ n^{3/2}(log n)^{1/2} is proved in a linked Lean formalization (no refereed proof is known)."
+  note: |-
+    Let $f(n)$ be maximal such that there is a connected graph $G$ with $n$ vertices and $f(n)$ edges
+    such that
+    $$R(K_3,G)= 2n-1.$$
+    Let $F(n)$ be maximal such that every connected graph $G$ with $n$ vertices and $\leq F(n)$ edges
+    has
+    $$R(K_3,G)= 2n-1.$$
+    Estimate $f(n)$ and $F(n)$. In particular, is it true that $F(n)/n\to \infty$?
+
+    This is the first part: estimate $f(n)$. The problem is due to Burr, Erdős, Faudree, Rousseau and
+    Schelp [BEFRS80] and appears in [Er78, p. 33]. We read "estimate" as the order of magnitude
+    `=Θ`. Burr, Erdős, Faudree, Rousseau and Schelp [BEFRS80, Theorem 2] proved
+    $n^{3/2}(\log n)^{1/2}\ll f(n)\ll n^{5/3}(\log n)^{2/3}$ (`erdos_1182.variants.f_lower`,
+    `erdos_1182.variants.f_upper`), and a theorem of Sudakov [Su07, Theorem 1.1] gives
+    $f(n)\ll n^{3/2}\log n$.
+
+    The order of magnitude is $n^{3/2}(\log n)^{1/2}$. The upper bound
+    $f(n)\ll n^{3/2}(\log n)^{1/2}$ is proved in the linked formalization. We know of no refereed
+    proof of it.
+  references: []
+  citations:
+    - key: BEFRS80
+      text: Burr, S. A., Erdős, P., Faudree, R. J., Rousseau, C. C. and Schelp, R. H., *An extremal problem in generalized Ramsey theory*. Ars Combin. 10 (1980), 193-203. PDF
+      url: https://www.renyi.hu/~p_erdos/1980-04.pdf
+    - key: Er78
+      text: Erdős, P., *Problems and results in combinatorial analysis and combinatorial number theory*. Proceedings of the Ninth Southeastern Conference on Combinatorics, Graph Theory, and Computing (Florida Atlantic Univ., Boca Raton, Fla., 1978) (1978), 29-40. PDF
+      url: https://www.renyi.hu/~p_erdos/1978-36.pdf
+    - key: Su07
+      text: Sudakov, B., *Ramsey numbers and the size of graphs*. SIAM J. Discrete Math. 21 (2007), 980-986
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000021
+  detected:
+    commit: 2ece089890530525e884784c41edb16a08e065e4
+    date: 2026-12-01
 lean:
   module: FormalConjectures.ErdosProblems.«1182»
   decl: Erdos1182.erdos_1182.parts.i
@@ -58,9 +98,11 @@ lean:
         `sSup` is a genuine maximum. For $n=0$ there is no connected graph and `f 0 = 0`. -/
         noncomputable def f (n : ℕ) : ℕ :=
           sSup {q : ℕ | ∃ G : SimpleGraph (Fin n), G.Connected ∧ G.edgeSet.ncard = q ∧ IsTriangleGood G}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1182.lean#L59
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1182.lean#L61
     - name: Erdos1182.erdos_1182.parts.i.answer
       kind: def
-      text: "def erdos_1182.parts.i.answer : ℕ → ℝ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1182.lean#L90
+      text: |-
+        noncomputable def erdos_1182.parts.i.answer : ℕ → ℝ :=
+          fun n ↦ (n : ℝ) ^ (3 / 2 : ℝ) * Real.sqrt (Real.log n)
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1182.lean#L92
 added: 2026-11-17

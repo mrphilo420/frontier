@@ -1,0 +1,55 @@
+schema: 1
+id: arxiv.1405.4535.disjoint-golomb-rulers
+title: Disjoint Golomb rulers
+field: mathematics
+tier: proof
+statement: |-
+  For positive $I$ and $J$, every set of $H(I,J)$ positive integers contains $I$ disjoint
+  $J$-mark Golomb rulers. Here the minimum defining $H(I,J)$ is stated explicitly.
+ams:
+  - 5
+  - 11
+  - 94
+tags:
+  - arxiv
+references:
+  - label: On Disjoint Golomb Rulers
+    url: https://arxiv.org/abs/1405.4535
+  - label: Some constructive results on Disjoint Golomb Rulers
+    url: https://arxiv.org/abs/2409.14409
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 2ece089890530525e884784c41edb16a08e065e4
+  path: FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L111
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.Arxiv.«1405.4535».DisjointGolombRulers
+  decl: Arxiv.«1405.4535».disjoint_golomb_rulers
+  statement: |-
+    theorem disjoint_golomb_rulers :
+        ∀ I J : ℕ, 0 < I → 0 < J →
+          ∃ N : ℕ, IsLeastDGRScope I J N ∧
+            ∀ A : Finset ℕ, (∀ a ∈ A, 0 < a) → A.card = N → HasDGRIn I J A
+  context:
+    - open Arxiv
+    - open Arxiv.«1405.4535»
+  definitions:
+    - name: Arxiv.«1405.4535».HasDGRIn
+      kind: def
+      text: |-
+        /-- The set $A$ contains $I$ disjoint $J$-mark Golomb rulers. -/
+        def HasDGRIn (I J : ℕ) (A : Finset ℕ) : Prop :=
+          ∃ R : Finset (Finset ℕ), IsDGRFamily I J A R
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L51
+    - name: Arxiv.«1405.4535».IsLeastDGRScope
+      kind: def
+      text: |-
+        /-- The interval $\{1,\ldots,N\}$ is the smallest positive interval admitting the family. -/
+        def IsLeastDGRScope (I J N : ℕ) : Prop :=
+          0 < N ∧ HasDGRIn I J (Finset.Icc 1 N) ∧
+            ∀ M : ℕ, 0 < M → M < N → ¬ HasDGRIn I J (Finset.Icc 1 M)
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L55
+added: 2026-12-01

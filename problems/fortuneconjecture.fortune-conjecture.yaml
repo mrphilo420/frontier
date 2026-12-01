@@ -20,9 +20,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/Wikipedia/FortuneConjecture.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/FortuneConjecture.lean#L139
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/FortuneConjecture.lean#L139
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -47,5 +47,5 @@ lean:
         $F_1 = 3$ in the OEIS A005235 indexing. -/
         noncomputable def fortunateNumber (n : ℕ) : ℕ :=
           Nat.find (exists_one_lt_prime_add (primorial (Nat.nth Nat.Prime n)))
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/FortuneConjecture.lean#L56
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/FortuneConjecture.lean#L56
 added: 2026-10-18

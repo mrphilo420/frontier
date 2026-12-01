@@ -1,6 +1,6 @@
 schema: 1
 id: oeisa238281.conjecture-2
-title: Equal prime counts in adjacent intervals $(kn, (k+1)n)$ and $((k+1)n, (k+2)n)$ (conjecture_2)
+title: Equal prime counts in adjacent intervals $(kn, (k+1)n)$ and $((k+1)n, (k+2)n)$
 field: mathematics
 tier: proof
 statement: |-
@@ -12,6 +12,8 @@ statement: |-
   interval $(0, 2)$ contains 0 primes while $(2, 4)$ contains 1 prime. Half-open intervals
   $((k-1)n, kn]$ match Sun's Mathematica formula `PrimePi[k*n] - PrimePi[(k-1)*n]` and hold for
   $n = 2$.
+
+  This is false. For $n = 14$ no such $k$ exists. For $n = 286$ no such $k$ exists either.
 ams:
   - 11
 tags:
@@ -22,19 +24,28 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/OEIS/238281.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/238281.lean#L75
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/238281.lean#L77
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: disproved
+  summary: "Disproved: for n = 14 and n = 286 no qualifying k exists."
+  note: This is false. For $n = 14$ no such $k$ exists. For $n = 286$ no such $k$ exists either.
+  references: []
+  detected:
+    commit: 2ece089890530525e884784c41edb16a08e065e4
+    date: 2026-12-01
 lean:
   module: FormalConjectures.OEIS.«238281»
   decl: OeisA238281.conjecture_2
   statement: |-
-    theorem conjecture_2 (n : ℕ) (hn : 1 < n) (h8 : n ≠ 8) :
-        ∃ k : ℕ, 0 < k ∧ k < n ∧ (2 * k + 1).Prime ∧
-          Nat.primeCounting (k * n) - Nat.primeCounting ((k - 1) * n) =
-          Nat.primeCounting ((k + 1) * n) - Nat.primeCounting (k * n)
+    theorem conjecture_2 :
+        ¬ ∀ n : ℕ, 1 < n → n ≠ 8 →
+          ∃ k : ℕ, 0 < k ∧ k < n ∧ (2 * k + 1).Prime ∧
+            Nat.primeCounting (k * n) - Nat.primeCounting ((k - 1) * n) =
+            Nat.primeCounting ((k + 1) * n) - Nat.primeCounting (k * n)
   context:
     - open OeisA238281
   definitions: []

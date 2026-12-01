@@ -1,0 +1,54 @@
+schema: 1
+id: arxiv.2106.03214.stabilizerrank.superpolynomial-stabilizer-rank
+title: Stabilizer rank of magic-state tensor powers
+field: mathematics
+tier: proof
+statement: |-
+  Does the stabilizer rank of $T^{\otimes n}$ grow faster than every polynomial? This is the
+  super-polynomial lower-bound problem in [Peleg–Shpilka–Volk, Sections 1.1 and 1.5]. Its
+  normalization and its Clifford-equivalent $H$-state formulation have the same rank.
+ams:
+  - 15
+  - 81
+tags:
+  - arxiv
+references:
+  - label: Lower Bounds on Stabilizer Rank
+    url: https://arxiv.org/abs/2106.03214
+  - label: Improved bounds on stabilizer extent and Clifford rank
+    url: https://arxiv.org/abs/2610.06819
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 2ece089890530525e884784c41edb16a08e065e4
+  path: FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean#L205
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.Arxiv.«2106.03214».StabilizerRank
+  decl: Arxiv.«2106.03214».StabilizerRank.superpolynomial_stabilizer_rank
+  statement: |-
+    theorem superpolynomial_stabilizer_rank :
+        ∀ d C : ℕ, ∃ N : ℕ, ∀ n ≥ N, ∀ r : ℕ,
+          HasStabilizerDecomposition r (magicState n) → C * n ^ d < r
+  context:
+    - open Arxiv
+    - open Arxiv.«2106.03214»
+    - open Arxiv.«2106.03214».StabilizerRank
+  definitions:
+    - name: Arxiv.«2106.03214».StabilizerRank.HasStabilizerDecomposition
+      kind: def
+      text: |-
+        /-- An exact decomposition into $r$ stabilizer functions with arbitrary complex coefficients. -/
+        def HasStabilizerDecomposition {n : ℕ} (r : ℕ) (f : BitVector n → ℂ) : Prop :=
+          ∃ (c : Fin r → ℂ) (s : Fin r → BitVector n → ℂ),
+            (∀ j, IsStabilizerFunction (s j)) ∧ ∀ x, f x = ∑ j, c j * s j x
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean#L63
+    - name: Arxiv.«2106.03214».StabilizerRank.magicState
+      kind: def
+      text: |-
+        /-- The amplitudes of $T^{\otimes n}$ with their common normalization removed. -/
+        noncomputable def magicState (n : ℕ) (x : BitVector n) : ℂ := magicPhase ^ weight x
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean#L74
+added: 2026-12-01

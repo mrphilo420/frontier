@@ -1,6 +1,6 @@
 schema: 1
 id: erdos878.erdos-878.parts.vi
-title: Erdős Problem 878 (vi)
+title: Erdős Problem 878
 field: mathematics
 tier: proof
 statement: Is it true that $H(x)\ll x\log\log\log\log x$?
@@ -16,9 +16,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/ErdosProblems/878.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/878.lean#L123
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/878.lean#L189
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -41,5 +41,5 @@ lean:
         /-- The function $H(x)=\sum_{1\le n<x}f(n)/n$. -/
         noncomputable def H (x : ℕ) : ℝ :=
           ∑ n ∈ Finset.Ico 1 x, (f n : ℝ) / n
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/878.lean#L54
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/878.lean#L54
 added: 2026-11-17

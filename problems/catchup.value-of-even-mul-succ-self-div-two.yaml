@@ -16,9 +16,9 @@ references: []
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/Paper/CatchUpConjecture.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/CatchUpConjecture.lean#L182
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/CatchUpConjecture.lean#L182
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -38,5 +38,5 @@ lean:
         Returns `.win` if player 1 wins, `.loss` if player 2 wins, `.draw` if the game is tied. -/
         noncomputable def value (S : Finset ℕ) : Outcome :=
           valueAux S 0 0 true
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/CatchUpConjecture.lean#L171
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/CatchUpConjecture.lean#L171
 added: 2026-10-18

@@ -6,6 +6,9 @@ tier: proof
 statement: |-
   "Moreover, he guessed that $a(n) > \sqrt{n}$ for any $n > 324$."
   - _Zhi-Wei Sun_, May 19 2012
+
+  This is false. The smallest $n \geq 325$ with $a(n) \leq \sqrt{n}$ is $n = 702469704523413$, where
+  $a(n) = 26504145$ [MoTr21, Theorem 1.2(a)].
 ams:
   - 11
 tags:
@@ -13,20 +16,34 @@ tags:
 references:
   - label: A212496
     url: https://oeis.org/A212496
+  - label: arXiv:2007.14537
+    url: https://arxiv.org/abs/2007.14537
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/OEIS/212496.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/212496.lean#L77
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/212496.lean#L85
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: disproved
+  summary: "Disproved: the smallest n ≥ 325 with a(n) ≤ √n is n = 702469704523413, where a(n) = 26504145 (Mossinghoff–Trudgian 2021, arXiv:2007.14537, Theorem 1.2(a))."
+  note: |-
+    This is false. The smallest $n \geq 325$ with $a(n) \leq \sqrt{n}$ is $n = 702469704523413$, where
+    $a(n) = 26504145$ [MoTr21, Theorem 1.2(a)].
+  references: []
+  citations:
+    - key: MoTr21
+      text: Mossinghoff, M. J. and Trudgian, T. S., *Oscillations in weighted arithmetic sums*. Int. J. Number Theory 17 (2021), 1697-1716. arXiv:2007.14537
+      url: https://arxiv.org/abs/2007.14537
+  detected:
+    commit: 2ece089890530525e884784c41edb16a08e065e4
+    date: 2026-12-01
 lean:
   module: FormalConjectures.OEIS.«212496»
   decl: OeisA212496.conjecture_2
-  statement: |-
-    theorem conjecture_2 (n : ℕ) (hn : 324 < n) :
-        Real.sqrt (n : ℝ) < (a n : ℝ)
+  statement: "theorem conjecture_2 : ¬ ∀ n : ℕ, 324 < n → Real.sqrt (n : ℝ) < (a n : ℝ)"
   context:
     - open OeisA212496
     - open scoped ArithmeticFunction.Omega
@@ -37,5 +54,5 @@ lean:
         /-- $a(n) = \sum_{k=1}^n (-1)^{k - \Omega(k)}$. -/
         def a (n : ℕ) : ℤ :=
           ∑ k ∈ Finset.Icc 1 n, if (k + Ω k) % 2 = 0 then 1 else -1
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/212496.lean#L36
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/212496.lean#L38
 added: 2026-11-17

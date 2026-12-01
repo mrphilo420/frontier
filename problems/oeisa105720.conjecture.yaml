@@ -6,6 +6,12 @@ tier: proof
 statement: |-
   Terms are squares at only(?) three values of $n = 3, 6, 4072$:
   corresponding terms are 6^2, 13^2, and 15735^2.
+
+  Disproved: for $n = 111008771$, with $p_n = 2274652151$ and $p_{2n} = 4711447171$,
+  $a(n) = 387024194082134596 = 622112686^2$. This is the only further square for $0 < n < 3 \cdot 10^8$.
+  See [a105720-counterexample](https://github.com/David-glitc/a105720-counterexample), which
+  reduces this statement in Lean to the computed value of $a(111008771)$. Two programs compute
+  the sum, and SymPy independently checks the endpoint primes and their indices.
 ams:
   - 11
 tags:
@@ -13,20 +19,37 @@ tags:
 references:
   - label: A105720
     url: https://oeis.org/A105720
+  - label: a105720-counterexample
+    url: https://github.com/David-glitc/a105720-counterexample
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/OEIS/105720.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/105720.lean#L108
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/105720.lean#L114
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: disproved
+  summary: "Disproved: a(111008771) = 622112686² is a further square (the only one for 0 < n < 3×10^8), found via two independent sum computations with SymPy-checked endpoint primes; see the linked GitHub repo."
+  note: |-
+    Disproved: for $n = 111008771$, with $p_n = 2274652151$ and $p_{2n} = 4711447171$,
+    $a(n) = 387024194082134596 = 622112686^2$. This is the only further square for $0 < n < 3 \cdot 10^8$.
+    See [a105720-counterexample](https://github.com/David-glitc/a105720-counterexample), which
+    reduces this statement in Lean to the computed value of $a(111008771)$. Two programs compute
+    the sum, and SymPy independently checks the endpoint primes and their indices.
+  references:
+    - label: a105720-counterexample
+      url: https://github.com/David-glitc/a105720-counterexample
+  detected:
+    commit: 2ece089890530525e884784c41edb16a08e065e4
+    date: 2026-12-01
 lean:
   module: FormalConjectures.OEIS.«105720»
   decl: OeisA105720.conjecture
   statement: |-
     theorem conjecture :
-        ∀ n : ℕ, 0 < n → (IsSquare (a n) ↔ (n = 3 ∨ n = 6 ∨ n = 4072))
+        ¬ ∀ n : ℕ, 0 < n → (IsSquare (a n) ↔ (n = 3 ∨ n = 6 ∨ n = 4072))
   context:
     - open OeisA105720
     - open Nat Finset
@@ -42,5 +65,5 @@ lean:
         noncomputable def a (n : ℕ) : ℕ :=
           if n = 0 then 0
           else ∑ i ∈ Ico (n - 1) (2 * n), Nat.nth Nat.Prime i
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/105720.lean#L35
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/105720.lean#L35
 added: 2026-10-18

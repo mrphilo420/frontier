@@ -3,7 +3,9 @@ id: oeisa108569.conjecture
 title: Numbers $n$ such that $\phi(n) = \phi(n + \phi(n))$
 field: mathematics
 tier: proof
-statement: "Conjecture: Except for the first term all terms are even."
+statement: |-
+  Farideh Firoozbakht conjectured that all terms of A108569 except the first one ($a_0 = 1$) are
+  even. This is false: $5095354107$ is an odd term (see `A_5095354107`).
 ams:
   - 11
 tags:
@@ -14,15 +16,25 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/OEIS/108569.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/108569.lean#L85
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/108569.lean#L132
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: disproved
+  summary: "Disproved: Firoozbakht's conjecture that every term of A108569 past a(0)=1 is even is false — 5095354107 is an odd term."
+  note: |-
+    Farideh Firoozbakht conjectured that all terms of A108569 except the first one ($a_0 = 1$) are
+    even. This is false: $5095354107$ is an odd term (see `A_5095354107`).
+  references: []
+  detected:
+    commit: 2ece089890530525e884784c41edb16a08e065e4
+    date: 2026-12-01
 lean:
   module: FormalConjectures.OEIS.«108569»
   decl: OeisA108569.conjecture
-  statement: "theorem conjecture : ∀ n, 0 < n → Even (a n)"
+  statement: "theorem conjecture : ¬ ∀ n, 0 < n → Even (a n)"
   context:
     - open OeisA108569
     - open scoped Nat
@@ -36,5 +48,5 @@ lean:
         -/
         noncomputable def a (n : ℕ) : ℕ :=
           n.nth A
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/108569.lean#L40
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/108569.lean#L44
 added: 2026-10-18

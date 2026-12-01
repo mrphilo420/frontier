@@ -1,0 +1,48 @@
+schema: 1
+id: oeisa399995.five-and-nine-never-occur
+title: Weinstein's earlier-pair-counting sequence
+field: mathematics
+tier: proof
+statement: |-
+  "Conjecture: Many numbers, beginning with 5 and 9, never occur in this sequence (see A397471)."
+  — [A399995](https://oeis.org/A399995).
+
+  In particular, $a(n)\ne5$ and $a(n)\ne9$ for every $n\ge1$.
+ams:
+  - 5
+  - 11
+tags:
+  - oeis
+references:
+  - label: A399995
+    url: https://oeis.org/A399995
+  - label: A397471
+    url: https://oeis.org/A397471
+  - label: Official term table
+    url: https://oeis.org/A399995/b399995.txt
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 2ece089890530525e884784c41edb16a08e065e4
+  path: FormalConjectures/OEIS/399995.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/399995.lean#L121
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.OEIS.«399995»
+  decl: OeisA399995.five_and_nine_never_occur
+  statement: |-
+    theorem five_and_nine_never_occur :
+        (∀ n : ℕ, 1 ≤ n → a n ≠ 5) ∧ (∀ n : ℕ, 1 ≤ n → a n ≠ 9)
+  context:
+    - open OeisA399995
+  definitions:
+    - name: OeisA399995.a
+      kind: def
+      text: |-
+        /-- Weinstein's sequence with its official indexing and the extension $a(0)=0$. -/
+        def a : ℕ → ℕ
+          | 0 => 0
+          | n + 1 => (prefixValues n).getLastD 0
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/399995.lean#L51
+added: 2026-12-01

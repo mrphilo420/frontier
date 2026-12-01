@@ -25,9 +25,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/Wikipedia/AlspachConjecture.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/AlspachConjecture.lean#L183
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/AlspachConjecture.lean#L183
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -54,12 +54,12 @@ lean:
         /-- The exceptional Oberwolfach $2$-factor `C₄ + C₅` on nine vertices. -/
         def oberwolfachException9 : SimpleGraph (Fin 4 ⊕ Fin 5) :=
           cycleGraph 4 ⊕g cycleGraph 5
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/AlspachConjecture.lean#L166
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/AlspachConjecture.lean#L166
     - name: AlspachConjecture.oberwolfachException11
       kind: def
       text: |-
         /-- The exceptional Oberwolfach $2$-factor `C₃ + C₃ + C₅` on eleven vertices. -/
         def oberwolfachException11 : SimpleGraph ((Fin 3 ⊕ Fin 3) ⊕ Fin 5) :=
           (cycleGraph 3 ⊕g cycleGraph 3) ⊕g cycleGraph 5
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/AlspachConjecture.lean#L170
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/AlspachConjecture.lean#L170
 added: 2026-11-17

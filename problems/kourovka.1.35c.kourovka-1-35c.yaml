@@ -3,7 +3,15 @@ id: kourovka.1.35c.kourovka-1-35c
 title: Conjecture 1.35(c)
 field: mathematics
 tier: proof
-statement: Do there exist simple pro-orderable groups?
+statement: |-
+  Do there exist simple pro-orderable groups?
+
+  Yes. [Ba25, Corollary 4.22 and Remark 4.23] constructs a linearly ordered group in which any two
+  positive elements are conjugate. Such a group is simple and pro-orderable. [BGKM09, comment on
+  Problem 3.31] notes that it would answer the question. [Lu26] proves that the commutator subgroup
+  of Thompson's group $F$ is simple and pro-orderable. The linked Lean proof uses a third group: the
+  commutator subgroup of the group of compactly supported piecewise linear homeomorphisms of
+  $\mathbb{R}$ with finitely many breakpoints and all slopes in $2^{\mathbb{Z}}$.
 ams:
   - 20
 tags:
@@ -11,14 +19,45 @@ tags:
 references:
   - label: The Kourovka Notebook
     url: https://arxiv.org/abs/1401.0300v46
+  - label: arXiv:0906.2621
+    url: https://arxiv.org/abs/0906.2621
+  - label: arXiv:2509.09186
+    url: https://arxiv.org/abs/2509.09186
+  - label: doi:10.5281/zenodo.23419996
+    url: https://doi.org/10.5281/zenodo.23419996
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/Kourovka/1_35c.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Kourovka/1_35c.lean#L53
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Kourovka/1_35c.lean#L68
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: answered
+  summary: "Answered: yes — [Ba25] and [Lu26] exhibit linearly-ordered, pro-orderable simple groups (e.g. the commutator subgroup of Thompson's group F); the linked Lean proof uses the commutator subgroup of compactly-supported PL homeomorphisms of R with dyadic slopes."
+  note: |-
+    Yes. [Ba25, Corollary 4.22 and Remark 4.23] constructs a linearly ordered group in which any two
+    positive elements are conjugate. Such a group is simple and pro-orderable. [BGKM09, comment on
+    Problem 3.31] notes that it would answer the question. [Lu26] proves that the commutator subgroup
+    of Thompson's group $F$ is simple and pro-orderable. The linked Lean proof uses a third group: the
+    commutator subgroup of the group of compactly supported piecewise linear homeomorphisms of
+    $\mathbb{R}$ with finitely many breakpoints and all slopes in $2^{\mathbb{Z}}$.
+  references: []
+  citations:
+    - key: Ba25
+      text: V. Bagayoko, *Ordered groups of formal series, and a conjugacy problem*, arXiv:2509.09186 (2025)
+      url: https://arxiv.org/abs/2509.09186
+    - key: BGKM09
+      text: V. V. Bludov, A. M. W. Glass, V. M. Kopytov and N. Ya. Medvedev, *Unsolved problems in ordered and orderable groups*, arXiv:0906.2621 (2009)
+      url: https://arxiv.org/abs/0906.2621
+    - key: Lu26
+      text: M. Lupini, *Thompson's group F′ is an O\*-group*, doi:10.5281/zenodo.23419996 (2026)
+      url: https://doi.org/10.5281/zenodo.23419996
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000108
+  detected:
+    commit: 2ece089890530525e884784c41edb16a08e065e4
+    date: 2026-12-01
 lean:
   module: FormalConjectures.Kourovka.«1_35c»
   decl: Kourovka.«1.35c».kourovka_1_35c
@@ -42,5 +81,5 @@ lean:
             IsBiInvariant G r →
             ∃ s : G → G → Prop,
               IsLinearOrder G s ∧ IsBiInvariant G s ∧ ∀ x y, r x y → s x y
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Kourovka/1_35c.lean#L38
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Kourovka/1_35c.lean#L45
 added: 2026-10-18

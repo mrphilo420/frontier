@@ -1,6 +1,6 @@
 schema: 1
 id: oeisa189409.conjecture-2
-title: Primorial squared plus one (conjecture_2)
+title: Primorial squared plus one
 field: mathematics
 tier: proof
 statement: |-
@@ -16,9 +16,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/OEIS/189409.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/189409.lean#L66
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/189409.lean#L74
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -34,5 +34,5 @@ lean:
         /-- The sequence $a(n) = (p_n\#)^2 + 1$. -/
         noncomputable def a (n : ℕ) : ℕ :=
           (Nat.kthPrimorial n) ^ 2 + 1
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/189409.lean#L34
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/189409.lean#L34
 added: 2026-11-17

@@ -27,9 +27,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/ErdosProblems/1194.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1194.lean#L100
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1194.lean#L100
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -52,7 +52,7 @@ lean:
         (as `ZMod 0 = ℤ`). -/
         def IsPerfectDifferenceSetInt (A : Set ℕ) : Prop :=
           0 ∉ A ∧ IsPerfectDifferenceSet A 0
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1194.lean#L40
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1194.lean#L40
     - name: Erdos1194.HasLargeElement
       kind: def
       text: |-
@@ -60,9 +60,9 @@ lean:
         larger element of the representation of $n$ as a difference of two elements of `A`. -/
         def HasLargeElement (A : Set ℕ) (f : ℕ → ℝ) : Prop :=
           ∃ᶠ n in atTop, ∃ a, IsLargerElement A n a ∧ f n ≤ a
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1194.lean#L53
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1194.lean#L53
     - name: Erdos1194.erdos_1194.answer
       kind: def
       text: "def erdos_1194.answer : Set (ℕ → ℝ) := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/1194.lean#L88
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1194.lean#L88
 added: 2026-11-17

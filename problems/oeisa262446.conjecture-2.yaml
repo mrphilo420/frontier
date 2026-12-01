@@ -16,9 +16,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/OEIS/262446.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/262446.lean#L78
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/262446.lean#L78
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -40,12 +40,12 @@ lean:
           let target := b n
           ∑ k ∈ Finset.Ico 1 n,
             ((Finset.Ico (k + 1) n).filter (fun m => target = b k + b m)).card
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/262446.lean#L40
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/262446.lean#L40
     - name: OeisA262446.singletons
       kind: def
       text: |-
         /-- The set of exceptional integers $n > 3$ for which $a(n) = 1$. -/
         def singletons : Finset ℕ :=
           {4, 6, 11, 21, 54, 253, 325}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/262446.lean#L63
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/262446.lean#L63
 added: 2026-11-17

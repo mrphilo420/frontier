@@ -20,9 +20,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L83
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L83
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -48,7 +48,7 @@ lean:
         /-- Negative squarefree radicands $d < 0$ with $|D(d)| \le X$. -/
         noncomputable def imagQuadRadicandsUpTo (X : ℕ) : Finset ℤ :=
           (Finset.Icc (-(X : ℤ)) (-1)).filter (fun d => Squarefree d ∧ (quadFundDisc d).natAbs ≤ X)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L51
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L51
     - name: CohenLenstraHeuristics.HasQuadPSylowIso
       kind: def
       text: |-
@@ -59,7 +59,7 @@ lean:
             letI : Fact (Squarefree d) := ⟨hsf⟩
             letI : Fact (d ≠ 1) := ⟨hne⟩
             ∃ P : Sylow p (ClassGroup (𝓞 (QuadraticAlgebra ℚ d 0))), Nonempty (P ≃* G)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L60
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L60
     - name: CohenLenstraHeuristics.cohenLenstraWeight
       kind: def
       text: |-
@@ -69,5 +69,5 @@ lean:
         noncomputable def cohenLenstraWeight (p u : ℕ) (G : Type*) [CommGroup G] [Finite G] : ℝ :=
           (∏' k : ℕ, (1 - (p : ℝ) ^ (-((k + u + 1 : ℕ) : ℤ)))) /
             (((Nat.card G) ^ u * Nat.card (G ≃* G) : ℕ) : ℝ)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L68
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L68
 added: 2026-11-28

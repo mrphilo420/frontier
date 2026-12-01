@@ -18,9 +18,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/ErdosProblems/690.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/690.lean#L99
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/690.lean#L99
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
@@ -55,7 +55,7 @@ lean:
         $p_1<p_2<\cdots$ are the primes dividing $n$ then $p_k=p$. -/
         def kthPrimeFactorSet (k p : ℕ) : Set ℕ :=
           {n | 0 < n ∧ p ∈ n.primeFactors ∧ (n.primeFactors.filter (· < p)).card = k - 1}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/690.lean#L36
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/690.lean#L36
     - name: Erdos690.IsUnimodalOnPrimes
       kind: def
       text: |-
@@ -64,5 +64,5 @@ lean:
         def IsUnimodalOnPrimes (f : ℕ → ℝ) : Prop :=
           ∃ m, m.Prime ∧ (∀ p q, p.Prime → q.Prime → p ≤ q → q ≤ m → f p ≤ f q) ∧
             ∀ p q, p.Prime → q.Prime → m ≤ p → p ≤ q → f q ≤ f p
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/690.lean#L41
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/690.lean#L41
 added: 2026-10-18

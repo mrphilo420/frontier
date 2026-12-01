@@ -18,9 +18,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/ErdosProblems/308.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/308.lean#L114
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/308.lean#L114
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -41,11 +41,11 @@ lean:
         /-- The set of positive integers representable as a sum of distinct unit fractions with
         denominators from `{1, …, N}`. -/
         def representable (N : ℕ) : Set ℕ := {k | 0 < k ∧ IsRepresentable N k}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/308.lean#L42
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/308.lean#L42
     - name: Erdos308.m
       kind: def
       text: |-
         /-- `m N = ⌊∑_{n ≤ N} 1/n⌋`. -/
         def m (N : ℕ) : ℕ := ⌊harmonic N⌋₊
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/308.lean#L50
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/308.lean#L50
 added: 2026-10-18

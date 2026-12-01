@@ -19,9 +19,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/OEIS/60841.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/60841.lean#L77
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/60841.lean#L77
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
@@ -49,12 +49,12 @@ lean:
         $1/\operatorname{lcm}(i+1, j+1)$ over $\mathbb{Q}$. -/
         def lcmMatrix (n : ℕ) : Matrix (Fin n) (Fin n) ℚ :=
           Matrix.of fun i j : Fin n ↦ 1 / ((Nat.lcm (i.val + 1) (j.val + 1) : ℚ))
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/60841.lean#L37
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/60841.lean#L37
     - name: OeisA60841.integerDetN
       kind: def
       text: |-
         /-- The exceptional values of $n$ where $1/\det(M)$ is conjectured to be an integer. -/
         def integerDetN : Set ℕ :=
           Set.Icc 1 34 ∪ {36, 38}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/OEIS/60841.lean#L67
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/60841.lean#L67
 added: 2026-10-18

@@ -30,9 +30,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L209
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L209
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -58,9 +58,9 @@ lean:
           ∀ (R : Type u) [CommRing R] (A : Type v) [CommRing A] [HopfAlgebra R A]
             [Module.Finite R A] [Module.Projective R A],
             Module.rankAtStalk (R := R) A = (fun _ ↦ (n : ℕ)) → IsKilledBy R A m
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L66
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L66
     - name: FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.answer
       kind: def
       text: "def optimal_exponent.answer : ℕ+ → ℕ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L196
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L196
 added: 2026-10-18

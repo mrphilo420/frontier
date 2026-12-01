@@ -8,6 +8,8 @@ statement: |-
   $B\subseteq A\in\mathcal{F}$ then $B\in \mathcal{F}$). There exists some element $x$ such that
   whenever $\mathcal{F}'\subseteq \mathcal{F}$ is an intersecting subfamily we have
   $$\lvert \mathcal{F}'\rvert \leq \lvert \{ A\in \mathcal{F} : x\in A\}\rvert.$$
+
+  Chang, Liu and Liu proved this [CLL26].
 ams:
   - 5
 tags:
@@ -15,14 +17,29 @@ tags:
 references:
   - label: erdosproblems.com/701
     url: https://www.erdosproblems.com/701
+  - label: arXiv:2609.19123
+    url: https://arxiv.org/abs/2609.19123
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/ErdosProblems/701.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/ErdosProblems/701.lean#L39
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/701.lean#L45
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: proved
+  summary: Proved by Chang, Liu and Liu (arXiv:2609.19123); a Lean proof is linked.
+  note: Chang, Liu and Liu proved this [CLL26].
+  references: []
+  citations:
+    - key: CLL26
+      text: Chang, F., Liu, H. and Liu, M., *A proof of Chvátal's conjecture via a sharp correlation inequality*. arXiv:2609.19123 (2026)
+      url: https://arxiv.org/abs/2609.19123
+  formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-17-000004
+  detected:
+    commit: 2ece089890530525e884784c41edb16a08e065e4
+    date: 2026-12-01
 lean:
   module: FormalConjectures.ErdosProblems.«701»
   decl: Erdos701.erdos_701

@@ -23,9 +23,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L131
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L131
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -50,7 +50,7 @@ lean:
         /-- Let $S(a)$ be the set of primes such that $a$ is a primitive root modulo $p$. -/
         abbrev S (a : ℤ) : Set ℕ :=
           {p : ℕ | p.Prime ∧ orderOf (a : ZMod p) = (p-1 : ℕ)}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L69
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L69
     - name: ArtinPrimitiveRootsConjecture.ArtinConstant
       kind: def
       text: |-
@@ -60,5 +60,5 @@ lean:
         -/
         noncomputable def ArtinConstant : ℝ :=
           ∏' p : Nat.Primes, (1 - 1 / (p * (p - 1)) : ℝ)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L73
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L73
 added: 2026-10-18

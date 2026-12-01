@@ -20,9 +20,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+  commit: 2ece089890530525e884784c41edb16a08e065e4
   path: FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L128
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L128
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -54,7 +54,7 @@ lean:
                 {s : ℂ | s.re = 1 / 2 ∧ s.im ∈ Set.Ioc 0 T ∧
                   2 * Real.pi * α / Real.log T ≤ s.im - γ₂ ∧
                   s.im - γ₂ ≤ 2 * Real.pi * β / Real.log T}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L51
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L51
     - name: MontgomeryPairCorrelationConjecture.guePairKernel
       kind: def
       text: |-
@@ -62,5 +62,5 @@ lean:
         continuously extended by `0` at $u = 0$. -/
         noncomputable def guePairKernel (u : ℝ) : ℝ :=
           1 - Real.sinc (Real.pi * u) ^ 2
-      url: https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L62
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L62
 added: 2026-11-28

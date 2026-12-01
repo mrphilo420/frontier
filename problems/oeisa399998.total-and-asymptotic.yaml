@@ -1,0 +1,46 @@
+schema: 1
+id: oeisa399998.total-and-asymptotic
+title: Cestnik's nested recurrence
+field: mathematics
+tier: proof
+statement: |-
+  "a(n) ~ 2^(1/4)*n^(1/2) (conjectured)."
+  — [A399998](https://oeis.org/A399998).
+
+  The recurrence is defined for every $n\ge0$, with $a(n)\sim2^{1/4}\sqrt n$.
+ams:
+  - 11
+  - 40
+tags:
+  - oeis
+references:
+  - label: A399998
+    url: https://oeis.org/A399998
+  - label: Official term table
+    url: https://oeis.org/A399998/b399998.txt
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 2ece089890530525e884784c41edb16a08e065e4
+  path: FormalConjectures/OEIS/399998.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/399998.lean#L147
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.OEIS.«399998»
+  decl: OeisA399998.total_and_asymptotic
+  statement: |-
+    theorem total_and_asymptotic :
+        ∃ f : ℕ → ℕ, (∀ n, a n = some (f n)) ∧
+          Asymptotics.IsEquivalent Filter.atTop (fun n => (f n : ℝ))
+            (fun n => (2 : ℝ) ^ (1 / 4 : ℝ) * Real.sqrt n)
+  context:
+    - open OeisA399998
+  definitions:
+    - name: OeisA399998.a
+      kind: def
+      text: |-
+        /-- The official zero-based term, provided every transition through this index succeeds. -/
+        def a (n : ℕ) : Option ℕ := (prefixValues n).bind List.getLast?
+      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/399998.lean#L57
+added: 2026-12-01
