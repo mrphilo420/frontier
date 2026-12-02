@@ -18,9 +18,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/ErdosProblems/40.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/40.lean#L52
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/40.lean#L52
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -46,9 +46,9 @@ lean:
           ∀ A : Set ℕ,
             (fun N : ℕ ↦ √N / g N) =O[atTop] (fun N ↦ ((A ∩ .Icc 1 N).ncard : ℝ)) →
             limsup (fun N ↦ (sumRep A N : ℕ∞)) atTop = ⊤
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/40.lean#L34
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/40.lean#L34
     - name: Erdos40.erdos_40.answer
       kind: def
       text: "def erdos_40.answer : Set (ℕ → ℝ) := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/40.lean#L44
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/40.lean#L44
 added: 2026-10-18

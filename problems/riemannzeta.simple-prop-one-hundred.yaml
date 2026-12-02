@@ -15,14 +15,18 @@ references:
     url: https://github.com/anthropics/zeta-23-lean
   - label: arXiv:1302.5018
     url: https://arxiv.org/abs/1302.5018
+  - label: dyadic lower bound for distinct critical-line zeros
+    url: https://github.com/josusanmartin/riemann/blob/d4d280813d0b4f2a8fbb89229755b24f1dfee63e/submissions/knausgard-rh-reflected-kernel-8542/submission.json
+  - label: compact RH kernel replay
+    url: https://github.com/josusanmartin/riemann/releases/tag/compact-rh-854225-v1
   - label: Wikipedia
     url: https://en.wikipedia.org/wiki/Riemann_hypothesis#Zeros_on_the_critical_line
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Paper/RiemannZetaZeros.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/RiemannZetaZeros.lean#L132
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/RiemannZetaZeros.lean#L137
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -43,7 +47,7 @@ lean:
         multiplicity. -/
         noncomputable def N (f : ℂ → ℂ) (T₁ T₂ : ℝ) : ℕ :=
           Complex.zeroCountOn f (nontrivialZeros f T₁ T₂)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/RiemannZetaZeros.lean#L55
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/RiemannZetaZeros.lean#L57
     - name: ZetaZeros.Ns
       kind: def
       text: |-
@@ -51,5 +55,5 @@ lean:
         `(T₁, T₂]`. -/
         noncomputable def Ns (f : ℂ → ℂ) (T₁ T₂ : ℝ) : ℕ :=
           {s ∈ nontrivialZeros f T₁ T₂ | s.re = 1 / 2 ∧ analyticOrderAt f s = 1}.ncard
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/RiemannZetaZeros.lean#L64
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/RiemannZetaZeros.lean#L66
 added: 2026-10-18

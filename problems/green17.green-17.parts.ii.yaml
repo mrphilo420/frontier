@@ -26,9 +26,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/GreensOpenProblems/17.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/GreensOpenProblems/17.lean#L115
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/GreensOpenProblems/17.lean#L115
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -54,5 +54,5 @@ lean:
         -/
         noncomputable def numRestrictedAPs {n : ℕ} (A : Finset (𝔽₃ n)) : ℕ :=
           Nat.card {p : 𝔽₃ n × 𝔽₃ n // IsRestrictedAP A p.1 p.2}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/GreensOpenProblems/17.lean#L53
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/GreensOpenProblems/17.lean#L53
 added: 2026-11-17

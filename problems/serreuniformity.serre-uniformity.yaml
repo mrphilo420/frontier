@@ -16,9 +16,9 @@ references: []
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Paper/SerreUniformity.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/SerreUniformity.lean#L68
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/SerreUniformity.lean#L68
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -40,7 +40,7 @@ lean:
         def cmJInvariants : Finset ℚ :=
           {0, 1728, -3375, 8000, -32768, 54000, 287496, -884736,
             -12288000, 16581375, -884736000, -147197952000, -262537412640768000}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/SerreUniformity.lean#L45
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/SerreUniformity.lean#L45
     - name: SerreUniformity.HasFullTorsionAction
       kind: def
       text: |-
@@ -52,5 +52,5 @@ lean:
           let T := AddSubgroup.torsionBy (E.baseChange (AlgebraicClosure ℚ)).toAffine.Point (p : ℤ)
           ∀ f : T ≃+ T, ∃ σ : AlgebraicClosure ℚ ≃ₐ[ℚ] AlgebraicClosure ℚ,
             ∀ P : T, WeierstrassCurve.Affine.Point.map (W' := E) σ.toAlgHom P.val = (f P).val
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/SerreUniformity.lean#L53
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/SerreUniformity.lean#L53
 added: 2026-10-18

@@ -17,9 +17,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/ErdosProblems/385.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/385.lean#L70
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/385.lean#L70
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -40,5 +40,5 @@ lean:
         /-- Let $F(n) := \max\{m + p(m) \mid m < n \textrm{ composite}\}$ where $p(m)$ is the least
         prime divisor of $m$. -/
         noncomputable def F (n : ℕ) : ℕ := sSup {m + m.minFac | (m < n) (_ : m.Composite)}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/385.lean#L32
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/385.lean#L32
 added: 2026-10-18

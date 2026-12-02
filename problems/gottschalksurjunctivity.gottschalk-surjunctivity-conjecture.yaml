@@ -22,9 +22,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Wikipedia/SurjunctiveGroup.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/SurjunctiveGroup.lean#L98
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/SurjunctiveGroup.lean#L98
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
@@ -71,5 +71,5 @@ lean:
             IsShiftEquivariant G τ →
             Function.Injective τ →
             Function.Surjective τ
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/SurjunctiveGroup.lean#L75
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/SurjunctiveGroup.lean#L75
 added: 2026-10-18

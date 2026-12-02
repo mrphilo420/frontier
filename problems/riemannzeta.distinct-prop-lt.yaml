@@ -1,15 +1,13 @@
 schema: 1
 id: riemannzeta.distinct-prop-lt
-title: Simple zeros of the Riemann zeta function on the critical line (riemannZeta.distinct_prop_lt)
+title: Simple zeros of the Riemann zeta function on the critical line (distinct_prop_lt)
 field: mathematics
 tier: proof
 statement: |-
-  Is the proportion of distinct zeros of `ζ` unconditionally larger than the Montgomery–Taylor
-  bound `(3 - c_MT⁻¹) / 2 = 0.8362…`?
-
-  Assuming the Riemann Hypothesis, Bui and Heath-Brown [BH13] proved that the proportion of distinct
-  zeros is at least `0.84665`. They count the zeros with `0 < γ < T`, and the statement here counts
-  those with `T < γ ≤ 2T`.
+  The proportion of distinct zeros of `ζ` in `(T, 2T]` exceeds the Montgomery–Taylor bound
+  `(3 - c_MT⁻¹) / 2 = 0.8362…`. The witness `c = 17/20` follows from Knausgård's dyadic
+  `0.854225 - o(1)` estimate [Kn26] for distinct critical-line zeros counted against all zeros
+  with multiplicity. Bui and Heath-Brown [BH13] give a cumulative bound of `0.84665` under RH.
 ams:
   - 11
 tags:
@@ -21,16 +19,40 @@ references:
     url: https://github.com/anthropics/zeta-23-lean
   - label: arXiv:1302.5018
     url: https://arxiv.org/abs/1302.5018
+  - label: dyadic lower bound for distinct critical-line zeros
+    url: https://github.com/josusanmartin/riemann/blob/d4d280813d0b4f2a8fbb89229755b24f1dfee63e/submissions/knausgard-rh-reflected-kernel-8542/submission.json
+  - label: compact RH kernel replay
+    url: https://github.com/josusanmartin/riemann/releases/tag/compact-rh-854225-v1
   - label: Wikipedia
     url: https://en.wikipedia.org/wiki/Riemann_hypothesis#Zeros_on_the_critical_line
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Paper/RiemannZetaZeros.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/RiemannZetaZeros.lean#L143
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/RiemannZetaZeros.lean#L147
   licence: Apache-2.0
-upstream_status: open
+upstream_status: solved
+upstream_resolution:
+  outcome: proved
+  summary: "Proved: the proportion of distinct zeros of ζ in (T,2T] exceeds the Montgomery–Taylor bound 0.8362…, via Knausgård's dyadic lower bound of 0.854225−o(1); a Lean proof is linked."
+  note: |-
+    The proportion of distinct zeros of `ζ` in `(T, 2T]` exceeds the Montgomery–Taylor bound
+    `(3 - c_MT⁻¹) / 2 = 0.8362…`. The witness `c = 17/20` follows from Knausgård's dyadic
+    `0.854225 - o(1)` estimate [Kn26] for distinct critical-line zeros counted against all zeros
+    with multiplicity. Bui and Heath-Brown [BH13] give a cumulative bound of `0.84665` under RH.
+  references: []
+  citations:
+    - key: Kn26
+      text: K. M. Knausgård, dyadic lower bound for distinct critical-line zeros, with the compact RH kernel replay
+      url: https://github.com/josusanmartin/riemann/blob/d4d280813d0b4f2a8fbb89229755b24f1dfee63e/submissions/knausgard-rh-reflected-kernel-8542/submission.json
+    - key: BH13
+      text: Bui, H. M. and Heath-Brown, D. R., *On simple zeros of the Riemann zeta-function*, 2013. arXiv:1302.5018
+      url: https://arxiv.org/abs/1302.5018
+  formal_proof: https://github.com/DomTheDeveloper/formal-conjectures/blob/f951bc57ee15d1a0c3f970a4bdd64a76e3c9d8f9/Proofs/DistinctZeros/Result.lean#L14-L21
+  detected:
+    commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+    date: 2026-12-02
 lean:
   module: FormalConjectures.Paper.RiemannZetaZeros
   decl: riemannZeta.distinct_prop_lt
@@ -50,19 +72,19 @@ lean:
         multiplicity. -/
         noncomputable def N (f : ℂ → ℂ) (T₁ T₂ : ℝ) : ℕ :=
           Complex.zeroCountOn f (nontrivialZeros f T₁ T₂)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/RiemannZetaZeros.lean#L55
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/RiemannZetaZeros.lean#L57
     - name: ZetaZeros.Nd
       kind: def
       text: |-
         /-- `N_d(T₁, T₂)`: the number of distinct nontrivial zeros of `f` with imaginary part in
         `(T₁, T₂]`. -/
         noncomputable def Nd (f : ℂ → ℂ) (T₁ T₂ : ℝ) : ℕ := (nontrivialZeros f T₁ T₂).ncard
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/RiemannZetaZeros.lean#L60
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/RiemannZetaZeros.lean#L62
     - name: ZetaZeros.montgomeryTaylorConst
       kind: def
       text: |-
         /-- The Montgomery–Taylor constant `c_MT = √2 tan(1/√2) / (1 + tan(1/√2)/√2)`, so that
         `c_MT⁻¹ = 1/2 + cot(1/√2)/√2 = 1.3274…`. -/
         noncomputable def montgomeryTaylorConst : ℝ := √2 * (1 / √2).tan / (1 + (1 / √2).tan / √2)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/RiemannZetaZeros.lean#L69
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/RiemannZetaZeros.lean#L71
 added: 2026-10-18

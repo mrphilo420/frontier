@@ -20,9 +20,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/ErdosProblems/217.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/217.lean#L40
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/217.lean#L40
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -40,5 +40,5 @@ lean:
     - name: Erdos217.erdos_217.answer
       kind: def
       text: "def erdos_217.answer : Set ℕ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/217.lean#L33
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/217.lean#L33
 added: 2026-11-17

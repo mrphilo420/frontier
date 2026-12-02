@@ -17,9 +17,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/OEIS/53067.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/53067.lean#L78
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/53067.lean#L78
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -47,9 +47,9 @@ lean:
             let end_num : ℕ := triangular n
             let numbers_to_concat : List ℕ := List.Ico start_num (end_num + 1)
             numbers_to_concat.foldl concatenateNats 0
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/53067.lean#L41
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/53067.lean#L41
     - name: OeisA53067.conjecture.answer
       kind: def
       text: "def conjecture.answer : Option ℕ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/53067.lean#L70
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/53067.lean#L70
 added: 2026-10-18

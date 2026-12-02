@@ -27,9 +27,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/ErdosProblems/983.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/983.lean#L105
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/983.lean#L105
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -59,9 +59,9 @@ lean:
         noncomputable def f (k n : ℕ) : ℕ :=
           sInf {r : ℕ | ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 n → A.card = k →
             ∃ S : Finset ℕ, S.card = r ∧ (∀ p ∈ S, p.Prime) ∧ r < numSmooth A S}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/983.lean#L43
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/983.lean#L43
     - name: Erdos983.erdos_983.parts.ii.answer
       kind: def
       text: "def erdos_983.parts.ii.answer : ℕ → ℕ → ℝ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/983.lean#L92
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/983.lean#L92
 added: 2026-11-17

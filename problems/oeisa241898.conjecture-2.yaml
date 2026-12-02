@@ -30,14 +30,14 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/OEIS/241898.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/241898.lean#L133
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/241898.lean#L133
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: answered
-  summary: "Answered: yes — Chae, Ji, Kim, Kim, Oh and Yoon (arXiv:2504.03467) prove M(7) = 4, i.e. every positive integer is a sum of at most four squares of nonnegative integers other than 7."
+  summary: "Yes, M(7)=4: every positive integer is a sum of at most four squares of nonnegative integers other than 7 (Chae, Ji, Kim, Kim, Oh and Yoon, arXiv:2504.03467)."
   note: |-
     Answered affirmatively by W. Chae, Y.-S. Ji, K. Kim, K. Kim, B.-K. Oh and J. Yoon,
     *Sums of squares of integers except for a fixed one*,
@@ -48,8 +48,8 @@ upstream_resolution:
     - label: arXiv:2504.03467
       url: https://arxiv.org/abs/2504.03467
   detected:
-    commit: 2ece089890530525e884784c41edb16a08e065e4
-    date: 2026-12-01
+    commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+    date: 2026-12-02
 lean:
   module: FormalConjectures.OEIS.«241898»
   decl: OeisA241898.conjecture_2
@@ -68,5 +68,5 @@ lean:
         of at most four nondecreasing squares. -/
         def a (n : ℕ) : ℕ :=
           ((Icc 1 n).filter (fun k => isValidBase n k)).max.getD 0
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/241898.lean#L45
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/241898.lean#L45
 added: 2026-11-17

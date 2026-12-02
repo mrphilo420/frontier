@@ -1,0 +1,52 @@
+schema: 1
+id: erdos1218.erdos-1218
+title: Erdős Problem 1218
+field: mathematics
+tier: proof
+statement: |-
+  Assume the Generalised Continuum Hypothesis and let $\beta=\omega_{\omega+1}$. Is it true that
+  $$\aleph_{\beta+1} \not\to (\aleph_\beta,4,\ldots,4)^3$$
+  (where there are countably infinitely many copies of $4$)?
+
+  A problem of Erdős, Hajnal, and Rado. In [ErHa71] Erdős and Hajnal describe this as the only
+  problem of this type (concerning generalisations of Ramsey's theorem for cardinal numbers), not
+  involving strongly inaccessible cardinals, that remains unsolved assuming GCH. The corrected
+  statement agrees with the least instance of the conjecture in [EHR65, p. 131]. Problem 1 in
+  Komjáth's update [Ko25b] instead prints the first target as $\aleph_{\beta+1}$; that weaker
+  negative relation, also present in the earlier wording of the problem page, is treated below.
+ams:
+  - 3
+  - 5
+tags:
+  - erdos-problems
+references:
+  - label: erdosproblems.com/1218
+    url: https://www.erdosproblems.com/1218
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+  path: FormalConjectures/ErdosProblems/1218.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/1218.lean#L93
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.ErdosProblems.«1218»
+  decl: Erdos1218.erdos_1218
+  statement: |-
+    theorem erdos_1218 :
+        GCH → ¬ cardinalPartitionRel (ℵ_ (ω_ (ω + 1) + 1)) 3 ω (targets (ℵ_ (ω_ (ω + 1))) 4)
+  context:
+    - open Erdos1218
+    - open Cardinal Ordinal Combinatorics
+  definitions:
+    - name: Erdos1218.targets
+      kind: def
+      text: |-
+        /-- Targets for a partition relation with $\aleph_0$ colours: colour $0$ has target $\kappa_0$,
+        and every other colour has target $\kappa$. This is the notation $(\kappa_0,\kappa,\kappa,\ldots)$
+        with countably many copies of $\kappa$. -/
+        noncomputable def targets (κ₀ κ : Cardinal.{0}) : (ω : Ordinal.{0}).ToType → Cardinal.{0} :=
+          fun i ↦ if typein (α := (ω : Ordinal.{0}).ToType) (· < ·) i = 0 then κ₀ else κ
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/1218.lean#L38
+added: 2026-12-02

@@ -1,0 +1,69 @@
+schema: 1
+id: mathoverflow210811.mathoverflow-210811
+title: Mathoverflow 210811 (mathoverflow_210811)
+field: mathematics
+tier: proof
+statement: |-
+  Is it true that there exists $\varepsilon > 0$ such that any minimally $\varepsilon$-tough
+  graph has a vertex of degree $1$?
+
+  The toughness of a finite non-complete graph is rational, so we ask for a rational
+  $\varepsilon$: for irrational $\varepsilon$ there are no minimally $\varepsilon$-tough graphs.
+  For every positive rational $t$ there are minimally $t$-tough graphs [KSV18].
+
+  Every non-complete $t$-tough graph has minimum degree at least $\lceil 2t \rceil$, and Katona
+  and Varga [KaVa18] conjectured that every minimally $t$-tough graph has a vertex of degree
+  $\lceil 2t \rceil$, which is $1$ for $0 < t \leq 1/2$. This generalised Kriesell conjecture
+  is false for some $t$ slightly larger than $1$ [ZhSu24], see
+  `Mathoverflow210811.generalized_kriesell_conjecture_false`.
+ams:
+  - 5
+tags:
+  - mathoverflow
+references:
+  - label: mathoverflow/210811
+    url: https://mathoverflow.net/questions/210811
+  - label: "*Daniel Soltész*"
+    url: https://mathoverflow.net/users/38267/daniel-solt%c3%a9sz
+  - label: arXiv:1604.02746
+    url: https://arxiv.org/abs/1604.02746
+  - label: arXiv:1802.00055
+    url: https://arxiv.org/abs/1802.00055
+  - label: arXiv:2505.08131
+    url: https://arxiv.org/abs/2505.08131
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+  path: FormalConjectures/Mathoverflow/210811.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Mathoverflow/210811.lean#L124
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.Mathoverflow.«210811»
+  decl: Mathoverflow210811.mathoverflow_210811
+  statement: |-
+    theorem mathoverflow_210811 :
+        ∃ ε : ℚ, 0 < ε ∧ ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj],
+          IsMinimallyTough G ε → ∃ v, G.degree v = 1
+  context:
+    - open Mathoverflow210811
+    - open SimpleGraph
+    - "variable {V : Type*}"
+  definitions:
+    - name: Mathoverflow210811.IsMinimallyTough
+      kind: def
+      text: |-
+        /-- A graph $G$ is minimally $t$-tough if the toughness of $G$ is $t$ and the deletion of any
+        edge from $G$ decreases the toughness [KSV18]. For a finite graph the toughness of $G - e$ is
+        attained by some set of vertices, so it is less than $t$ exactly when $G - e$ is not
+        $t$-tough.
+
+        The question on Mathoverflow only asks that $G$ is $t$-tough and that no $G - e$ is $t$-tough.
+        Under that reading the one-vertex graph is minimally $t$-tough for every $t$ and has no vertex
+        of degree $1$. We use the definition from the paper [KSV18] of the author of the question,
+        which excludes complete graphs. -/
+        def IsMinimallyTough (G : SimpleGraph V) (t : ℝ) : Prop :=
+          HasToughness G t ∧ ∀ e ∈ G.edgeSet, ¬ IsTough (G.deleteEdges {e}) t
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Mathoverflow/210811.lean#L64
+added: 2026-12-02

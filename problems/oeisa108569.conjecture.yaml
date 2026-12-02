@@ -16,21 +16,21 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/OEIS/108569.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/108569.lean#L132
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/108569.lean#L132
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: disproved
-  summary: "Disproved: Firoozbakht's conjecture that every term of A108569 past a(0)=1 is even is false — 5095354107 is an odd term."
+  summary: "Disproved (Firoozbakht's conjecture that all terms but a(0) are even): 5095354107 is an odd term."
   note: |-
     Farideh Firoozbakht conjectured that all terms of A108569 except the first one ($a_0 = 1$) are
     even. This is false: $5095354107$ is an odd term (see `A_5095354107`).
   references: []
   detected:
-    commit: 2ece089890530525e884784c41edb16a08e065e4
-    date: 2026-12-01
+    commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+    date: 2026-12-02
 lean:
   module: FormalConjectures.OEIS.«108569»
   decl: OeisA108569.conjecture
@@ -48,5 +48,5 @@ lean:
         -/
         noncomputable def a (n : ℕ) : ℕ :=
           n.nth A
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/108569.lean#L44
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/108569.lean#L44
 added: 2026-10-18

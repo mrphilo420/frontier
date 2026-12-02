@@ -19,9 +19,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean#L58
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean#L58
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -42,5 +42,5 @@ lean:
         @[optimization_constant "40a"]
         noncomputable def lehmerConstant : ℝ :=
           sInf {m | ∃ f : ℤ[X], 1 < mahlerMeasureZ f ∧ mahlerMeasureZ f = m}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean#L44
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean#L44
 added: 2026-10-18

@@ -21,14 +21,14 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/OEIS/212496.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/212496.lean#L85
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/212496.lean#L85
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: disproved
-  summary: "Disproved: the smallest n ≥ 325 with a(n) ≤ √n is n = 702469704523413, where a(n) = 26504145 (Mossinghoff–Trudgian 2021, arXiv:2007.14537, Theorem 1.2(a))."
+  summary: "Disproved: the smallest n≥325 with a(n)≤√n is n=702469704523413, where a(n)=26504145 [Mossinghoff–Trudgian 2021]."
   note: |-
     This is false. The smallest $n \geq 325$ with $a(n) \leq \sqrt{n}$ is $n = 702469704523413$, where
     $a(n) = 26504145$ [MoTr21, Theorem 1.2(a)].
@@ -38,8 +38,8 @@ upstream_resolution:
       text: Mossinghoff, M. J. and Trudgian, T. S., *Oscillations in weighted arithmetic sums*. Int. J. Number Theory 17 (2021), 1697-1716. arXiv:2007.14537
       url: https://arxiv.org/abs/2007.14537
   detected:
-    commit: 2ece089890530525e884784c41edb16a08e065e4
-    date: 2026-12-01
+    commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+    date: 2026-12-02
 lean:
   module: FormalConjectures.OEIS.«212496»
   decl: OeisA212496.conjecture_2
@@ -54,5 +54,5 @@ lean:
         /-- $a(n) = \sum_{k=1}^n (-1)^{k - \Omega(k)}$. -/
         def a (n : ℕ) : ℤ :=
           ∑ k ∈ Finset.Icc 1 n, if (k + Ω k) % 2 = 0 then 1 else -1
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/212496.lean#L38
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/212496.lean#L38
 added: 2026-11-17

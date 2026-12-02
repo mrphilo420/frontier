@@ -19,9 +19,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/OEIS/262403.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/262403.lean#L102
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/262403.lean#L102
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -42,5 +42,5 @@ lean:
         /-- The number of primes not exceeding the $x$-th triangular number $\frac{x(x+1)}{2}$. -/
         def primeCountTriangular (x : ℕ) : ℕ :=
           Nat.primeCounting (Nat.triangular x)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/262403.lean#L37
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/262403.lean#L37
 added: 2026-11-17

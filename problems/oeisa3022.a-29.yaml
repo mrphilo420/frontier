@@ -1,0 +1,51 @@
+schema: 1
+id: oeisa3022.a-29
+title: Optimal Golomb rulers (OEIS A003022)
+field: mathematics
+tier: proof
+statement: |-
+  OEIS A003022: “Length of shortest (or optimal) Golomb ruler with n marks.”
+
+  What is the exact length of an optimal Golomb ruler with $29$ marks? The OEIS table currently
+  records exact values through $28$ marks.
+ams:
+  - 5
+  - 11
+tags:
+  - oeis
+  - answer-required
+references:
+  - label: OEIS A003022
+    url: https://oeis.org/A003022
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+  path: FormalConjectures/OEIS/3022.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/3022.lean#L178
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.OEIS.«3022»
+  decl: OeisA3022.a_29
+  statement: "theorem a_29 : a 29 = a_29.answer"
+  context:
+    - open OeisA3022
+  definitions:
+    - name: OeisA3022.a
+      kind: def
+      text: |-
+        /--
+        The smallest length of a Golomb ruler with $n$ marks, extended by $a(0)=a(1)=0$.
+
+        The condition under the infimum says that the interval $\{0,\ldots,L\}$ contains a Sidon subset
+        with at least $n$ elements.
+        -/
+        noncomputable def a (n : ℕ) : ℕ :=
+          sInf {L : ℕ | n ≤ Finset.maxSidonSubsetCard (Finset.Icc 0 L)}
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/3022.lean#L41
+    - name: OeisA3022.a_29.answer
+      kind: def
+      text: "def a_29.answer : ℕ := sorry"
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/3022.lean#L169
+added: 2026-12-02

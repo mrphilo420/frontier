@@ -21,9 +21,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Wikipedia/SnakeInTheBox.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/SnakeInTheBox.lean#L145
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/SnakeInTheBox.lean#L145
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -42,9 +42,9 @@ lean:
         The length of the longest snake for the `Hypercube n` graph.
         -/
         noncomputable def LongestSnakeInTheBox (n : ℕ) : ℕ := LongestSnakeInGraph <| Hypercube n
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/SnakeInTheBox.lean#L59
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/SnakeInTheBox.lean#L59
     - name: SnakeInBox.snake_dim_nine.answer
       kind: def
       text: "def snake_dim_nine.answer : ℕ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/SnakeInTheBox.lean#L138
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/SnakeInTheBox.lean#L138
 added: 2026-10-18

@@ -18,9 +18,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Wikipedia/LinearArboricityConjecture.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/LinearArboricityConjecture.lean#L77
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/LinearArboricityConjecture.lean#L77
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -41,5 +41,5 @@ lean:
         of `G` can be partitioned. -/
         noncomputable def linearArboricity (G : SimpleGraph V) : ℕ :=
           sInf {k | HasLinearForestDecomposition G k}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/LinearArboricityConjecture.lean#L51
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/LinearArboricityConjecture.lean#L51
 added: 2026-11-17

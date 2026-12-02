@@ -22,9 +22,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean#L99
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean#L99
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -44,5 +44,5 @@ lean:
         def digitProduct : ℕ → ℕ
           | 0 => 0
           | n + 1 => (Nat.digits 10 (n + 1)).prod
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean#L38
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean#L38
 added: 2026-11-28

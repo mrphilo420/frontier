@@ -32,14 +32,14 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/ErdosProblems/670.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/670.lean#L64
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/670.lean#L64
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: disproved
-  summary: "Disproved for d ≥ 29: Tripodo (2026) gives infinitely many n-point sets in R^29 with separated distances and diameter < (499/500)n², refuting the claim for every d ≥ 29 via isometric embedding; 2 ≤ d ≤ 28 remains open. A Lean proof is linked."
+  summary: "Disproved for d≥29 (Tripodo 2026): sets of separated-distance points in ℝ^29 can have diameter below (1+o(1))n² for infinitely many n; 2≤d≤28 remains open. A Lean proof is linked."
   note: |-
     Let $A\subseteq \mathbb{R}^d$ be a set of $n$ points such that all pairwise distances differ by
     at least $1$. Is the diameter of $A$ at least $(1+o(1))n^2$?
@@ -62,8 +62,8 @@ upstream_resolution:
       url: https://hexagonmath.org/2610.00254v2
   formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-11-000002
   detected:
-    commit: 2ece089890530525e884784c41edb16a08e065e4
-    date: 2026-12-01
+    commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+    date: 2026-12-02
 lean:
   module: FormalConjectures.ErdosProblems.«670»
   decl: Erdos670.erdos_670
@@ -85,5 +85,5 @@ lean:
         def HasSeparatedDistances {X : Type*} [MetricSpace X] (A : Finset X) : Prop :=
           ∀ a ∈ A, ∀ b ∈ A, ∀ c ∈ A, ∀ e ∈ A, a ≠ b → c ≠ e → s(a, b) ≠ s(c, e) →
             1 ≤ |dist a b - dist c e|
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/670.lean#L39
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/670.lean#L39
 added: 2026-10-18

@@ -1,6 +1,6 @@
 schema: 1
 id: complexitytheory.p-eq-bpp
-title: Conjectures in Complexity Theory (P_eq_BPP)
+title: Relations between complexity classes (P_eq_BPP)
 field: mathematics
 tier: proof
 statement: |-
@@ -10,22 +10,24 @@ statement: |-
 ams:
   - 68
 tags:
-  - millennium
+  - wikipedia
 references:
-  - label: Wikipedia
-    url: https://en.wikipedia.org/wiki/P_versus_NP_problem
-  - label: The Clay Institute
-    url: https://www.claymath.org/millennium/p-vs-np/
+  - label: Wikipedia, P (complexity)
+    url: https://en.wikipedia.org/wiki/P_(complexity)
+  - label: Wikipedia, co-NP
+    url: https://en.wikipedia.org/wiki/Co-NP
+  - label: Wikipedia, BPP (complexity)
+    url: https://en.wikipedia.org/wiki/BPP_(complexity)
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
-  path: FormalConjectures/Millennium/PvsNP.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Millennium/PvsNP.lean#L61
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+  path: FormalConjectures/Wikipedia/ComplexityClasses.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/ComplexityClasses.lean#L51
   licence: Apache-2.0
 upstream_status: open
 lean:
-  module: FormalConjectures.Millennium.PvsNP
+  module: FormalConjectures.Wikipedia.ComplexityClasses
   decl: ComplexityTheory.P_eq_BPP
   statement: "theorem P_eq_BPP : P = BPP"
   context:

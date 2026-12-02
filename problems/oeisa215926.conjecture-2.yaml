@@ -20,9 +20,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/OEIS/215926.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/215926.lean#L77
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/215926.lean#L77
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -40,12 +40,12 @@ lean:
         /-- Smallest deficient number $k$ such that $k \cdot n$ is non-deficient (perfect or abundant). -/
         noncomputable def a (n : ℕ) : ℕ :=
           sInf {k : ℕ | k.Deficient ∧ ((k * n).Perfect ∨ (k * n).Abundant)}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/215926.lean#L34
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/215926.lean#L34
     - name: OeisA215926.nextPrimeTwoPow
       kind: def
       text: |-
         /-- The smallest prime strictly greater than $2^m$ ([A014210](https://oeis.org/A014210)). -/
         noncomputable def nextPrimeTwoPow (m : ℕ) : ℕ :=
           sInf {p : ℕ | 2 ^ m < p ∧ p.Prime}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/215926.lean#L58
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/215926.lean#L58
 added: 2026-11-17

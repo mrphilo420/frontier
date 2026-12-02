@@ -24,9 +24,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L137
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L137
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -45,7 +45,7 @@ lean:
         /-- `L` is **complete** for the class `C` under polynomial-time many-one reductions. -/
         def IsCompleteFor (C : DecisionComplexityClass) (L : DecisionProblem) : Prop :=
           L ∈ C ∧ ∀ L' ∈ C, ManyOneReducible L' L
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L55
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L55
     - name: PudlakFiniteDomain.IsPOptimalProofSystem
       kind: def
       text: |-
@@ -53,5 +53,5 @@ lean:
         system for `L`. -/
         def IsPOptimalProofSystem (L : DecisionProblem) (P : List Bool → List Bool) : Prop :=
           IsProofSystem L P ∧ ∀ Q, IsProofSystem L Q → PSimulates P Q
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L78
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L78
 added: 2026-11-17

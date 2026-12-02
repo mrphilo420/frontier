@@ -17,9 +17,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Wikipedia/RudinsConjecture.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/RudinsConjecture.lean#L119
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/RudinsConjecture.lean#L119
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -38,7 +38,7 @@ lean:
         /-- $Q(N; q, a)$ is the number of perfect squares among the first $N$ terms of the arithmetic
         progression $\{q n + a : 0 \le n < N\}$. -/
         noncomputable abbrev Q (N q a : ℕ) : ℕ := {n : ℕ | n < N ∧ IsSquare (q * n + a)}.ncard
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/RudinsConjecture.lean#L37
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/RudinsConjecture.lean#L37
     - name: RudinsConjecture.IsNontrivial
       kind: def
       text: |-
@@ -46,7 +46,7 @@ lean:
         $\gcd(q, a) = 1$, and $(q, a) \neq (1, 1)$. -/
         def IsNontrivial (q a : ℕ) : Prop :=
           1 ≤ q ∧ 1 ≤ a ∧ Nat.Coprime q a ∧ (q, a) ≠ (1, 1)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/RudinsConjecture.lean#L41
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/RudinsConjecture.lean#L41
     - name: RudinsConjecture.Qmax
       kind: def
       text: |-
@@ -55,5 +55,5 @@ lean:
         is bounded above by $N$ (each progression has only $N$ terms), so it is attained. -/
         noncomputable def Qmax (N : ℕ) : ℕ :=
           sSup {m : ℕ | ∃ q a : ℕ, IsNontrivial q a ∧ Q N q a = m}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/RudinsConjecture.lean#L46
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/RudinsConjecture.lean#L46
 added: 2026-10-18

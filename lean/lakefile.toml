@@ -6,7 +6,7 @@ name = "frontier_check"
 [[require]]
 name = "formal_conjectures"
 git = "https://github.com/google-deepmind/formal-conjectures"
-rev = "2ece089890530525e884784c41edb16a08e065e4"
+rev = "9870f42b191eef34b172f7f9da2e9c5ac23e771a"
 
 [[lean_lib]]
 name = "Attempt"

@@ -21,14 +21,14 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/OEIS/114216.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/114216.lean#L89
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/114216.lean#L89
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: answered
-  summary: "Answered: no — a(78493252) = 1, since the 78493252nd prime is 1579691809 and a(78493251) + 1579691809 = 2^31; this term is listed in OEIS A114217 (Donovan Johnson, 2010)."
+  summary: "No: a(78493252)=1, since the 78493252nd prime 1579691809 satisfies a(78493251)+1579691809=2^31 (cf. OEIS A114217)."
   note: |-
     Answer: No. $a(78493252) = 1$: the $78493252$nd prime is $1579691809$ and
     $a(78493251) + 1579691809 = 2^{31}$. This term is listed in
@@ -37,8 +37,8 @@ upstream_resolution:
     - label: A114217
       url: https://oeis.org/A114217
   detected:
-    commit: 2ece089890530525e884784c41edb16a08e065e4
-    date: 2026-12-01
+    commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+    date: 2026-12-02
 lean:
   module: FormalConjectures.OEIS.«114216»
   decl: OeisA114216.conjecture
@@ -64,5 +64,5 @@ lean:
             let sumVal : ℕ := prevA + pN
             let nu2 : ℕ := padicValNat 2 sumVal
             sumVal / (2 ^ nu2)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/114216.lean#L33
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/114216.lean#L33
 added: 2026-10-18

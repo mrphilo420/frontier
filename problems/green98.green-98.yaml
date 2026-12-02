@@ -1,0 +1,62 @@
+schema: 1
+id: green98.green-98
+title: Ben Green's Open Problem 98
+field: mathematics
+tier: proof
+statement: |-
+  Let $d \ge 3$ be an odd integer. Give bounds on $\nu(d)$ such that if $n > \nu(d)$ the following is
+  true: given any homogeneous polynomial $F(x) = F(x_1, \dots, x_n) \in \mathbb{Z}[x_1, \dots, x_n]$
+  of degree $d$, there is some $x \in \mathbb{Z}^n \setminus \{0\}$ such that $F(x) = 0$.
+
+  Explicit bounds are known: [Gr24] notes that Wooley [Wo98] "gave the first explicit values of
+  $\nu(d)$, which have tower-type growth in $d$" (`green_98.variants.wooley`). As the open target we
+  take the possibility that [Gr24] mentions: "So far as I am aware it is considered possible that
+  $\nu(d) = d^2$, but even the local variant of this (that is, finding solutions in $\mathbb{Q}_p$
+  rather than $\mathbb{Q}$) is wide open". [Gr24] does not state this as a conjecture, so we record
+  it as a yes-or-no question: is the least threshold `nu d` equal to $d^2$ for every odd $d \ge 3$?
+
+  For $d = 3$ the equality $\nu(3) = 9$ follows from the 2026 preprint [BBGW26]
+  (`green_98.variants.cubic_ten`) and the lower bound recalled in [LSZ25] ("it is known that at
+  least 10 variables are required"). The question is open for $d \ge 5$.
+ams:
+  - 11
+tags:
+  - greens-open-problems
+references:
+  - label: Green, Ben. "100 open problems." (2024).
+    url: https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.98
+  - label: arXiv:2512.00697
+    url: https://arxiv.org/abs/2512.00697
+  - label: arXiv:2610.08226
+    url: https://arxiv.org/abs/2610.08226
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+  path: FormalConjectures/GreensOpenProblems/98.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/GreensOpenProblems/98.lean#L95
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.GreensOpenProblems.«98»
+  decl: Green98.green_98
+  statement: "theorem green_98 : ∀ d : ℕ, Odd d → 3 ≤ d → nu d = d ^ 2"
+  context:
+    - open Green98
+    - open Filter Asymptotics
+  definitions:
+    - name: Green98.nu
+      kind: def
+      text: |-
+        /--
+        `nu d` is $\nu(d)$, the least $\nu$ such that `HasNontrivialZero d n` holds for all $n > \nu$.
+
+        For odd `d` the set is nonempty by Birch's theorem (`green_98.variants.birch`), so `nu d` is a
+        genuine minimum. For even $d \ge 2$ the set is empty (the form $x_1^d + \dots + x_n^d$ has no
+        nontrivial zero, in any number of variables) and then `sInf ∅ = 0` is a junk value, so we only use
+        `nu d` for odd `d`.
+        -/
+        noncomputable def nu (d : ℕ) : ℕ :=
+          sInf {ν : ℕ | ∀ n : ℕ, ν < n → HasNontrivialZero d n}
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/GreensOpenProblems/98.lean#L51
+added: 2026-12-02

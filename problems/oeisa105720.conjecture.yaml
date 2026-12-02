@@ -24,14 +24,14 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/OEIS/105720.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/105720.lean#L114
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/105720.lean#L114
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: disproved
-  summary: "Disproved: a(111008771) = 622112686² is a further square (the only one for 0 < n < 3×10^8), found via two independent sum computations with SymPy-checked endpoint primes; see the linked GitHub repo."
+  summary: "Disproved: a(111008771) = 622112686² is a further square, from a Lean-checked computation of a(111008771) cross-checked independently in SymPy."
   note: |-
     Disproved: for $n = 111008771$, with $p_n = 2274652151$ and $p_{2n} = 4711447171$,
     $a(n) = 387024194082134596 = 622112686^2$. This is the only further square for $0 < n < 3 \cdot 10^8$.
@@ -42,8 +42,8 @@ upstream_resolution:
     - label: a105720-counterexample
       url: https://github.com/David-glitc/a105720-counterexample
   detected:
-    commit: 2ece089890530525e884784c41edb16a08e065e4
-    date: 2026-12-01
+    commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+    date: 2026-12-02
 lean:
   module: FormalConjectures.OEIS.«105720»
   decl: OeisA105720.conjecture
@@ -65,5 +65,5 @@ lean:
         noncomputable def a (n : ℕ) : ℕ :=
           if n = 0 then 0
           else ∑ i ∈ Ico (n - 1) (2 * n), Nat.nth Nat.Prime i
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/105720.lean#L35
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/105720.lean#L35
 added: 2026-10-18

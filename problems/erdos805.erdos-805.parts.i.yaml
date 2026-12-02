@@ -30,9 +30,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/ErdosProblems/805.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/805.lean#L82
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/805.lean#L82
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -56,12 +56,12 @@ lean:
         at least $\log n$ (that is, of at least `⌈log n⌉` vertices; `log` is the natural logarithm). -/
         def HasRamseyGraphs (g : ℕ → ℕ) : Prop :=
           ∀ᶠ n : ℕ in atTop, ∃ G : SimpleGraph (Fin n), IsLocallyRamsey G (g n) ⌈Real.log n⌉₊
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/805.lean#L60
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/805.lean#L60
     - name: Erdos805.erdos_805.parts.i.answer
       kind: def
       text: |-
         /-- The answer: the set of functions `g` with $n>g(n)\geq(\log n)^2$ for which such graphs
         exist. -/
         def erdos_805.parts.i.answer : Set (ℕ → ℕ) := sorry
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/805.lean#L66
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/805.lean#L66
 added: 2026-11-17

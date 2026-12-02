@@ -21,9 +21,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Wikipedia/RowlandSequence.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/RowlandSequence.lean#L83
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/RowlandSequence.lean#L83
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -42,5 +42,5 @@ lean:
         one from `OEIS A132199`, where `A132199(n) = rowlandDiff (n + 1)`). -/
         def rowlandDiff (n : ℕ) : ℕ :=
           rowlandSeq n - rowlandSeq (n - 1)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/RowlandSequence.lean#L49
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/RowlandSequence.lean#L49
 added: 2026-11-28

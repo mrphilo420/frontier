@@ -1,0 +1,40 @@
+schema: 1
+id: palindromicprime.infinitude-question
+title: Palindromic primes in base 10
+field: mathematics
+tier: proof
+statement: |-
+  [Wikipedia's article on palindromic primes](https://en.wikipedia.org/wiki/Palindromic_prime)
+  states: "It is not known if there are infinitely many palindromic primes in base 10."
+ams:
+  - 11
+tags:
+  - wikipedia
+references:
+  - label: Wikipedia, Palindromic prime
+    url: https://en.wikipedia.org/wiki/Palindromic_prime
+  - label: OEIS A002385
+    url: https://oeis.org/A002385
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+  path: FormalConjectures/Wikipedia/PalindromicPrime.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/PalindromicPrime.lean#L97
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.Wikipedia.PalindromicPrime
+  decl: PalindromicPrime.infinitude_question
+  statement: "theorem infinitude_question : {p : ℕ | IsPalindromicPrime p}.Infinite"
+  context:
+    - open PalindromicPrime
+  definitions:
+    - name: PalindromicPrime.IsPalindromicPrime
+      kind: def
+      text: |-
+        /-- A palindromic prime is a prime fixed by base-ten digit reversal. -/
+        def IsPalindromicPrime (p : ℕ) : Prop :=
+          p.Prime ∧ reverse10 p = p
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/PalindromicPrime.lean#L40
+added: 2026-12-02

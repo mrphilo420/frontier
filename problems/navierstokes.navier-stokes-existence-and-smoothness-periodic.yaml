@@ -18,9 +18,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Millennium/NavierStokes.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Millennium/NavierStokes.lean#L281
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Millennium/NavierStokes.lean#L281
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -62,7 +62,7 @@ lean:
             InitialVelocityCondition u₀ where
           /-- The initial velocity is 1-periodic in each direction (condition 8, part 1). -/
           isOnePeriodic : IsOnePeriodic u₀
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Millennium/NavierStokes.lean#L158
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Millennium/NavierStokes.lean#L158
     - name: NavierStokes.NavierStokesExistenceAndSmoothnessPeriodic
       kind: structure
       text: |-
@@ -81,5 +81,5 @@ lean:
           isOnePeriodic_velocity : ∀ t ≥ 0, IsOnePeriodic (v · t)
           /-- The pressure is 1-periodic in space for all times $t \ge 0$ (Clay errata). -/
           isOnePeriodic_pressure : ∀ t ≥ 0, IsOnePeriodic (p · t)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Millennium/NavierStokes.lean#L256
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Millennium/NavierStokes.lean#L256
 added: 2026-10-18

@@ -1,0 +1,57 @@
+schema: 1
+id: arxiv.2408.15611.exists-periodic-golay-pair-106
+title: Periodic Golay pairs of length 106
+field: mathematics
+tier: proof
+statement: |-
+  Does a periodic Golay pair of length $106$ exist? The cited paper identifies $106$ as the smallest
+  length for which existence is undecided. At this length, the displayed paper definition checks
+  shifts $1,\ldots,53$; `is_periodic_golay_pair_iff_half_range` proves that the all-nonzero-shifts
+  predicate used here is equivalent.
+
+  *Reference:* [New Results on Periodic Golay Pairs](https://arxiv.org/abs/2408.15611)
+ams:
+  - 5
+  - 11
+  - 68
+  - 94
+tags:
+  - arxiv
+references:
+  - label: New Results on Periodic Golay Pairs
+    url: https://arxiv.org/abs/2408.15611
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+  path: FormalConjectures/Arxiv/2408.15611/PeriodicGolayPairs.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Arxiv/2408.15611/PeriodicGolayPairs.lean#L165
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.Arxiv.«2408.15611».PeriodicGolayPairs
+  decl: Arxiv.«2408.15611».exists_periodic_golay_pair_106
+  statement: |-
+    theorem exists_periodic_golay_pair_106 :
+        ∃ A B : BinarySequence 106, IsPeriodicGolayPair A B
+  context:
+    - open Arxiv
+    - open Arxiv.«2408.15611»
+  definitions:
+    - name: Arxiv.«2408.15611».BinarySequence
+      kind: abbrev
+      text: |-
+        /-- A binary sequence of length $v$, represented as a function into the subtype $\{\pm 1\}$. -/
+        abbrev BinarySequence (v : ℕ) := Fin v → {x : ℤ // x = 1 ∨ x = -1}
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Arxiv/2408.15611/PeriodicGolayPairs.lean#L39
+    - name: Arxiv.«2408.15611».IsPeriodicGolayPair
+      kind: def
+      text: |-
+        /-- Two binary sequences form a periodic Golay pair when their periodic autocorrelations sum to
+        zero at every nonzero cyclic shift. The cited paper states the equivalent half-range condition;
+        see `is_periodic_golay_pair_iff_half_range`. -/
+        def IsPeriodicGolayPair {v : ℕ} (A B : BinarySequence v) : Prop :=
+          ∀ s : Fin v, s.val ≠ 0 →
+            periodicAutocorrelation A s + periodicAutocorrelation B s = 0
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Arxiv/2408.15611/PeriodicGolayPairs.lean#L65
+added: 2026-12-02

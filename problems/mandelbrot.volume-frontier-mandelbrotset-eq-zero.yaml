@@ -18,9 +18,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Wikipedia/Mandelbrot.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/Mandelbrot.lean#L166
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/Mandelbrot.lean#L166
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -38,5 +38,5 @@ lean:
         set of all parameters `c : ℂ` for which `0` does not escape to infinity under repeated application
         of `z ↦ z ^ 2 + c`. -/
         abbrev mandelbrotSet := multibrotSet 2
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/Mandelbrot.lean#L46
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/Mandelbrot.lean#L46
 added: 2026-10-18

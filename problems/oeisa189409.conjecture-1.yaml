@@ -28,14 +28,14 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/OEIS/189409.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/189409.lean#L66
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/189409.lean#L66
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: answered
-  summary: "Answered: no — a(9) = 223092870² + 1 = 29² · 53 · 1116604864937; first shown by the OEIS Open project (Adamczewski, arXiv:2608.11941), with a kernel-checked Lean proof at the linked GitHub repo."
+  summary: "No: a(9) = 223092870²+1 has the square factor 29²; first shown in the OEIS Open project (Adamczewski, arXiv:2608.11941); a Lean proof is linked."
   note: |-
     The answer is no: $a(9) = 223092870^2 + 1 = 49770428644836901 = 29^2 \cdot 53 \cdot 1116604864937$.
     Indeed $223092870 \equiv 800 \pmod{841}$ and $800^2 + 1 = 640001 = 841 \cdot 761$.
@@ -50,8 +50,8 @@ upstream_resolution:
     - label: oeis-a189409
       url: https://github.com/DevSingh05/oeis-a189409
   detected:
-    commit: 2ece089890530525e884784c41edb16a08e065e4
-    date: 2026-12-01
+    commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+    date: 2026-12-02
 lean:
   module: FormalConjectures.OEIS.«189409»
   decl: OeisA189409.conjecture_1
@@ -65,5 +65,5 @@ lean:
         /-- The sequence $a(n) = (p_n\#)^2 + 1$. -/
         noncomputable def a (n : ℕ) : ℕ :=
           (Nat.kthPrimorial n) ^ 2 + 1
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/189409.lean#L34
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/189409.lean#L34
 added: 2026-11-17

@@ -20,9 +20,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Wikipedia/DedekindNumber.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/DedekindNumber.lean#L269
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/DedekindNumber.lean#L269
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -39,9 +39,9 @@ lean:
         /-- $M(n)$ is the number of monotone Boolean functions on $n$ variables. -/
         def M (n : ℕ) : ℕ :=
           Fintype.card {f : (Fin n → Bool) → Bool // Monotone f}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/DedekindNumber.lean#L62
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/DedekindNumber.lean#L62
     - name: DedekindNumber.M_eq.answer
       kind: def
       text: "def M_eq.answer : ℕ → ℕ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/DedekindNumber.lean#L262
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/DedekindNumber.lean#L262
 added: 2026-10-18

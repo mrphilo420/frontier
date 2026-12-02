@@ -32,19 +32,19 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Paper/MonochromaticQuantumGraph.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L721
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L721
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: proved
-  summary: "Proved: follows from `eqSystem_no_solution_ge6_ge3`, since a real solution is a complex solution."
+  summary: "Proved: a real solution is a complex solution, so this follows from the corresponding complex-weight result."
   note: "This follows from `eqSystem_no_solution_ge6_ge3`: a real solution is a complex solution."
   references: []
   detected:
-    commit: 2ece089890530525e884784c41edb16a08e065e4
-    date: 2026-12-01
+    commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+    date: 2026-12-02
 lean:
   module: FormalConjectures.Paper.MonochromaticQuantumGraph
   decl: MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3_real
@@ -62,7 +62,7 @@ lean:
       text: |-
         /-- Weights on edges. -/
         abbrev WeightsN (N D : Nat) (α : Type) := EdgeN N D → α
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L110
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L110
     - name: MonochromaticQuantumGraph.EqSystemN
       kind: def
       text: |-
@@ -74,5 +74,5 @@ lean:
           ∀ ι : V N → Fin D,
             pmSumN N D W ι =
               (if allEqual ι then (1 : α) else (0 : α))
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L202
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L202
 added: 2026-10-18

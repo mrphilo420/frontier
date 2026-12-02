@@ -32,9 +32,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/ErdosProblems/1189.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1189.lean#L93
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/1189.lean#L93
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -56,9 +56,9 @@ lean:
         [Er80, p. 95], so `ncard` is the true count. It is `0` if there are none. -/
         noncomputable def irreducibleCount (k : ℕ) : ℕ :=
           {M : Finset ℕ | IsIrreducibleCoveringSet M ∧ M.card = k}.ncard
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1189.lean#L62
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/1189.lean#L62
     - name: Erdos1189.erdos_1189.parts.i.answer
       kind: def
       text: "def erdos_1189.parts.i.answer : ℕ → ℝ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/1189.lean#L79
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/1189.lean#L79
 added: 2026-11-17

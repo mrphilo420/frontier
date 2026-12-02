@@ -20,9 +20,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/LittProblems/1.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/LittProblems/1.lean#L161
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/LittProblems/1.lean#L161
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -58,7 +58,7 @@ lean:
             g = (algebraMap _ _ p) / (algebraMap _ _ q) ∧
             q.eval (PowerSeries.constantCoeff ∘ pt) ≠ 0 ∧
             (derivative ℚ)^[n] f * MvPolynomial.aeval pt q = MvPolynomial.aeval pt p
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/LittProblems/1.lean#L57
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/LittProblems/1.lean#L57
     - name: LamLitt.IsCoeffIntegralAdjointInvNat
       kind: def
       text: |-
@@ -67,5 +67,5 @@ lean:
         -/
         def IsCoeffIntegralAdjointInvNat (f : PowerSeries ℚ) (N : ℕ) : Prop :=
           ∀ n : ℕ, coeff n f ∈ ℤAdjoinInvNat N
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/LittProblems/1.lean#L76
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/LittProblems/1.lean#L76
 added: 2026-10-18

@@ -20,9 +20,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean#L205
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean#L205
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -44,11 +44,11 @@ lean:
         def HasStabilizerDecomposition {n : ℕ} (r : ℕ) (f : BitVector n → ℂ) : Prop :=
           ∃ (c : Fin r → ℂ) (s : Fin r → BitVector n → ℂ),
             (∀ j, IsStabilizerFunction (s j)) ∧ ∀ x, f x = ∑ j, c j * s j x
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean#L63
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean#L63
     - name: Arxiv.«2106.03214».StabilizerRank.magicState
       kind: def
       text: |-
         /-- The amplitudes of $T^{\otimes n}$ with their common normalization removed. -/
         noncomputable def magicState (n : ℕ) (x : BitVector n) : ℂ := magicPhase ^ weight x
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean#L74
-added: 2026-12-01
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean#L74
+added: 2026-12-02

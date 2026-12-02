@@ -16,9 +16,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/GreensOpenProblems/25.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/GreensOpenProblems/25.lean#L67
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/GreensOpenProblems/25.lean#L67
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -46,15 +46,15 @@ lean:
           1 ≤ k ∧ k ≤ N ∧
           ∀ P : Finpartition (Icc 1 N), #P.parts = k →
           10 * #(P.parts.biUnion Finset.restrictedSumset) ≥ N
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/GreensOpenProblems/25.lean#L38
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/GreensOpenProblems/25.lean#L38
     - name: Green25.bestUpper
       kind: def
       text: |-
         /-- The best-known upper bound [ESS89]. -/
         noncomputable def bestUpper (N : ℕ) : ℝ := (N : ℝ) / Real.log N
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/GreensOpenProblems/25.lean#L50
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/GreensOpenProblems/25.lean#L50
     - name: Green25.green_25.upper.answer
       kind: def
       text: "def green_25.upper.answer : ℕ → ℕ := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/GreensOpenProblems/25.lean#L63
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/GreensOpenProblems/25.lean#L63
 added: 2026-10-18

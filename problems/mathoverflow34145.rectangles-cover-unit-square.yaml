@@ -16,9 +16,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Mathoverflow/34145.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Mathoverflow/34145.lean#L146
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Mathoverflow/34145.lean#L146
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -37,7 +37,7 @@ lean:
         /-- The unit square. -/
         def unitSquare : Set (ℝ × ℝ) :=
           { p | 0 ≤ p.1 ∧ p.1 ≤ 1 ∧ 0 ≤ p.2 ∧ p.2 ≤ 1 }
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Mathoverflow/34145.lean#L65
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Mathoverflow/34145.lean#L65
     - name: Mathoverflow34145.Configuration
       kind: structure
       text: |-
@@ -46,5 +46,5 @@ lean:
           rect (n : ℕ) : Rectangle
           rect_width (n : ℕ) : (rect n).width = 1 / (n + 1)
           rect_height (n : ℕ) : (rect n).height = 1 / (n + 2)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Mathoverflow/34145.lean#L134
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Mathoverflow/34145.lean#L134
 added: 2026-10-18

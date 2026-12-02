@@ -15,9 +15,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Paper/RiemannHypothesisEquivalents.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L143
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L143
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
@@ -46,5 +46,5 @@ lean:
         noncomputable def fractScalarInvSumL2 (n : ℕ) (c θ : Fin n → ℝ) :
             Lp ℝ 2 (volume.restrict (Set.Ioc (0 : ℝ) 1)) :=
           ∑ ν, c ν • (fractScalarInv_memLp2 (θ ν)).toLp _
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L125
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L125
 added: 2026-10-18

@@ -24,14 +24,14 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/OEIS/108864.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/108864.lean#L112
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/108864.lean#L112
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: answered
-  summary: "Answered: no — n = 815634435 = 3·5·7·11·547·1291 satisfies σ(n) = 2n−6, and the greedy divisor-subtraction procedure leaves remainder 6, making it an odd term after 1155 (cf. OEIS A141548); a Lean proof is linked."
+  summary: "No: n=815634435 = 3·5·7·11·547·1291 satisfies σ(n)=2n−6 and is an odd term after 1155; a Lean proof is linked."
   note: |-
     Answer: No. $815634435 = 3 \cdot 5 \cdot 7 \cdot 11 \cdot 547 \cdot 1291$ satisfies
     $\sigma(n) = 2n - 6$; the greedy procedure subtracts all of its proper divisors and leaves
@@ -41,8 +41,8 @@ upstream_resolution:
       url: https://oeis.org/A141548
   formal_proof: https://github.com/Lxsoftroxs/formal-conjectures/blob/b9b84c2b680c2bbaf0af35c69a0f9e4c59646645/FormalConjectures/OEIS/108864.proof.lean#L87-L94
   detected:
-    commit: 2ece089890530525e884784c41edb16a08e065e4
-    date: 2026-12-01
+    commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+    date: 2026-12-02
 lean:
   module: FormalConjectures.OEIS.«108864»
   decl: OeisA108864.conjecture
@@ -62,5 +62,5 @@ lean:
         -/
         noncomputable def a (n : ℕ) : ℕ :=
           n.nth A
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/108864.lean#L57
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/108864.lean#L57
 added: 2026-10-18

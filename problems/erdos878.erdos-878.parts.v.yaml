@@ -20,22 +20,22 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/ErdosProblems/878.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/878.lean#L183
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/878.lean#L183
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: answered
-  summary: "Answered: the asymptotic equivalent is a sum over primes up to (log x)^2, weighted by the remainder of log x modulo log p; a Lean proof is linked."
+  summary: The asymptotic equivalent is a sum over primes up to (log x)^2, weighted by the remainder of log x modulo log p; a Lean proof is linked.
   note: |-
     The asymptotic equivalent is a sum over primes up to $(\log x)^2$, weighted by the
     remainder of $\log x$ modulo $\log p$.
   references: []
   formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-19-000034&version=1
   detected:
-    commit: 2ece089890530525e884784c41edb16a08e065e4
-    date: 2026-12-01
+    commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+    date: 2026-12-02
 lean:
   module: FormalConjectures.ErdosProblems.«878»
   decl: Erdos878.erdos_878.parts.v
@@ -55,7 +55,7 @@ lean:
         /-- The function $H(x)=\sum_{1\le n<x}f(n)/n$. -/
         noncomputable def H (x : ℕ) : ℝ :=
           ∑ n ∈ Finset.Ico 1 x, (f n : ℝ) / n
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/878.lean#L54
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/878.lean#L54
     - name: Erdos878.erdos_878.parts.v.answer
       kind: def
       text: |-
@@ -64,5 +64,5 @@ lean:
           (x : ℝ) * ∑ p ∈ (Finset.range (⌊(Real.log (x : ℝ)) ^ 2⌋₊ + 1)).filter Nat.Prime,
             letI r := Real.log x - (Nat.log p x : ℝ) * Real.log p
             Real.exp (-r) / p * (r + Real.log p / ((p : ℝ) - 1))
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/878.lean#L171
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/878.lean#L171
 added: 2026-11-17

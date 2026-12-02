@@ -1,0 +1,60 @@
+schema: 1
+id: green98.green-98.variants.order
+title: "Ben Green's Open Problem 98 (variant: order)"
+field: mathematics
+tier: proof
+statement: |-
+  The order of growth of the least threshold $\nu(d)$ (`nu`) along the odd degrees $d = 2k + 3$, up
+  to constant factors. If the answer to `green_98` is yes, this is $k^2$.
+ams:
+  - 11
+tags:
+  - greens-open-problems
+  - variant
+  - answer-required
+references:
+  - label: Green, Ben. "100 open problems." (2024).
+    url: https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.98
+  - label: arXiv:2512.00697
+    url: https://arxiv.org/abs/2512.00697
+  - label: arXiv:2610.08226
+    url: https://arxiv.org/abs/2610.08226
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+  path: FormalConjectures/GreensOpenProblems/98.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/GreensOpenProblems/98.lean#L105
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.GreensOpenProblems.«98»
+  decl: Green98.green_98.variants.order
+  statement: |-
+    theorem green_98.variants.order :
+        (fun k : ℕ ↦ (nu (2 * k + 3) : ℝ)) =Θ[atTop] green_98.variants.order.answer
+  context:
+    - open Green98
+    - open Green98.green_98
+    - open Green98.green_98.variants
+    - open Filter Asymptotics
+  definitions:
+    - name: Green98.nu
+      kind: def
+      text: |-
+        /--
+        `nu d` is $\nu(d)$, the least $\nu$ such that `HasNontrivialZero d n` holds for all $n > \nu$.
+
+        For odd `d` the set is nonempty by Birch's theorem (`green_98.variants.birch`), so `nu d` is a
+        genuine minimum. For even $d \ge 2$ the set is empty (the form $x_1^d + \dots + x_n^d$ has no
+        nontrivial zero, in any number of variables) and then `sInf ∅ = 0` is a junk value, so we only use
+        `nu d` for odd `d`.
+        -/
+        noncomputable def nu (d : ℕ) : ℕ :=
+          sInf {ν : ℕ | ∀ n : ℕ, ν < n → HasNontrivialZero d n}
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/GreensOpenProblems/98.lean#L51
+    - name: Green98.green_98.variants.order.answer
+      kind: def
+      text: "def green_98.variants.order.answer : ℕ → ℝ := sorry"
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/GreensOpenProblems/98.lean#L98
+added: 2026-12-02

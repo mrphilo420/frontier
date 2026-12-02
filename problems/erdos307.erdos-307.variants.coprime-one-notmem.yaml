@@ -19,14 +19,14 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/ErdosProblems/307.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/307.lean#L76
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/307.lean#L76
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: answered
-  summary: "Answered: yes, with an example of |Q| = 5 and |P| = 968, found and formalised by AI agents (Claude) in a project run by D. Phillips; a Lean proof is linked."
+  summary: "Yes: there is an example with |Q|=5 and |P|=968, found and formalised by AI agents (Claude) in a project run by D. Phillips; a Lean proof is linked."
   note: |-
     Does the weakened coprime version have an example with $1\not\in P\cup Q$? None was known.
     Solved in 2026: there is an example with $|Q| = 5$ and $|P| = 968$. It was found and formalised by
@@ -34,8 +34,8 @@ upstream_resolution:
   references: []
   formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000045
   detected:
-    commit: 2ece089890530525e884784c41edb16a08e065e4
-    date: 2026-12-01
+    commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+    date: 2026-12-02
 lean:
   module: FormalConjectures.ErdosProblems.«307»
   decl: Erdos307.erdos_307.variants.coprime_one_notMem

@@ -26,9 +26,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Wikipedia/GraphIsomorphism.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/GraphIsomorphism.lean#L56
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/GraphIsomorphism.lean#L56
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -46,5 +46,5 @@ lean:
         with two simple graphs on `Fin n`. The output is whether the two graphs are isomorphic. -/
         noncomputable def graphIsomorphic (x : Σ n, SimpleGraph (Fin n) × SimpleGraph (Fin n)) : Bool :=
           decide (Nonempty (x.2.1 ≃g x.2.2))
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/GraphIsomorphism.lean#L42
-added: 2026-12-01
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/GraphIsomorphism.lean#L42
+added: 2026-12-02

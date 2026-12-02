@@ -22,9 +22,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean#L140
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean#L140
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -42,7 +42,7 @@ lean:
       text: |-
         /-- A finite domain containing every positive integer edge tuple of volume $n$. -/
         abbrev SideTuple (n k : ℕ) := Fin k → Fin (n + 1)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean#L45
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean#L45
     - name: Arxiv.«2602.02349».IsMinimizer
       kind: def
       text: |-
@@ -50,5 +50,5 @@ lean:
         def IsMinimizer {n k : ℕ} (d : SideTuple n k) : Prop :=
           IsAdmissible d ∧
             ∀ e : SideTuple n k, IsAdmissible e → halfSurfaceArea d ≤ halfSurfaceArea e
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean#L60
-added: 2026-12-01
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean#L60
+added: 2026-12-02

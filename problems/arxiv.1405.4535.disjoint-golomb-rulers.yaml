@@ -20,9 +20,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L111
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L111
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -43,7 +43,7 @@ lean:
         /-- The set $A$ contains $I$ disjoint $J$-mark Golomb rulers. -/
         def HasDGRIn (I J : ℕ) (A : Finset ℕ) : Prop :=
           ∃ R : Finset (Finset ℕ), IsDGRFamily I J A R
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L51
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L51
     - name: Arxiv.«1405.4535».IsLeastDGRScope
       kind: def
       text: |-
@@ -51,5 +51,5 @@ lean:
         def IsLeastDGRScope (I J N : ℕ) : Prop :=
           0 < N ∧ HasDGRIn I J (Finset.Icc 1 N) ∧
             ∀ M : ℕ, 0 < M → M < N → ¬ HasDGRIn I J (Finset.Icc 1 M)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L55
-added: 2026-12-01
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L55
+added: 2026-12-02

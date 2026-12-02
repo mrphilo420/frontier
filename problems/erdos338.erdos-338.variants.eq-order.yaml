@@ -21,9 +21,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/ErdosProblems/338.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/338.lean#L112
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/338.lean#L112
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -50,14 +50,14 @@ lean:
         `Set.IsAsymptoticAddBasisOfOrder`, this notion is `(insert 0 A).IsAsymptoticAddBasisOfOrder h`. -/
         def HasOrder (A : Set ℕ) (h : ℕ) : Prop :=
           ∀ᶠ m in atTop, ∃ S : Multiset ℕ, (∀ x ∈ S, x ∈ A) ∧ S.card ≤ h ∧ S.sum = m
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/338.lean#L46
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/338.lean#L46
     - name: Erdos338.basisOrder
       kind: def
       text: |-
         /-- The order of $A$: the least $h$ with `HasOrder A h`, or `⊤` if $A$ is not a basis. -/
         noncomputable def basisOrder (A : Set ℕ) : ℕ∞ :=
           ⨅ (h : ℕ) (_ : HasOrder A h), (h : ℕ∞)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/338.lean#L63
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/338.lean#L63
     - name: Erdos338.restrictedOrder
       kind: def
       text: |-
@@ -65,9 +65,9 @@ lean:
         $t$ exists. -/
         noncomputable def restrictedOrder (A : Set ℕ) : ℕ∞ :=
           ⨅ (t : ℕ) (_ : HasRestrictedOrder A t), (t : ℕ∞)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/338.lean#L67
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/338.lean#L67
     - name: Erdos338.erdos_338.variants.eq_order.answer
       kind: def
       text: "def erdos_338.variants.eq_order.answer : Set ℕ → Prop := sorry"
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/ErdosProblems/338.lean#L102
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/338.lean#L102
 added: 2026-11-17

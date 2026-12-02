@@ -21,9 +21,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/OEIS/51903.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/51903.lean#L101
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/51903.lean#L101
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
@@ -53,5 +53,5 @@ lean:
         /-- Maximum exponent in the prime factorization of $n$. -/
         def a (n : ℕ) : ℕ :=
           (n.primeFactorsList.map (n.primeFactorsList.count ·)).foldr max 0
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/51903.lean#L30
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/51903.lean#L30
 added: 2026-10-18

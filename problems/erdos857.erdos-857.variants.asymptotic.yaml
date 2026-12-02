@@ -1,0 +1,56 @@
+schema: 1
+id: erdos857.erdos-857.variants.asymptotic
+title: "Erdős Problem 857 (variant: asymptotic)"
+field: mathematics
+tier: proof
+statement: Estimate $m(n,k)$, or better give an asymptotic formula.
+ams:
+  - 5
+tags:
+  - erdos-problems
+  - variant
+  - answer-required
+references:
+  - label: erdosproblems.com/857
+    url: https://www.erdosproblems.com/857
+  - label: PDF
+    url: https://www.renyi.hu/~p_erdos/1970-21.pdf
+  - label: arXiv:2610.26686
+    url: https://arxiv.org/abs/2610.26686
+source:
+  name: formal-conjectures
+  repo: https://github.com/google-deepmind/formal-conjectures
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+  path: FormalConjectures/ErdosProblems/857.lean
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/857.lean#L67
+  licence: Apache-2.0
+upstream_status: open
+lean:
+  module: FormalConjectures.ErdosProblems.«857»
+  decl: Erdos857.erdos_857.variants.asymptotic
+  statement: |-
+    theorem erdos_857.variants.asymptotic :
+        ∀ k : ℕ, 3 ≤ k →
+          Tendsto (fun n : ℕ => (m n k : ℝ) / erdos_857.variants.asymptotic.answer k n) atTop
+            (nhds 1)
+  context:
+    - open Erdos857
+    - open Erdos857.erdos_857
+    - open Erdos857.erdos_857.variants
+    - open Filter
+  definitions:
+    - name: Erdos857.m
+      kind: def
+      text: |-
+        /--
+        `m(n, k)`: minimal sunflower-forcing family size in the non-uniform `[n]` model.
+        -/
+        noncomputable def m (n k : ℕ) : ℕ :=
+          sInf {t : ℕ | ∀ (F : Set (Set (Fin n))), t ≤ F.ncard →
+            ∃ S ⊆ F, S.ncard = k ∧ IsSunflower S}
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/857.lean#L37
+    - name: Erdos857.erdos_857.variants.asymptotic.answer
+      kind: def
+      text: "def erdos_857.variants.asymptotic.answer : ℕ → ℕ → ℝ := sorry"
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/ErdosProblems/857.lean#L61
+added: 2026-12-02

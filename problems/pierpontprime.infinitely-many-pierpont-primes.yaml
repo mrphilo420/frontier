@@ -16,9 +16,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Wikipedia/PierpontPrime.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/PierpontPrime.lean#L51
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/PierpontPrime.lean#L51
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -36,5 +36,5 @@ lean:
         /-- A Pierpont prime is a prime of the form $2^a3^b + 1$. -/
         def IsPierpontPrime (p : ℕ) : Prop :=
           p.Prime ∧ ∃ a b : ℕ, p = 2 ^ a * 3 ^ b + 1
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/PierpontPrime.lean#L35
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/PierpontPrime.lean#L35
 added: 2026-10-18

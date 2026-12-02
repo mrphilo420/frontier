@@ -1,6 +1,6 @@
 schema: 1
 id: complexitytheory.p-ne-np
-title: Conjectures in Complexity Theory (P_ne_NP)
+title: P versus NP
 field: mathematics
 tier: proof
 statement: |-
@@ -19,9 +19,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Millennium/PvsNP.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Millennium/PvsNP.lean#L45
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Millennium/PvsNP.lean#L40
   licence: Apache-2.0
 upstream_status: open
 lean:

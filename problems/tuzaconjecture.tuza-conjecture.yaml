@@ -17,9 +17,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/Wikipedia/TuzaConjecture.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/TuzaConjecture.lean#L78
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/TuzaConjecture.lean#L78
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -39,7 +39,7 @@ lean:
         of `G`. -/
         noncomputable def triangleCoverNumber (G : SimpleGraph V) : ℕ :=
           sInf {n | ∃ C : Set (Sym2 V), IsTriangleCover G C ∧ C.ncard = n}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/TuzaConjecture.lean#L49
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/TuzaConjecture.lean#L49
     - name: TuzaConjecture.trianglePackingNumber
       kind: def
       text: |-
@@ -47,5 +47,5 @@ lean:
         triangles of `G`. -/
         noncomputable def trianglePackingNumber (G : SimpleGraph V) : ℕ :=
           sSup {n | ∃ T : Set (Finset V), IsTrianglePacking G T ∧ T.ncard = n}
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/Wikipedia/TuzaConjecture.lean#L54
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/Wikipedia/TuzaConjecture.lean#L54
 added: 2026-11-17

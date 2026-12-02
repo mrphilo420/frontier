@@ -21,14 +21,14 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/OEIS/260194.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/260194.lean#L85
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/260194.lean#L85
   licence: Apache-2.0
 upstream_status: solved
 upstream_resolution:
   outcome: answered
-  summary: "Answered: no — 14 never occurs as an adjacent difference in the sequence; proved via a finite modular invariant, generated with OpenAI ChatGPT/Codex under Colton Hines's direction and mechanically verified by Palomar. A Lean proof is linked."
+  summary: "No: the integer 14 never occurs as an adjacent difference, via a finite modular invariant generated with OpenAI ChatGPT/Codex under Colton Hines's direction and mechanically verified by Palomar; a Lean proof is linked."
   note: |-
     "Does every positive integer occur as a difference in this sequence?"
 
@@ -38,8 +38,8 @@ upstream_resolution:
   references: []
   formal_proof: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000063&version=1
   detected:
-    commit: 2ece089890530525e884784c41edb16a08e065e4
-    date: 2026-12-01
+    commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
+    date: 2026-12-02
 lean:
   module: FormalConjectures.OEIS.«260194»
   decl: OeisA260194.conjecture
@@ -61,5 +61,5 @@ lean:
           | 1 => 1
           | 2 => 1
           | n + 3 => a (n + 2) + Nat.gcd (a (n + 2)) (a n)
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/260194.lean#L36
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/260194.lean#L36
 added: 2026-10-18

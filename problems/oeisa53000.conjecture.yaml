@@ -17,9 +17,9 @@ references:
 source:
   name: formal-conjectures
   repo: https://github.com/google-deepmind/formal-conjectures
-  commit: 2ece089890530525e884784c41edb16a08e065e4
+  commit: 9870f42b191eef34b172f7f9da2e9c5ac23e771a
   path: FormalConjectures/OEIS/53000.lean
-  url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/53000.lean#L57
+  url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/53000.lean#L57
   licence: Apache-2.0
 upstream_status: open
 lean:
@@ -35,5 +35,5 @@ lean:
         /-- $a(n) = (\text{smallest prime} > n^2) - n^2$. -/
         noncomputable def a (n : ℕ) : ℕ :=
           (sInf {p | Nat.Prime p ∧ n ^ 2 < p}) - n ^ 2
-      url: https://github.com/google-deepmind/formal-conjectures/blob/2ece089890530525e884784c41edb16a08e065e4/FormalConjectures/OEIS/53000.lean#L32
+      url: https://github.com/google-deepmind/formal-conjectures/blob/9870f42b191eef34b172f7f9da2e9c5ac23e771a/FormalConjectures/OEIS/53000.lean#L32
 added: 2026-10-18
