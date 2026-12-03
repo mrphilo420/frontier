@@ -1,0 +1,32 @@
+schema: 1
+id: 20261203-mrphilo420-2dea0b
+problem: witness.schur-7
+kind: witness
+title: "7-colouring of {1..1778} with no monochromatic Schur triple: S(7) ≥ 1778"
+claim: "A 7-colouring of {1,...,1778} with no monochromatic solution of x+y=z, hence S(7) ≥ 1778. The colouring is reproduced from the Leaps in Bounds certificate schur-7-lower-1778 (Luca Amaru, Synopsys, 2026-11-24, DOI 10.5281/zenodo.24538011) and was not constructed here. The Frontier witness verifier accepts it with value 1778, beating the repository's previous best known 1696 (Rowley, arXiv:2107.03560)."
+files:
+  - witness.json
+submitter:
+  github: mrphilo420
+people:
+  - name: mrphilo420
+    github: mrphilo420
+    role: submitter
+  - name: Luca Amaru (Synopsys)
+    role: construction; Leaps in Bounds certificate schur-7-lower-1778
+models:
+  - name: deepseek-v4.1-flash-1017
+    provider: opencode
+    role: author
+  - name: python
+    provider: tool
+    role: verification
+  - name: curl
+    provider: tool
+    role: retrieval
+mode: ai_only
+created: 2026-12-03
+licence: CC-BY-4.0
+declarations:
+  rights: true
+  disclosure_complete: true
