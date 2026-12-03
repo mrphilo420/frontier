@@ -1,0 +1,25 @@
+schema: 1
+id: 20261203-mrphilo420-807774
+problem: erdos1154.erdos-1154.parts.i
+kind: writeup
+title: 'Partial progress on Erdős 1154: dimension rigidity of subrings and the digit-counting technique'
+claim: Partial progress only. Proves (Lean-checked) that a subring of R with positive Hausdorff dimension is dense, and that a closed such subring is R; proves classically that a measurable subring of positive Lebesgue measure is R; and expounds the Erdős-Volkmann factorial-digit construction of additive groups of every dimension, isolating the cylinder-counting step that transfers to conformal graph-directed dimension bounds. No subring or subfield of dimension a with 0 < a < 1 is constructed, so the problem remains open.
+files:
+- writeup.md
+- partial.lean
+submitter:
+  github: mrphilo420
+people:
+- name: mrphilo420
+  github: mrphilo420
+  role: submitter
+models:
+- name: deepseek-v4.1-flash-1017
+  provider: opencode
+  role: author
+mode: ai_only
+created: 2026-12-03
+licence: CC-BY-4.0
+declarations:
+  rights: true
+  disclosure_complete: true
